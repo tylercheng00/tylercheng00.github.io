@@ -1,215 +1,215 @@
 {
-  "historyCount": 3402,
+  "historyCount": 3403,
   "era": "49-ball since 2002",
-  "sourceNote": "26/125 from lottery.hk / TVB / marksixinfo cross-check (upstream CDN lag); research desk only",
+  "sourceNote": "26/126 from TVB News / HK01 (HKJC) cross-check (upstream CDN lag); research desk only",
   "latest": {
-    "drawNo": "26/125",
-    "date": "2026-11-28",
+    "drawNo": "26/126",
+    "date": "2026-12-01",
     "main": [
-      17,
-      18,
-      22,
-      23,
-      35,
-      40
+      9,
+      25,
+      33,
+      38,
+      42,
+      49
     ],
-    "special": 13
+    "special": 11
   },
   "oddPct": 50.43,
   "evenPct": 49.57,
   "zones": {
-    "small": 32.84,
+    "small": 32.83,
     "mid": 35.12,
-    "large": 32.04
+    "large": 32.05
   },
-  "sumMean": 149.3,
+  "sumMean": 149.4,
   "sumStd": 32.9,
   "sumMin": 27,
   "sumMax": 258,
-  "expectedFreqPerBall": 416.57,
+  "expectedFreqPerBall": 416.69,
   "adjacentGapRatePct": 12.29,
   "topFreq": [
     {
       "n": 49,
-      "count": 458,
-      "ratePct": 2.244,
-      "vsUniformPct": 9.95
+      "count": 459,
+      "ratePct": 2.248,
+      "vsUniformPct": 10.15
     },
     {
       "n": 30,
       "count": 457,
-      "ratePct": 2.239,
-      "vsUniformPct": 9.71
+      "ratePct": 2.238,
+      "vsUniformPct": 9.67
     },
     {
       "n": 28,
       "count": 456,
-      "ratePct": 2.234,
-      "vsUniformPct": 9.47
+      "ratePct": 2.233,
+      "vsUniformPct": 9.43
     },
     {
       "n": 22,
       "count": 450,
-      "ratePct": 2.205,
-      "vsUniformPct": 8.02
+      "ratePct": 2.204,
+      "vsUniformPct": 7.99
     },
     {
       "n": 9,
-      "count": 446,
-      "ratePct": 2.185,
-      "vsUniformPct": 7.06
+      "count": 447,
+      "ratePct": 2.189,
+      "vsUniformPct": 7.27
     },
     {
       "n": 24,
       "count": 441,
       "ratePct": 2.16,
-      "vsUniformPct": 5.86
+      "vsUniformPct": 5.83
     },
     {
       "n": 18,
       "count": 435,
-      "ratePct": 2.131,
-      "vsUniformPct": 4.42
+      "ratePct": 2.13,
+      "vsUniformPct": 4.39
     },
     {
       "n": 32,
       "count": 435,
-      "ratePct": 2.131,
-      "vsUniformPct": 4.42
+      "ratePct": 2.13,
+      "vsUniformPct": 4.39
     },
     {
       "n": 21,
       "count": 434,
       "ratePct": 2.126,
-      "vsUniformPct": 4.18
+      "vsUniformPct": 4.15
     },
     {
       "n": 1,
       "count": 433,
       "ratePct": 2.121,
-      "vsUniformPct": 3.94
+      "vsUniformPct": 3.91
     },
     {
       "n": 34,
       "count": 432,
       "ratePct": 2.116,
-      "vsUniformPct": 3.7
+      "vsUniformPct": 3.67
     },
     {
       "n": 35,
       "count": 432,
       "ratePct": 2.116,
-      "vsUniformPct": 3.7
+      "vsUniformPct": 3.67
     },
     {
       "n": 12,
       "count": 429,
-      "ratePct": 2.102,
-      "vsUniformPct": 2.98
+      "ratePct": 2.101,
+      "vsUniformPct": 2.95
+    },
+    {
+      "n": 33,
+      "count": 429,
+      "ratePct": 2.101,
+      "vsUniformPct": 2.95
     },
     {
       "n": 4,
       "count": 428,
-      "ratePct": 2.097,
-      "vsUniformPct": 2.74
-    },
-    {
-      "n": 7,
-      "count": 428,
-      "ratePct": 2.097,
-      "vsUniformPct": 2.74
+      "ratePct": 2.096,
+      "vsUniformPct": 2.71
     }
   ],
   "bottomFreq": [
     {
       "n": 19,
       "count": 379,
-      "ratePct": 1.857,
-      "vsUniformPct": -9.02
+      "ratePct": 1.856,
+      "vsUniformPct": -9.05
     },
     {
       "n": 41,
       "count": 379,
-      "ratePct": 1.857,
-      "vsUniformPct": -9.02
+      "ratePct": 1.856,
+      "vsUniformPct": -9.05
     },
     {
       "n": 43,
       "count": 390,
-      "ratePct": 1.911,
-      "vsUniformPct": -6.38
+      "ratePct": 1.91,
+      "vsUniformPct": -6.41
     },
     {
       "n": 5,
       "count": 392,
       "ratePct": 1.92,
-      "vsUniformPct": -5.9
+      "vsUniformPct": -5.93
     },
     {
       "n": 23,
       "count": 393,
       "ratePct": 1.925,
-      "vsUniformPct": -5.66
+      "vsUniformPct": -5.69
     },
     {
       "n": 27,
       "count": 394,
       "ratePct": 1.93,
-      "vsUniformPct": -5.42
+      "vsUniformPct": -5.45
     },
     {
       "n": 25,
-      "count": 399,
-      "ratePct": 1.955,
-      "vsUniformPct": -4.22
+      "count": 400,
+      "ratePct": 1.959,
+      "vsUniformPct": -4.01
     },
     {
       "n": 39,
       "count": 400,
-      "ratePct": 1.96,
-      "vsUniformPct": -3.98
+      "ratePct": 1.959,
+      "vsUniformPct": -4.01
     },
     {
       "n": 36,
       "count": 401,
-      "ratePct": 1.965,
-      "vsUniformPct": -3.74
-    },
-    {
-      "n": 38,
-      "count": 402,
-      "ratePct": 1.969,
-      "vsUniformPct": -3.5
+      "ratePct": 1.964,
+      "vsUniformPct": -3.77
     },
     {
       "n": 47,
       "count": 402,
       "ratePct": 1.969,
-      "vsUniformPct": -3.5
+      "vsUniformPct": -3.53
     },
     {
       "n": 3,
       "count": 403,
       "ratePct": 1.974,
-      "vsUniformPct": -3.26
+      "vsUniformPct": -3.29
     },
     {
       "n": 8,
       "count": 403,
       "ratePct": 1.974,
-      "vsUniformPct": -3.26
+      "vsUniformPct": -3.29
     },
     {
       "n": 15,
       "count": 403,
       "ratePct": 1.974,
-      "vsUniformPct": -3.26
+      "vsUniformPct": -3.29
     },
     {
       "n": 37,
       "count": 403,
       "ratePct": 1.974,
-      "vsUniformPct": -3.26
+      "vsUniformPct": -3.29
+    },
+    {
+      "n": 38,
+      "count": 403,
+      "ratePct": 1.974,
+      "vsUniformPct": -3.29
     }
   ],
   "topHot50": [
@@ -218,15 +218,15 @@
       "count": 12
     },
     {
+      "n": 9,
+      "count": 11
+    },
+    {
       "n": 31,
-      "count": 12
+      "count": 11
     },
     {
       "n": 4,
-      "count": 10
-    },
-    {
-      "n": 9,
       "count": 10
     },
     {
@@ -277,63 +277,63 @@
   "topOmission": [
     {
       "n": 39,
-      "omission": 35
+      "omission": 36
     },
     {
       "n": 6,
-      "omission": 25
+      "omission": 26
     },
     {
       "n": 31,
-      "omission": 18
+      "omission": 19
     },
     {
       "n": 34,
-      "omission": 17
+      "omission": 18
     },
     {
       "n": 36,
-      "omission": 15
+      "omission": 16
     },
     {
       "n": 5,
-      "omission": 13
+      "omission": 14
     },
     {
       "n": 16,
-      "omission": 12
-    },
-    {
-      "n": 38,
-      "omission": 12
+      "omission": 13
     },
     {
       "n": 48,
-      "omission": 12
-    },
-    {
-      "n": 9,
-      "omission": 11
-    },
-    {
-      "n": 25,
-      "omission": 11
+      "omission": 13
     },
     {
       "n": 44,
-      "omission": 11
+      "omission": 12
     },
     {
       "n": 10,
-      "omission": 9
+      "omission": 10
     },
     {
       "n": 19,
-      "omission": 9
+      "omission": 10
     },
     {
       "n": 27,
-      "omission": 9
+      "omission": 10
+    },
+    {
+      "n": 14,
+      "omission": 8
+    },
+    {
+      "n": 21,
+      "omission": 8
+    },
+    {
+      "n": 29,
+      "omission": 8
     }
   ],
   "topSpecial": [
@@ -379,7 +379,7 @@
     }
   ],
   "colorWaves": {
-    "red": 34.97,
+    "red": 34.96,
     "blue": 32.08,
     "green": 32.95
   },
@@ -388,8 +388,8 @@
     "11-20": 20.43,
     "21-30": 20.78,
     "31-40": 20.32,
-    "41-49": 17.96
+    "41-49": 17.97
   },
   "from": "2002-07-04",
-  "to": "2026-11-28"
+  "to": "2026-12-01"
 }

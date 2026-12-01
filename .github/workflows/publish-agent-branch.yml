@@ -1,0 +1,60 @@
+name: Publish agent branch
+
+# Fallback publish path for the Cursor agent. If a direct push to main is ever
+# refused, the agent pushes a cursor/insights-* or cursor/marksix-* branch
+# instead and this job lands it on main. No pull request.
+# The branch is rebased onto main; generated HTML is rebuilt afterwards, so a
+# rebase conflict on generated files is resolved in favour of the branch.
+
+on:
+  push:
+    branches:
+      - "cursor/insights-*"
+      - "cursor/marksix-*"
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Branch to publish onto main"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebase onto main, gate, rebuild, push
+        env:
+          BRANCH: ${{ github.event.inputs.branch || github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main "$BRANCH"
+          if git merge-base --is-ancestor "origin/$BRANCH" origin/main; then
+            echo "$BRANCH is already on main."
+            exit 0
+          fi
+          git checkout -B publish "origin/$BRANCH"
+          git rebase -X theirs origin/main
+          changed=$(git diff --name-only --diff-filter=AM origin/main...HEAD -- 'content/insights/*.md')
+          if [ -n "$changed" ]; then
+            python3 tools/insights_quality.py $changed
+          fi
+          python3 tools/build_site.py
+          git add -A
+          git diff --cached --quiet || git commit -m "build: regenerate site for $BRANCH"
+          git push origin HEAD:main

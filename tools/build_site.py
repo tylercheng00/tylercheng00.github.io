@@ -146,6 +146,7 @@ NAV_GROUPS = [
         ("about.html#media", "Media & recognition", "媒體及認可"),
         ("index.html#vision", "Vision", "願景"),
         ("game.html", "🎮 My life game", "🎮 我的人生遊戲"),
+        ("games/alchemy-lab-x/", "⚗️ Alchemy Lab X", "⚗️ Alchemy Lab X 化學實驗室"),
         ("sites.html", "My sites", "我的網站"),
     ]),
     ("ventures", "Ventures", "創業", [
@@ -153,6 +154,7 @@ NAV_GROUPS = [
         ("ventures.html#venture", "Nanotech Innovation", "納米科研技術"),
         ("ventures.html#patents", "Patents", "專利"),
         ("projects.html", "All projects", "所有項目"),
+        ("projects.html#alchemy-lab-x", "Alchemy Lab X", "Alchemy Lab X 化學實驗室"),
     ]),
     # a plain string instead of a list = a direct link with no dropdown
     ("capital", "Capital markets", "資本市場", "us-equities.html"),

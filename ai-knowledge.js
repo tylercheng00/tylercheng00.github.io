@@ -195,9 +195,9 @@ window.TC_AI_KNOWLEDGE = {
       id: "games",
       title: "Games & side projects",
       keys: ["game", "crossroads", "alchemy", "人生遊戲", "交叉點"],
-      detail_en: "Life game Crossroads (game.html); Alchemy Lab X chemistry game under games/alchemy-lab-x/; DAWN-2 concept launch vehicle and AI Red-Teaming Lab cards on projects.html.",
-      detail_zh: "人生遊戲交叉點 game.html；化學小遊戲 games/alchemy-lab-x/；另有曙光二號概念火箭與 AI 紅隊實驗室卡片。",
-      links: ["https://tylercheng00.github.io/game.html", "https://tylercheng00.github.io/games/alchemy-lab-x/"],
+      detail_en: "Life game Crossroads (game.html); Alchemy Lab X chemistry game under games/alchemy-lab-x/ (also in About and Ventures menus, Projects #alchemy-lab-x, and /games/); DAWN-2 concept launch vehicle and AI Red-Teaming Lab cards on projects.html.",
+      detail_zh: "人生遊戲交叉點 game.html；化學小遊戲 Alchemy Lab X：games/alchemy-lab-x/（關於與創業選單、項目頁 #alchemy-lab-x、/games/ 均可進入）；另有曙光二號概念火箭與 AI 紅隊實驗室卡片。",
+      links: ["https://tylercheng00.github.io/game.html", "https://tylercheng00.github.io/games/alchemy-lab-x/", "https://tylercheng00.github.io/games/", "https://tylercheng00.github.io/projects.html#alchemy-lab-x"],
     },
     {
       id: "ai-desk",

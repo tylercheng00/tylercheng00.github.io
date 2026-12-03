@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 實驗室｜Tyler Cheng</title>
+  <meta name="description" content="給中學生的 AI 體驗：在瀏覽器裡訓練一個真的小網絡，看見它為什麼認錯，以及它如何只靠數字符接下一字。可以走進模型，有 VR 頭戴裝置也可以戴上。">
+  <meta name="theme-color" content="#0f1b2d">
+  <style>
+    :root { --bg:#0f1b2d; --panel:#16263d; --line:#2c4467; --text:#eaf2ff; --muted:#9db0cc; --accent:#4fd1a5; --gold:#e4b15a; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:radial-gradient(ellipse at top, #1d3a63, var(--bg) 62%); color:var(--text); font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 20px 16px 64px; }
+    a.back { color: var(--muted); text-decoration: none; font-size: 14px; }
+    h1 { font-size: clamp(26px, 4vw, 36px); margin: 14px 0 6px; }
+    .sub { color: var(--muted); margin: 0 0 16px; line-height: 1.5; }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .tabs button, button { font: inherit; color: var(--text); background: #12304c; border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
+    .tabs button.on { background: var(--accent); color: #062018; border-color: transparent; font-weight: 700; }
+    button.gold { background: var(--gold); color: #1b1406; border-color: transparent; font-weight: 700; }
+    .panel { display: none; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+    .panel.on { display: block; }
+    .grid { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 16px; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+    canvas.pad { width: 100%; height: auto; background: #f7f4ee; border-radius: 12px; touch-action: none; cursor: crosshair; image-rendering: pixelated; }
+    .bars { display: grid; gap: 8px; }
+    .bar { display: grid; grid-template-columns: 52px 1fr 52px; gap: 8px; align-items: center; font-size: 14px; }
+    .track { height: 12px; background: #0d1a2c; border-radius: 99px; overflow: hidden; }
+    .track span { display: block; height: 100%; background: var(--accent); width: 0; }
+    .nums { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 12px; }
+    .note { color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .score { margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: #0d1a2c; }
+    textarea, input[type="text"] { width: 100%; font: inherit; color: var(--text); background: #0d1a2c; border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+    #walkview { width: 100%; height: 420px; display: block; background: #07121f; border-radius: 12px; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+    .quiz button { margin: 4px 6px 0 0; }
+    .good { color: var(--accent); }
+    .bad { color: #ff8d8d; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="../">← 遊戲 Games</a>
+    <h1>AI 實驗室</h1>
+    <p class="sub">給中學生。這裡沒有假裝成真人的聊天機械人。你會訓練一個真的在做加減法的小網絡，看見它認錯的原因，再走進那些數字裡面。有 VR 頭戴裝置時可以戴上，沒有就用鍵盤在場景裡走。</p>
+    <div class="tabs">
+      <button type="button" class="on" data-tab="see">1 · 它看見的格子</button>
+      <button type="button" data-tab="next">2 · 下一個字</button>
+      <button type="button" data-tab="walk">3 · 走進模型</button>
+    </div>
+
+    <section class="panel on" id="see">
+      <div class="grid">
+        <div>
+          <canvas class="pad" id="pad" width="320" height="320"></canvas>
+          <div class="row">
+            <button type="button" id="clear">清空</button>
+            <button type="button" id="bias">只用左邊的圓再訓練</button>
+            <button type="button" id="fair">恢復公平教材</button>
+          </div>
+          <p class="note" id="trainNote">正在訓練……</p>
+        </div>
+        <div>
+          <h2>四個分數，加起來是 1</h2>
+          <div class="bars" id="bars"></div>
+          <p class="note" id="guess">畫一個圓、一條直線，或一個轉角。</p>
+          <div class="score" id="mission">任務：畫到「圓」的分數高過 0.70。</div>
+          <div class="quiz" id="quiz">
+            <p>問：模型看見的是你的畫，還是 16×16 格裡的數字？</p>
+            <button type="button" data-q="1" data-ok="0">是那幅畫本身</button>
+            <button type="button" data-q="1" data-ok="1">是格子裡的數字</button>
+            <p>問：右邊的圓被認錯，主要是因為什麼？</p>
+            <button type="button" data-q="2" data-ok="0">網絡突然變笨</button>
+            <button type="button" data-q="2" data-ok="1">教材裡的圓都畫在左邊，它記住了位置</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="next">
+      <h2>它沒有讀懂句子，它在數</h2>
+      <p class="note">下面這個模型只做一件事：在一份我寫的短文裡，數「這個字後面出現過哪些字」。沒有詞彙表以外的知識，也不會查資料。你打字，它用真實的次數算出下一個字的機率。</p>
+      <input id="typed" type="text" value="今天" maxlength="40">
+      <div class="bars" id="nextbars" style="margin-top:12px"></div>
+      <div class="row">
+        <button type="button" class="gold" id="take">接下一個最常見的字</button>
+        <button type="button" id="sample">按機率抽一個</button>
+      </div>
+      <p class="note" id="countNote"></p>
+      <div class="quiz">
+        <p>問：它接下去的字，代表它明白你的意思嗎？</p>
+        <button type="button" data-q="3" data-ok="0">明白，所以它會回答問題</button>
+        <button type="button" data-q="3" data-ok="1">不明白。它只是在重複數過的搭配</button>
+      </div>
+    </section>
+
+    <section class="panel" id="walk">
+      <h2>走進現在這個模型</h2>
+      <p class="note">球的亮度是這一刻的真實數字：左邊 8×8 是你的畫被縮小後的格子，中間 16 顆是隱藏層（數字大於 0 才會亮），右邊 4 顆是四個分數。WASD 移動，滑鼠拖曳環視。這不是另一套動畫。</p>
+      <div class="row">
+        <button type="button" id="vr">進入 VR（有頭戴裝置才會成功）</button>
+        <button type="button" id="toIn">傳送到輸入層</button>
+        <button type="button" id="toHid">隱藏層</button>
+        <button type="button" id="toOut">輸出層</button>
+      </div>
+      <canvas id="walkview"></canvas>
+      <p class="note" id="vrNote"></p>
+    </section>
+    <p class="score" id="score">測驗 0 / 3</p>
+  </main>
+  <script src="../../assets/vendor/three-r128.min.js"></script>
+  <script>
+(function () {
+  const N = 16, IN = N * N, H = 16, OUT = 4, LABELS = ["圓", "直線", "轉角", "空白"];
+  const pad = document.getElementById("pad");
+  const pctx = pad.getContext("2d");
+  const img = new Float32Array(IN);
+  let w1, b1, w2, b2, lastProb = [0.25, 0.25, 0.25, 0.25], lastHid = new Array(H).fill(0);
+  let points = 0;
+  const answered = new Set();
+
+  function rand() { return Math.random() * 0.4 - 0.2; }
+  function blankNet() {
+    w1 = Array.from({ length: H }, () => Float32Array.from({ length: IN }, rand));
+    b1 = new Float32Array(H);
+    w2 = Array.from({ length: OUT }, () => Float32Array.from({ length: H }, rand));
+    b2 = new Float32Array(OUT);
+  }
+  function setp(buf, x, y, v) {
+    if (x < 0 || y < 0 || x >= N || y >= N) return;
+    const i = y * N + x;
+    if (buf[i] < v) buf[i] = v;
+  }
+  function sample(kind, biased) {
+    const buf = new Float32Array(IN);
+    if (kind === 0) {
+      const cx = biased ? 3.5 + Math.random() * 2 : 5 + Math.random() * 6;
+      const cy = 5 + Math.random() * 6, r = 3.2 + Math.random() * 2;
+      for (let a = 0; a < 48; a++) {
+        const t = a / 48 * Math.PI * 2;
+        setp(buf, (cx + r * Math.cos(t)) | 0, (cy + r * Math.sin(t)) | 0, 1);
+      }
+    } else if (kind === 1) {
+      const c = 3 + (Math.random() * 9) | 0;
+      if (Math.random() < 0.5) for (let x = 0; x < N; x++) setp(buf, x, c, 1);
+      else for (let y = 0; y < N; y++) setp(buf, c, y, 1);
+    } else if (kind === 2) {
+      const x0 = 3 + (Math.random() * 5) | 0, y0 = 3 + (Math.random() * 5) | 0;
+      for (let x = x0; x < N - 1; x++) setp(buf, x, y0, 1);
+      for (let y = y0; y < N - 1; y++) setp(buf, x0, y, 1);
+    } else {
+      for (let k = 0; k < (Math.random() * 4) | 0; k++) setp(buf, (Math.random() * N) | 0, (Math.random() * N) | 0, 0.4);
+    }
+    return buf;
+  }
+  function forward(x) {
+    const hid = new Array(H);
+    for (let i = 0; i < H; i++) {
+      let s = b1[i], row = w1[i];
+      for (let j = 0; j < IN; j++) s += row[j] * x[j];
+      hid[i] = s > 0 ? s : 0;
+    }
+    const logits = new Array(OUT);
+    for (let i = 0; i < OUT; i++) {
+      let s = b2[i], row = w2[i];
+      for (let j = 0; j < H; j++) s += row[j] * hid[j];
+      logits[i] = s;
+    }
+    const m = Math.max.apply(null, logits);
+    const ex = logits.map(v => Math.exp(v - m));
+    const Z = ex.reduce((a, b) => a + b, 0);
+    return { hid, prob: ex.map(v => v / Z) };
+  }
+  function teach(x, y, lr) {
+    const { hid, prob } = forward(x);
+    const dlog = prob.map((p, i) => p - (i === y ? 1 : 0));
+    const dhid = new Array(H).fill(0);
+    for (let j = 0; j < H; j++) for (let i = 0; i < OUT; i++) dhid[j] += dlog[i] * w2[i][j];
+    for (let i = 0; i < OUT; i++) {
+      for (let j = 0; j < H; j++) w2[i][j] -= lr * dlog[i] * hid[j];
+      b2[i] -= lr * dlog[i];
+    }
+    for (let j = 0; j < H; j++) {
+      if (hid[j] <= 0) continue;
+      const g = dhid[j], row = w1[j];
+      for (let k = 0; k < IN; k++) row[k] -= lr * g * x[k];
+      b1[j] -= lr * g;
+    }
+  }
+  function train(biased) {
+    blankNet();
+    const steps = 2500;
+    for (let n = 0; n < steps; n++) {
+      let y = (Math.random() * 4) | 0;
+      if (biased && y === 2) y = 3;
+      teach(sample(y, biased && y === 0), y, 0.12);
+    }
+    let ok = 0;
+    for (let n = 0; n < 40; n++) {
+      const y = biased ? [0, 1, 3][(Math.random() * 3) | 0] : (Math.random() * 4) | 0;
+      const { prob } = forward(sample(y, biased && y === 0));
+      if (prob.indexOf(Math.max.apply(null, prob)) === y) ok++;
+    }
+    document.getElementById("trainNote").textContent = (biased
+      ? "已用偏的教材再訓練：圓只出現在左邊。自測 " + ok + " / 40。再在右邊畫一個圓看看。"
+      : "公平教材訓練完成。四類各畫在格子的不同位置。自測 " + ok + " / 40。網絡有 " + (IN * H + H * OUT) + " 個權重，全部在你的瀏覽器裡算完。");
+    classify();
+  }
+  function paint() {
+    pctx.fillStyle = "#f7f4ee";
+    pctx.fillRect(0, 0, 320, 320);
+    const cell = 320 / N;
+    for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+      const v = img[y * N + x];
+      if (v > 0) {
+        pctx.fillStyle = "rgba(15,27,45," + v + ")";
+        pctx.fillRect(x * cell, y * cell, cell, cell);
+      }
+    }
+  }
+  function classify() {
+    const out = forward(img);
+    lastProb = out.prob; lastHid = out.hid;
+    const bars = document.getElementById("bars");
+    bars.innerHTML = LABELS.map((name, i) => {
+      const p = out.prob[i];
+      return "<div class=\"bar\"><span>" + name + "</span><div class=\"track\"><span style=\"width:" + (p * 100) + "%\"></span></div><span class=\"nums\">" + p.toFixed(2) + "</span></div>";
+    }).join("");
+    const top = out.prob.indexOf(Math.max.apply(null, out.prob));
+    document.getElementById("guess").textContent = "它現在猜「" + LABELS[top] + "」。分數不是信心的感覺，是這一層softmax 算出來的比例。";
+    const mission = document.getElementById("mission");
+    if (out.prob[0] >= 0.7) { mission.textContent = "任務完成：圓的分數是 " + out.prob[0].toFixed(2) + "。"; mission.className = "score good"; }
+    else { mission.textContent = "任務：畫到「圓」的分數高過 0.70。現在是 " + out.prob[0].toFixed(2) + "。"; mission.className = "score"; }
+    if (walkReady) syncWalk();
+  }
+  function ink(px, py) {
+    const cell = 320 / N;
+    const x = px / cell, y = py / cell;
+    for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+      const d = Math.hypot(dx, dy);
+      setp(img, Math.round(x + dx), Math.round(y + dy), d === 0 ? 1 : 0.55);
+    }
+    paint(); classify();
+  }
+  let drawing = false;
+  pad.addEventListener("pointerdown", e => { drawing = true; pad.setPointerCapture(e.pointerId); const r = pad.getBoundingClientRect(); ink(e.clientX - r.left, e.clientY - r.top); });
+  pad.addEventListener("pointermove", e => { if (!drawing) return; const r = pad.getBoundingClientRect(); ink((e.clientX - r.left) * 320 / r.width, (e.clientY - r.top) * 320 / r.height); });
+  pad.addEventListener("pointerup", () => { drawing = false; });
+  document.getElementById("clear").onclick = () => { img.fill(0); paint(); classify(); };
+  document.getElementById("bias").onclick = () => train(true);
+  document.getElementById("fair").onclick = () => train(false);
+
+  const CORPUS = "今天科學課做實驗。今天天氣晴朗。科學課要寫紀錄。實驗要先寫假設。假設要可以被推翻。天氣晴朗適合出外。出外觀察植物。植物需要陽光。陽光來自恆星。恆星不是行星。行星繞著恆星。中學生可以學會模型。模型只是一組數字。數字來自教材。教材如果偏了模型就偏。模型不會自己明白。明白是人的工作。工作要核對結果。結果要寫下來。寫下來才可以檢查。檢查以後再改。";
+  const counts = new Map();
+  for (let i = 0; i < CORPUS.length - 1; i++) {
+    const a = CORPUS[i], b = CORPUS[i + 1];
+    if (!counts.has(a)) counts.set(a, new Map());
+    const m = counts.get(a);
+    m.set(b, (m.get(b) || 0) + 1);
+  }
+  function nextOf(ch) {
+    const m = counts.get(ch);
+    if (!m) return [];
+    const total = Array.from(m.values()).reduce((a, b) => a + b, 0);
+    return Array.from(m.entries()).map(([c, n]) => ({ c, n, p: n / total })).sort((a, b) => b.n - a.n);
+  }
+  function showNext() {
+    const text = document.getElementById("typed").value;
+    const ch = text.slice(-1);
+    const list = ch ? nextOf(ch) : [];
+    document.getElementById("countNote").textContent = ch ? ("「" + ch + "」在教材裡後面總共出現 " + list.reduce((a, x) => a + x.n, 0) + " 次。") : "先打一個字。";
+    document.getElementById("nextbars").innerHTML = (list.slice(0, 6).map(item =>
+      "<div class=\"bar\"><span>" + item.c + "</span><div class=\"track\"><span style=\"width:" + (item.p * 100) + "%\"></span></div><span class=\"nums\">" + item.n + " 次</span></div>"
+    ).join("")) || "<p class=\"note\">這個字在教材裡沒有下一個字。</p>";
+    return list;
+  }
+  document.getElementById("typed").addEventListener("input", showNext);
+  document.getElementById("take").onclick = () => {
+    const list = showNext();
+    if (list[0]) document.getElementById("typed").value += list[0].c;
+    showNext();
+  };
+  document.getElementById("sample").onclick = () => {
+    const list = showNext();
+    let r = Math.random(), acc = 0, pick = list[0];
+    for (const item of list) { acc += item.p; if (r <= acc) { pick = item; break; } }
+    if (pick) document.getElementById("typed").value += pick.c;
+    showNext();
+  };
+
+  document.querySelectorAll(".quiz button").forEach(btn => {
+    btn.onclick = () => {
+      const q = btn.dataset.q;
+      if (answered.has(q)) return;
+      answered.add(q);
+      const ok = btn.dataset.ok === "1";
+      btn.classList.add(ok ? "good" : "bad");
+      if (ok) points++;
+      document.getElementById("score").textContent = "測驗 " + points + " / 3" + (ok ? "" : "　這題再看一次上面的數字。");
+    };
+  });
+
+  document.querySelectorAll(".tabs button").forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll(".tabs button").forEach(b => b.classList.remove("on"));
+      document.querySelectorAll(".panel").forEach(p => p.classList.remove("on"));
+      btn.classList.add("on");
+      document.getElementById(btn.dataset.tab).classList.add("on");
+      if (btn.dataset.tab === "walk") startWalk();
+    };
+  });
+
+  let walkReady = false, renderer, scene, camera, yaw = 0, pitch = 0, keys = new Set();
+  let sprites = [];
+  const spots = window.THREE ? {
+    inn: new THREE.Vector3(-6, 1.6, 6),
+    hid: new THREE.Vector3(0, 1.6, 8),
+    out: new THREE.Vector3(6, 1.6, 6)
+  } : { inn: null, hid: null, out: null };
+  function startWalk() {
+    if (walkReady || !window.THREE) {
+      if (!window.THREE) document.getElementById("vrNote").textContent = "3D 程式沒有載入。上面兩個分頁的數字仍然是真的。";
+      return;
+    }
+    const canvas = document.getElementById("walkview");
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true });
+    renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
+    renderer.xr.enabled = true;
+    scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x07121f);
+    camera = new THREE.PerspectiveCamera(70, 16 / 9, 0.08, 80);
+    const fit = () => {
+      const w = canvas.clientWidth || 640;
+      renderer.setSize(w, 420, false);
+      camera.aspect = w / 420;
+      camera.updateProjectionMatrix();
+    };
+    fit();
+    requestAnimationFrame(fit);
+    camera.position.copy(spots.out);
+    scene.add(new THREE.HemisphereLight(0x9ec4e4, 0x102033, 0.9));
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 24), new THREE.MeshLambertMaterial({ color: 0x102033 }));
+    floor.rotation.x = -Math.PI / 2;
+    scene.add(floor);
+    function node(x, y, z, color) {
+      const mesh = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12), new THREE.MeshLambertMaterial({ color: color, emissive: color, emissiveIntensity: 0.2 }));
+      mesh.position.set(x, y, z);
+      scene.add(mesh);
+      return mesh;
+    }
+    function label(text, x, y, z) {
+      const c = document.createElement("canvas");
+      c.width = 256; c.height = 64;
+      const g = c.getContext("2d");
+      g.fillStyle = "#eaf2ff"; g.font = "28px sans-serif"; g.fillText(text, 8, 40);
+      const tex = new THREE.CanvasTexture(c);
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.4), new THREE.MeshBasicMaterial({ map: tex, transparent: true }));
+      m.position.set(x, y, z);
+      scene.add(m);
+    }
+    label("輸入 8×8", -6, 3.2, 0);
+    label("隱藏層 16", 0, 3.2, 0);
+    label("輸出 4", 6, 3.2, 0);
+    for (let i = 0; i < 64; i++) sprites.push({ kind: "in", i: i, mesh: node(-6 + (i % 8) * 0.42 - 1.4, 0.4 + ((i / 8) | 0) * 0.42, 0, 0x4fd1a5) });
+    for (let i = 0; i < H; i++) sprites.push({ kind: "h", i: i, mesh: node(-1.2 + (i % 8) * 0.4, 0.6 + ((i / 8) | 0) * 0.7, 0, 0xe4b15a) });
+    for (let i = 0; i < OUT; i++) {
+      const mesh = node(6, 0.6 + i * 0.7, 0, 0x8ec6ff);
+      mesh.scale.setScalar(1.6);
+      sprites.push({ kind: "o", i: i, mesh: mesh });
+      label(LABELS[i], 7.2, 0.6 + i * 0.7, 0);
+    }
+    walkReady = true;
+    syncWalk();
+    const clock = new THREE.Clock();
+    renderer.setAnimationLoop(() => {
+      const dt = Math.min(clock.getDelta(), 0.05);
+      if (!renderer.xr.isPresenting) {
+        yaw += (keys.has("arrowleft") ? 1 : 0) - (keys.has("arrowright") ? 1 : 0);
+        const sp = 2.2;
+        const dir = new THREE.Vector3(Math.sin(lookX), 0, Math.cos(lookX));
+        if (keys.has("w")) camera.position.addScaledVector(dir, sp * dt);
+        if (keys.has("s")) camera.position.addScaledVector(dir, -sp * dt);
+        const strafe = new THREE.Vector3(dir.z, 0, -dir.x);
+        if (keys.has("a")) camera.position.addScaledVector(strafe, sp * dt);
+        if (keys.has("d")) camera.position.addScaledVector(strafe, -sp * dt);
+        camera.position.y = 1.6;
+        camera.lookAt(camera.position.x + Math.sin(lookX) * Math.cos(lookY), 1.6 + Math.sin(lookY), camera.position.z + Math.cos(lookX) * Math.cos(lookY));
+      }
+      renderer.render(scene, camera);
+    });
+  }
+  let lookX = 0, lookY = 0, dragging = false, lx = 0, ly = 0;
+  function syncWalk() {
+    const pool = [];
+    for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) {
+      let m = 0;
+      for (let dy = 0; dy < 2; dy++) for (let dx = 0; dx < 2; dx++) m = Math.max(m, img[(y * 2 + dy) * N + (x * 2 + dx)]);
+      pool.push(m);
+    }
+    sprites.forEach(s => {
+      let v = 0;
+      if (s.kind === "in") v = pool[s.i] || 0;
+      else if (s.kind === "h") v = Math.min(1, (lastHid[s.i] || 0) / 5);
+      else v = lastProb[s.i] || 0;
+      s.mesh.material.emissiveIntensity = 0.15 + v * 1.4;
+      const sc = s.kind === "o" ? 1.1 + v : 0.7 + v * 0.8;
+      s.mesh.scale.setScalar(sc);
+    });
+  }
+  document.getElementById("walkview").addEventListener("pointerdown", e => { dragging = true; lx = e.clientX; ly = e.clientY; });
+  addEventListener("pointerup", () => { dragging = false; });
+  addEventListener("pointermove", e => {
+    if (!dragging) return;
+    lookX -= (e.clientX - lx) * 0.005;
+    lookY = Math.max(-1, Math.min(1, lookY - (e.clientY - ly) * 0.005));
+    lx = e.clientX; ly = e.clientY;
+  });
+  addEventListener("keydown", e => keys.add(e.key.toLowerCase()));
+  addEventListener("keyup", e => keys.delete(e.key.toLowerCase()));
+  function teleport(v) { if (camera) camera.position.copy(v); }
+  document.getElementById("toIn").onclick = () => teleport(spots.inn);
+  document.getElementById("toHid").onclick = () => teleport(spots.hid);
+  document.getElementById("toOut").onclick = () => teleport(spots.out);
+  document.getElementById("vr").onclick = async () => {
+    const note = document.getElementById("vrNote");
+    if (!navigator.xr || !renderer) { note.textContent = "這部裝置沒有 WebXR。用 WASD 和滑鼠走同一場景，數字是一樣的。"; return; }
+    try {
+      const ok = await navigator.xr.isSessionSupported("immersive-vr");
+      if (!ok) { note.textContent = "瀏覽器沒有可用的 VR 頭戴裝置。場景本身已經是那個模型。"; return; }
+      const session = await navigator.xr.requestSession("immersive-vr");
+      renderer.xr.setSession(session);
+      note.textContent = "已進入 VR。看到的球就是現在這幅畫的激活值。";
+    } catch (err) {
+      note.textContent = "未能開啟 VR。" ;
+    }
+  };
+
+  paint();
+  setTimeout(() => train(false), 30);
+  showNext();
+  window.AILAB = { img, forward: () => forward(img), labels: LABELS };
+})();
+  </script>
+</body>
+</html>

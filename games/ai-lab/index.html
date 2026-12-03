@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI 實驗室｜Tyler Cheng</title>
-  <meta name="description" content="給中學生的 AI 體驗：在瀏覽器裡訓練一個真的小網絡，看見它為什麼認錯，以及它如何只靠數字符接下一字。可以走進模型，有 VR 頭戴裝置也可以戴上。">
+  <meta name="description" content="AI 產業體驗：在瀏覽器裡訓練一個真的小網絡，看見它為什麼認錯，以及它如何只靠數字符接下一字。可以走進模型，有 VR 頭戴裝置也可以戴上。">
   <meta name="theme-color" content="#0f1b2d">
   <style>
     :root { --bg:#0f1b2d; --panel:#16263d; --line:#2c4467; --text:#eaf2ff; --muted:#9db0cc; --accent:#4fd1a5; --gold:#e4b15a; }
@@ -42,7 +42,7 @@
   <main class="wrap">
     <a class="back" href="../">← 遊戲 Games</a>
     <h1>AI 實驗室</h1>
-    <p class="sub">給中學生。這裡沒有假裝成真人的聊天機械人。你會訓練一個真的在做加減法的小網絡，看見它認錯的原因，再走進那些數字裡面。有 VR 頭戴裝置時可以戴上，沒有就用鍵盤在場景裡走。</p>
+    <p class="sub">AI 產業裡的模型，縮小到你可以親手算。這裡沒有假裝成真人的聊天機械人。你會訓練一個真的在做加減法的小網絡，看見它認錯的原因，再走進那些數字裡面。有 VR 頭戴裝置時可以戴上，沒有就用鍵盤在場景裡走。</p>
     <div class="tabs">
       <button type="button" class="on" data-tab="see">1 · 它看見的格子</button>
       <button type="button" data-tab="next">2 · 下一個字</button>
@@ -250,7 +250,7 @@
   document.getElementById("bias").onclick = () => train(true);
   document.getElementById("fair").onclick = () => train(false);
 
-  const CORPUS = "今天科學課做實驗。今天天氣晴朗。科學課要寫紀錄。實驗要先寫假設。假設要可以被推翻。天氣晴朗適合出外。出外觀察植物。植物需要陽光。陽光來自恆星。恆星不是行星。行星繞著恆星。中學生可以學會模型。模型只是一組數字。數字來自教材。教材如果偏了模型就偏。模型不會自己明白。明白是人的工作。工作要核對結果。結果要寫下來。寫下來才可以檢查。檢查以後再改。";
+  const CORPUS = "今天科學課做實驗。今天天氣晴朗。科學課要寫紀錄。實驗要先寫假設。假設要可以被推翻。天氣晴朗適合出外。出外觀察植物。植物需要陽光。陽光來自恆星。恆星不是行星。行星繞著恆星。行業會用到模型。模型只是一組數字。數字來自教材。教材如果偏了模型就偏。模型不會自己明白。明白是人的工作。工作要核對結果。結果要寫下來。寫下來才可以檢查。檢查以後再改。";
   const counts = new Map();
   for (let i = 0; i < CORPUS.length - 1; i++) {
     const a = CORPUS[i], b = CORPUS[i + 1];

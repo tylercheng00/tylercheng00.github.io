@@ -121,6 +121,7 @@ NAV = [
     ("about.html", "About", "關於", "about"),
     ("ventures.html", "Ventures", "創業", "ventures"),
     ("projects.html", "Projects", "項目", "projects"),
+    ("services.html", "Advisory", "顧問服務", "services"),
     ("insights/", "Insights", "觀點", "insights"),
     ("news.html", "News", "新聞", "news"),
     ("markets.html", "Stock markets", "股票市場", "markets"),
@@ -157,7 +158,10 @@ NAV_GROUPS = [
         ("projects.html#alchemy-lab-x", "Alchemy Lab X", "Alchemy Lab X 化學實驗室"),
     ]),
     # a plain string instead of a list = a direct link with no dropdown
-    ("capital", "Capital markets", "資本市場", "us-equities.html"),
+    ("capital", "Capital markets", "資本市場", [
+        ("us-equities.html", "US listing & M&A", "美股上市及併購"),
+        ("services.html", "Advisory", "顧問服務"),
+    ]),
     ("markets", "Stock markets", "股票市場", [
         ("markets.html", "Stock markets", "股票市場"),
         (ASSET_BOOK, "Asset Book", "資產簿"),
@@ -504,7 +508,7 @@ def main():
     home.write_text(h2, encoding="utf-8")
 
     # grouped header menu on the hand-written pages
-    for name in ("index.html", "about.html", "ventures.html", "projects.html", "us-equities.html", "contact.html"):
+    for name in ("index.html", "about.html", "ventures.html", "projects.html", "us-equities.html", "services.html", "contact.html"):
         f = ROOT / name
         s = f.read_text(encoding="utf-8")
         s2, n = re.subn(r"(<!-- nav:start -->).*?(\n\s*<!-- nav:end -->)",

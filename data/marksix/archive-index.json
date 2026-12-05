@@ -2,6 +2,12 @@
   "latest": "latest-report.json",
   "items": [
     {
+      "date": "2026-12-08",
+      "file": "archive-2026-12-08.json",
+      "drawNo": "26/128",
+      "note": "next-draw desk after 26/128 (Tue 2026-12-08)"
+    },
+    {
       "date": "2026-12-05",
       "file": "archive-2026-12-05.json",
       "drawNo": "26/127",

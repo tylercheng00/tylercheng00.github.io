@@ -583,8 +583,8 @@ def main():
                    '\n  <script src="https://js.puter.com/v2/"></script>'), encoding="utf-8")
     (ROOT / "sites.html").write_text(fragment_page(
         "sites",
-        title="Sites · 網站 — Personal site, Future City, Cheng Studio, Yuzu Meow, NudgePay | 鄭迪珉 Tyler Cheng",
-        description="A directory of Tyler Cheng's live sites: personal site, Tyler's Future City, Cheng Studio, Yuzu Meow and NudgePay.",
+        title="Sites · 網站 — Personal, notes, Nanotech, Meow Pet Shops, Future City | 鄭迪珉 Tyler Cheng",
+        description="Tyler Cheng's sites: personal site, market notes, Nanotech Innovation, Meow Pet Shops, Tyler's Future City, Cheng Studio, NudgePay and Frontier Atlas.",
         og_type="website"), encoding="utf-8")
     # Android app (Play Store, Trusted Web Activity): the free check only, no site menu, no payment
     app = fragment_page(

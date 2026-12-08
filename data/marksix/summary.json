@@ -1,166 +1,170 @@
 {
-  "historyCount": 3405,
+  "historyCount": 3406,
   "era": "49-ball since 2002",
   "from": "2002-07-04",
-  "to": "2026-12-05",
-  "sourceNote": "26/128 from lottery.hk / marksixinfo / hkcd / on.cc cross-check (upstream CDN lag); research desk only",
+  "to": "2026-12-08",
+  "sourceNote": "26/129 from lottery.hk / weekendhk / hk01 / singtao cross-check (upstream CDN + marksixinfo still at 26/128); research desk only",
   "latest": {
-    "drawNo": "26/128",
-    "date": "2026-12-05",
+    "drawNo": "26/129",
+    "date": "2026-12-08",
     "main": [
-      15,
-      23,
-      25,
-      28,
-      39,
-      40
+      5,
+      8,
+      11,
+      34,
+      35,
+      43
     ],
-    "special": 29
+    "special": 21
   },
   "oddPct": 50.44,
   "evenPct": 49.56,
   "zones": {
-    "small": 32.84,
-    "mid": 35.12,
+    "small": 32.85,
+    "mid": 35.11,
     "large": 32.04
   },
   "sumMean": 149.3,
   "sumStd": 32.9,
   "sumMin": 27,
   "sumMax": 258,
-  "expectedFreqPerBall": 416.94,
+  "expectedFreqPerBall": 417.06,
   "adjacentGapRatePct": 12.3,
   "topFreq": [
     {
       "n": 49,
       "count": 459,
-      "ratePct": 2.247,
-      "vsUniformPct": 10.09
+      "ratePct": 2.246,
+      "vsUniformPct": 10.06
     },
     {
       "n": 28,
       "count": 457,
-      "ratePct": 2.237,
-      "vsUniformPct": 9.61
+      "ratePct": 2.236,
+      "vsUniformPct": 9.58
     },
     {
       "n": 30,
       "count": 457,
-      "ratePct": 2.237,
-      "vsUniformPct": 9.61
+      "ratePct": 2.236,
+      "vsUniformPct": 9.58
     },
     {
       "n": 22,
       "count": 450,
-      "ratePct": 2.203,
-      "vsUniformPct": 7.93
+      "ratePct": 2.202,
+      "vsUniformPct": 7.9
     },
     {
       "n": 9,
       "count": 447,
-      "ratePct": 2.188,
-      "vsUniformPct": 7.21
+      "ratePct": 2.187,
+      "vsUniformPct": 7.18
     },
     {
       "n": 24,
       "count": 441,
-      "ratePct": 2.159,
-      "vsUniformPct": 5.77
+      "ratePct": 2.158,
+      "vsUniformPct": 5.74
     },
     {
       "n": 18,
       "count": 435,
       "ratePct": 2.129,
-      "vsUniformPct": 4.33
+      "vsUniformPct": 4.3
     },
     {
       "n": 32,
       "count": 435,
       "ratePct": 2.129,
-      "vsUniformPct": 4.33
+      "vsUniformPct": 4.3
     },
     {
       "n": 1,
       "count": 434,
       "ratePct": 2.124,
-      "vsUniformPct": 4.09
+      "vsUniformPct": 4.06
     },
     {
       "n": 21,
       "count": 434,
       "ratePct": 2.124,
-      "vsUniformPct": 4.09
+      "vsUniformPct": 4.06
     }
   ],
   "bottomFreq": [
     {
-      "n": 19,
-      "count": 379,
-      "ratePct": 1.855,
-      "vsUniformPct": -9.1
-    },
-    {
       "n": 41,
       "count": 379,
       "ratePct": 1.855,
-      "vsUniformPct": -9.1
+      "vsUniformPct": -9.13
+    },
+    {
+      "n": 19,
+      "count": 379,
+      "ratePct": 1.855,
+      "vsUniformPct": -9.13
     },
     {
       "n": 43,
-      "count": 390,
-      "ratePct": 1.909,
-      "vsUniformPct": -6.46
+      "count": 391,
+      "ratePct": 1.913,
+      "vsUniformPct": -6.25
     },
     {
       "n": 5,
-      "count": 392,
-      "ratePct": 1.919,
-      "vsUniformPct": -5.98
+      "count": 393,
+      "ratePct": 1.923,
+      "vsUniformPct": -5.77
     },
     {
       "n": 23,
       "count": 394,
-      "ratePct": 1.929,
-      "vsUniformPct": -5.5
+      "ratePct": 1.928,
+      "vsUniformPct": -5.53
     },
     {
       "n": 27,
       "count": 394,
-      "ratePct": 1.929,
-      "vsUniformPct": -5.5
+      "ratePct": 1.928,
+      "vsUniformPct": -5.53
     },
     {
       "n": 25,
       "count": 401,
-      "ratePct": 1.963,
-      "vsUniformPct": -3.82
-    },
-    {
-      "n": 36,
-      "count": 401,
-      "ratePct": 1.963,
-      "vsUniformPct": -3.82
+      "ratePct": 1.962,
+      "vsUniformPct": -3.85
     },
     {
       "n": 39,
       "count": 401,
-      "ratePct": 1.963,
-      "vsUniformPct": -3.82
+      "ratePct": 1.962,
+      "vsUniformPct": -3.85
+    },
+    {
+      "n": 36,
+      "count": 401,
+      "ratePct": 1.962,
+      "vsUniformPct": -3.85
     },
     {
       "n": 47,
       "count": 402,
-      "ratePct": 1.968,
-      "vsUniformPct": -3.58
+      "ratePct": 1.967,
+      "vsUniformPct": -3.61
     }
   ],
   "topHot50": [
     {
-      "n": 7,
-      "count": 12
+      "n": 11,
+      "count": 11
     },
     {
       "n": 9,
+      "count": 11
+    },
+    {
+      "n": 7,
       "count": 11
     },
     {
@@ -168,16 +172,20 @@
       "count": 11
     },
     {
-      "n": 4,
-      "count": 10
+      "n": 35,
+      "count": 9
     },
     {
-      "n": 11,
-      "count": 10
+      "n": 4,
+      "count": 9
     },
     {
       "n": 29,
-      "count": 10
+      "count": 9
+    },
+    {
+      "n": 8,
+      "count": 8
     },
     {
       "n": 28,
@@ -186,108 +194,110 @@
     {
       "n": 17,
       "count": 8
-    },
-    {
-      "n": 18,
-      "count": 8
-    },
-    {
-      "n": 35,
-      "count": 8
     }
   ],
   "topOmission": [
     {
       "n": 31,
-      "omission": 21
-    },
-    {
-      "n": 34,
-      "omission": 20
+      "omit": 22
     },
     {
       "n": 36,
-      "omission": 18
-    },
-    {
-      "n": 5,
-      "omission": 16
+      "omit": 19
     },
     {
       "n": 16,
-      "omission": 15
+      "omit": 16
     },
     {
       "n": 48,
-      "omission": 15
+      "omit": 16
     },
     {
       "n": 44,
-      "omission": 14
+      "omit": 15
     },
     {
       "n": 19,
-      "omission": 12
+      "omit": 13
     },
     {
       "n": 27,
-      "omission": 12
+      "omit": 13
     },
     {
       "n": 14,
-      "omission": 10
+      "omit": 11
+    },
+    {
+      "n": 21,
+      "omit": 11
+    },
+    {
+      "n": 29,
+      "omit": 11
     }
   ],
   "topSpecial": [
     {
       "n": 13,
-      "count": 89
+      "count": 89,
+      "ratePct": 2.613
     },
     {
       "n": 8,
-      "count": 85
+      "count": 85,
+      "ratePct": 2.496
     },
     {
       "n": 7,
-      "count": 84
+      "count": 84,
+      "ratePct": 2.466
     },
     {
       "n": 10,
-      "count": 84
+      "count": 84,
+      "ratePct": 2.466
     },
     {
       "n": 38,
-      "count": 79
+      "count": 79,
+      "ratePct": 2.319
     },
     {
       "n": 14,
-      "count": 79
+      "count": 79,
+      "ratePct": 2.319
     },
     {
       "n": 42,
-      "count": 78
+      "count": 78,
+      "ratePct": 2.29
     },
     {
       "n": 27,
-      "count": 78
+      "count": 78,
+      "ratePct": 2.29
     },
     {
       "n": 24,
-      "count": 78
+      "count": 78,
+      "ratePct": 2.29
     },
     {
       "n": 2,
-      "count": 78
+      "count": 78,
+      "ratePct": 2.29
     }
   ],
   "colorWaves": {
-    "red": 34.96,
-    "blue": 32.09,
-    "green": 32.95
+    "red": 34.97,
+    "blue": 32.08,
+    "green": 32.96
   },
   "decades": {
-    "1-10": 20.51,
-    "11-20": 20.43,
+    "1-10": 20.52,
+    "11-20": 20.42,
     "21-30": 20.78,
     "31-40": 20.32,
     "41-49": 17.96

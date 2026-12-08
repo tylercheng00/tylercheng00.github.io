@@ -1,65 +1,19 @@
 {
   "latest": "latest-report.json",
   "items": [
-    {
-      "date": "2026-12-08",
-      "file": "archive-2026-12-08.json",
-      "drawNo": "26/128",
-      "note": "next-draw desk after 26/128 (Tue 2026-12-08)"
-    },
-    {
-      "date": "2026-12-05",
-      "file": "archive-2026-12-05.json",
-      "drawNo": "26/127",
-      "note": "next-draw desk after 26/127 (Sat 2026-12-05)"
-    },
-    {
-      "date": "2026-12-03",
-      "file": "archive-2026-12-03.json",
-      "drawNo": "26/126",
-      "note": "next-draw desk after 26/126 (Thu 2026-12-03)"
-    },
-    {
-      "date": "2026-12-01",
-      "file": "archive-2026-12-01.json",
-      "drawNo": "26/125",
-      "note": "next-draw desk after 26/125 (Tue 2026-12-01)"
-    },
-    {
-      "date": "2026-11-28",
-      "file": "archive-2026-11-28.json",
-      "drawNo": "26/124",
-      "note": "next-draw desk: 26/125 on Sat 2026-11-28 (11-26 draw not held)"
-    },
-    {
-      "date": "2026-11-24",
-      "file": "archive-2026-11-24.json",
-      "drawNo": "26/124"
-    },
-    {
-      "date": "2026-11-21",
-      "file": "archive-2026-11-21.json",
-      "drawNo": "26/123"
-    },
-    {
-      "date": "2026-11-17",
-      "file": "archive-2026-11-17.json"
-    },
-    {
-      "date": "2026-11-15",
-      "file": "archive-2026-11-15.json"
-    },
-    {
-      "date": "2026-11-14",
-      "file": "archive-2026-11-14.json"
-    },
-    {
-      "date": "2026-11-12",
-      "file": "archive-2026-11-12.json"
-    },
-    {
-      "date": "2026-11-10",
-      "file": "archive-2026-11-10.json"
-    }
+    "archive-2026-11-10.json",
+    "archive-2026-11-12.json",
+    "archive-2026-11-14.json",
+    "archive-2026-11-15.json",
+    "archive-2026-11-17.json",
+    "archive-2026-11-21.json",
+    "archive-2026-11-24.json",
+    "archive-2026-11-28.json",
+    "archive-2026-12-01.json",
+    "archive-2026-12-03.json",
+    "archive-2026-12-05.json",
+    "archive-2026-12-08.json",
+    "archive-2026-12-10.json",
+    "archive-index.json"
   ]
 }

@@ -7,7 +7,7 @@
   var PRICE = "HK$198";
   var WA = "https://wa.me/85298229572";
   var DATA = "data/marksix/";
-  var DATA_VER = "20261210-26-130-desk-1212";
+  var DATA_VER = "20261212-26-131-desk-1215";
   var unlocked = false;
   try {
     sessionStorage.removeItem("tc_member_session");

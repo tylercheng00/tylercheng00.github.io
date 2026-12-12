@@ -1,157 +1,157 @@
 {
-  "historyCount": 3407,
+  "historyCount": 3408,
   "era": "49-ball since 2002",
   "from": "2002-07-04",
-  "to": "2026-12-10",
-  "sourceNote": "26/130 from lottery.hk / hk01 / stheadline / star539 cross-check (upstream CDN still at 26/129); research desk only",
+  "to": "2026-12-12",
+  "sourceNote": "26/131 from lottery.hk / TVB / hk01 / stheadline / marksixinfo cross-check (upstream CDN still at 26/130); research desk only",
   "latest": {
-    "drawNo": "26/130",
-    "date": "2026-12-10",
+    "drawNo": "26/131",
+    "date": "2026-12-12",
     "main": [
-      11,
-      15,
-      25,
-      28,
-      31,
-      32
+      4,
+      13,
+      18,
+      36,
+      39,
+      47
     ],
-    "special": 44
+    "special": 11
   },
   "oddPct": 50.45,
   "evenPct": 49.55,
   "zones": {
     "small": 32.85,
-    "mid": 35.12,
-    "large": 32.03
+    "mid": 35.11,
+    "large": 32.04
   },
   "sumMean": 149.3,
   "sumStd": 32.9,
   "sumMin": 27,
   "sumMax": 258,
-  "expectedFreqPerBall": 417.18,
+  "expectedFreqPerBall": 417.31,
   "adjacentGapRatePct": 12.3,
   "topFreq": [
     {
       "n": 49,
       "count": 459,
       "ratePct": 2.245,
-      "vsUniformPct": 10.02
+      "vsUniformPct": 9.99
     },
     {
       "n": 28,
       "count": 458,
       "ratePct": 2.24,
-      "vsUniformPct": 9.78
+      "vsUniformPct": 9.75
     },
     {
       "n": 30,
       "count": 457,
-      "ratePct": 2.236,
-      "vsUniformPct": 9.54
+      "ratePct": 2.235,
+      "vsUniformPct": 9.51
     },
     {
       "n": 22,
       "count": 450,
       "ratePct": 2.201,
-      "vsUniformPct": 7.87
+      "vsUniformPct": 7.83
     },
     {
       "n": 9,
       "count": 447,
-      "ratePct": 2.187,
-      "vsUniformPct": 7.15
+      "ratePct": 2.186,
+      "vsUniformPct": 7.12
     },
     {
       "n": 24,
       "count": 441,
       "ratePct": 2.157,
-      "vsUniformPct": 5.71
+      "vsUniformPct": 5.68
+    },
+    {
+      "n": 18,
+      "count": 436,
+      "ratePct": 2.132,
+      "vsUniformPct": 4.48
     },
     {
       "n": 32,
       "count": 436,
-      "ratePct": 2.133,
-      "vsUniformPct": 4.51
-    },
-    {
-      "n": 18,
-      "count": 435,
-      "ratePct": 2.128,
-      "vsUniformPct": 4.27
+      "ratePct": 2.132,
+      "vsUniformPct": 4.48
     },
     {
       "n": 1,
       "count": 434,
-      "ratePct": 2.123,
-      "vsUniformPct": 4.03
+      "ratePct": 2.122,
+      "vsUniformPct": 4.0
     },
     {
       "n": 21,
       "count": 434,
-      "ratePct": 2.123,
-      "vsUniformPct": 4.03
+      "ratePct": 2.122,
+      "vsUniformPct": 4.0
     }
   ],
   "bottomFreq": [
     {
       "n": 19,
       "count": 379,
-      "ratePct": 1.854,
-      "vsUniformPct": -9.15
+      "ratePct": 1.853,
+      "vsUniformPct": -9.18
     },
     {
       "n": 41,
       "count": 379,
-      "ratePct": 1.854,
-      "vsUniformPct": -9.15
+      "ratePct": 1.853,
+      "vsUniformPct": -9.18
     },
     {
       "n": 43,
       "count": 391,
-      "ratePct": 1.913,
-      "vsUniformPct": -6.28
+      "ratePct": 1.912,
+      "vsUniformPct": -6.3
     },
     {
       "n": 5,
       "count": 393,
-      "ratePct": 1.923,
-      "vsUniformPct": -5.8
+      "ratePct": 1.922,
+      "vsUniformPct": -5.82
     },
     {
       "n": 23,
       "count": 394,
       "ratePct": 1.927,
-      "vsUniformPct": -5.56
+      "vsUniformPct": -5.58
     },
     {
       "n": 27,
       "count": 394,
       "ratePct": 1.927,
-      "vsUniformPct": -5.56
-    },
-    {
-      "n": 36,
-      "count": 401,
-      "ratePct": 1.962,
-      "vsUniformPct": -3.88
-    },
-    {
-      "n": 39,
-      "count": 401,
-      "ratePct": 1.962,
-      "vsUniformPct": -3.88
+      "vsUniformPct": -5.58
     },
     {
       "n": 25,
       "count": 402,
-      "ratePct": 1.967,
-      "vsUniformPct": -3.64
+      "ratePct": 1.966,
+      "vsUniformPct": -3.67
     },
     {
-      "n": 47,
+      "n": 36,
       "count": 402,
-      "ratePct": 1.967,
-      "vsUniformPct": -3.64
+      "ratePct": 1.966,
+      "vsUniformPct": -3.67
+    },
+    {
+      "n": 39,
+      "count": 402,
+      "ratePct": 1.966,
+      "vsUniformPct": -3.67
+    },
+    {
+      "n": 37,
+      "count": 403,
+      "ratePct": 1.971,
+      "vsUniformPct": -3.43
     }
   ],
   "topHot50": [
@@ -168,8 +168,16 @@
       "count": 11
     },
     {
-      "n": 7,
-      "count": 10
+      "n": 4,
+      "count": 9
+    },
+    {
+      "n": 18,
+      "count": 9
+    },
+    {
+      "n": 47,
+      "count": 9
     },
     {
       "n": 28,
@@ -180,61 +188,53 @@
       "count": 9
     },
     {
-      "n": 4,
+      "n": 7,
       "count": 9
     },
     {
       "n": 29,
       "count": 9
-    },
-    {
-      "n": 25,
-      "count": 8
-    },
-    {
-      "n": 8,
-      "count": 8
     }
   ],
   "topOmission": [
     {
-      "n": 36,
-      "omit": 20
-    },
-    {
       "n": 16,
-      "omit": 17
+      "omit": 18
     },
     {
       "n": 48,
-      "omit": 17
+      "omit": 18
     },
     {
       "n": 44,
-      "omit": 16
+      "omit": 17
     },
     {
       "n": 19,
-      "omit": 14
+      "omit": 15
     },
     {
       "n": 27,
-      "omit": 14
+      "omit": 15
     },
     {
       "n": 14,
-      "omit": 12
+      "omit": 13
     },
     {
       "n": 21,
-      "omit": 12
+      "omit": 13
     },
     {
       "n": 29,
-      "omit": 12
+      "omit": 13
     },
     {
-      "n": 13,
+      "n": 24,
+      "omit": 11
+    },
+    {
+      "n": 37,
       "omit": 11
     }
   ],
@@ -247,27 +247,27 @@
     {
       "n": 8,
       "count": 85,
-      "ratePct": 2.495
+      "ratePct": 2.494
     },
     {
       "n": 7,
       "count": 84,
-      "ratePct": 2.466
+      "ratePct": 2.465
     },
     {
       "n": 10,
       "count": 84,
-      "ratePct": 2.466
+      "ratePct": 2.465
     },
     {
       "n": 38,
       "count": 79,
-      "ratePct": 2.319
+      "ratePct": 2.318
     },
     {
       "n": 14,
       "count": 79,
-      "ratePct": 2.319
+      "ratePct": 2.318
     },
     {
       "n": 42,
@@ -292,13 +292,13 @@
   ],
   "colorWaves": {
     "red": 34.96,
-    "blue": 32.08,
+    "blue": 32.09,
     "green": 32.96
   },
   "decades": {
     "1-10": 20.51,
     "11-20": 20.43,
-    "21-30": 20.78,
+    "21-30": 20.77,
     "31-40": 20.33,
     "41-49": 17.95
   }

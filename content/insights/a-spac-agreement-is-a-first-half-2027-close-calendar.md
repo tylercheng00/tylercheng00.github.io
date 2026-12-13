@@ -1,0 +1,37 @@
+---
+slug: a-spac-agreement-is-a-first-half-2027-close-calendar
+date: 2026-12-13
+tags: biotech capital
+read: 7
+title_en: A signed SPAC agreement is a first-half 2027 close and redemption calendar
+title_zh: 從Epicrispr與Rainier簽署業務合併協議看：空白支票合併要先走完2027年上半年交割與贖回日曆
+summary_en: Epicrispr and Rainier Acquisition said on 10 December 2026 they had signed a business combination agreement. Weekend coverage, including Fierce Biotech on 11 December, kept the proposed Nasdaq ticker EPGX and up to about US$202 million of gross proceeds in view. Sunday diligence reads a first-half 2027 close, vote and redemption calendar.
+summary_zh: Epicrispr與Rainier Acquisition於2026年12月10日表示已簽署業務合併協議。週末報道，包括12月11日Fierce Biotech，仍把擬用納斯達克代碼EPGX與最多約2.02億美元總所得放在視野裡。星期日盡職調查應讀2027年上半年交割、表決與贖回日曆。
+---
+::: en
+Hong Kong’s cash market is closed on Sunday 13 December 2026. Desks reading weekend SPAC coverage still hold Friday’s Hang Seng close as the last local print: 22,227.41, down 0.88 percent, or 197.02 points, on about HK$214.3 billion of turnover, per Xinhua. RTHK said the Hang Seng lost 45 points across the week. That Friday print is weekend tape context only. It does not invent a Sunday Hang Seng close, and it does not turn a signed business-combination agreement into a completed listing. Epicrispr Biotechnologies and Rainier Acquisition Corporation (Nasdaq: RNAQ) said on 10 December 2026 that they had entered a definitive business combination agreement. Fierce Biotech’s 11 December report kept the proposed ticker EPGX and the expected proceeds in the weekend cycle. Rainier’s same-day Form 425 describes Cayman-to-Texas domestication, the merger of Rainier Merger Sub into Epicrispr, and an expected first-half 2027 close. On a Sunday research desk, that package is a first-half 2027 close, shareholder-vote and redemption calendar.
+
+The diligence hinge is the proceeds line, written as expected and subject to redemptions. On closing, the combined company expects up to about US$202 million of gross proceeds before costs: up to about US$86 million from Rainier’s trust, about US$90 million from a PIPE at US$10.00 a share, and about US$26 million from Series C warrant exercises under committed agreements. Named PIPE and non-redemption participants include Angelini Ventures, Cormorant, Duquesne Family Office, abrdn funds, Janus Henderson, Sanofi Ventures and SilverArc. The deal values Epicrispr at about US$275 million pre-money and about US$511 million after the transaction, assuming no redemptions. Existing Epicrispr stockholders are expected to roll over 100 percent of their equity. The US$202 million line and the US$511 million post-money line both assume the trust cash stays. Redemptions can change both numbers before close. This note does not discuss Rainier, Epicrispr or any PIPE name as a security and offers no view on any tape.
+
+Use-of-proceeds colour belongs on a separate line from the close clock. Net proceeds are expected to fund EPI-321 development for facioscapulohumeral muscular dystrophy, completion of the Phase 1/2 study including 12-month data in the second half of 2027, GEMS expansion into Duchenne muscular dystrophy and retinitis pigmentosa, and public-company readiness. The release cites preliminary six-month data in six patients: higher lean muscle volume, and strength gains versus an external comparator. Those findings stay preliminary company data on a small set, and they set the second-half 2027 readout calendar.
+
+Closing conditions stay on the calendar. The 8-K says the boards approved the combination, Rainier’s board acting after a special-committee recommendation, and that closing is expected in the first half of 2027, subject to shareholder and stockholder approvals and other customary conditions. At least one business day before closing, Rainier is to domesticate to Texas and change its name to Epicrispr Biotechnologies, Inc. The merger then makes Epicrispr a wholly owned subsidiary. Until those steps finish, RNAQ remains the listed SPAC and EPGX remains a proposed ticker.
+
+The Sunday question is narrower: which proceeds depend on redemptions, which vote and domestication steps sit before close, and which clinical readout the company has already dated for the second half of 2027.
+
+Four checks before the agreement is summarised as a completed listing: 1) definitive business combination agreement announced 10 December 2026, Form 425 filed the same day, expected close in the first half of 2027, proposed name Epicrispr Biotechnologies, Inc. and proposed ticker EPGX; 2) up to about US$202 million expected gross proceeds, split across trust cash, a US$90 million PIPE at US$10.00 and about US$26 million of Series C warrant exercise, with the US$275 million pre-money and about US$511 million post-money lines assuming no redemptions; 3) proceeds framed as EPI-321 development, Phase 1/2 completion and second-half 2027 twelve-month data, GEMS expansion, and public-company readiness, with the six-patient six-month findings kept as preliminary company data; 4) Cayman-to-Texas domestication, name change, merger and required votes left as closing steps, with RNAQ still the current listed vehicle and no invented Sunday Hang Seng close. This is a research-desk view of a signed SPAC agreement as a close and redemption calendar. It is not investment advice.
+
+::: zh
+星期日12月13日，港股休市。研究桌讀週末空白支票合併報道時，本地最後一筆仍是星期五收市：恒生指數收報22,227.41點，跌0.88%，跌197.02點，成交約2,143.0億港元（新華社）。恒生科技指數星期五收報3,560.25點，升0.31%。港台寫恒指全週跌45點。那是週末港股帶子背景，不是發明出來的星期日恒生收市，也把不了已簽署的業務合併協議改寫成已完成的上市。Epicrispr Biotechnologies與Rainier Acquisition Corporation（納斯達克：RNAQ）在2026年12月10日表示，已訂立確定性業務合併協議。Fierce Biotech 12月11日的報道，把擬用納斯達克代碼EPGX與預期總所得留在週末新聞週期裡。Rainier在協議當日提交425表格，描述由開曼群島遷冊至德克薩斯、Rainier Merger Sub併入Epicrispr，以及預期2027年上半年交割。星期日研究桌應把這套文件讀成2027年上半年交割、股東表決與贖回日曆。
+
+盡職調查鉸鏈是所得款那一行，而且要寫成預期、並受贖回影響。公司新聞稿稱，交割後合併公司預期在交易成本前，最多獲得約2.02億美元總所得。該數字預期包括Rainier信託賬戶最多約8,600萬美元、按每股10.00美元進行的同期PIPE約9,000萬美元，以及按承諾行使協議行使Epicrispr C輪認股權證約2,600萬美元。PIPE參與者與已簽不贖回協議的Rainier投資者，包括Angelini Ventures、Cormorant Asset Management、Duquesne Family Office、abrdn管理的基金、Janus Henderson Investors、Sanofi Ventures、SilverArc Capital、一家主要共同基金及其他投資者。擬議交易給予Epicrispr約2.75億美元投前股權價值，並在假設沒有贖回的情況下，預期交易後股權價值約5.11億美元。現有Epicrispr股東預期把100%股權滾存。2.02億美元與5.11億美元兩行，都假設信託現金留下。贖回可以在交割前改寫這兩個數字。本文不把Rainier、Epicrispr或任何PIPE名稱當證券討論，亦不對任何帶子發表意見。
+
+資金用途顏色要與交割時鐘分開寫。所得淨額預期用於推進EPI-321——一種用於面肩肱型肌營養不良的一次性表觀遺傳療法——的進一步臨床開發，包括監管溝通與試驗工作；完成進行中的一／二期研究，包括預期2027年下半年的12個月隨訪數據；擴展GEMS平台，包括針對杜氏肌營養不良與視網膜色素變性的項目；以及生產、營運與公眾公司準備。新聞稿描述六名病人的初步六個月一／二期數據：瘦肌肉體積增加，以及定量肌力測試相對外部對照組的肌力增益。那些是公司在小規模可評估樣本中的初步發現。它們是2027年下半年12個月讀數的臨床日曆。它們是新聞稿引用的六個月公司讀數。
+
+交割條件要留在日曆上。8-K寫明董事會已批准合併，Rainier董事會是在特別委員會建議之後作出決定；交割預期在2027年上半年，並須取得股東批准及其他慣常條件。交割前至少一個營業日，Rainier須遷冊至德克薩斯，並更名為Epicrispr Biotechnologies, Inc.。其後合併使Epicrispr成為全資附屬公司。那些步驟完成之前，RNAQ仍是已上市的空白支票公司，EPGX仍是擬用代碼。
+
+港股桌把星期五的空白支票報道帶進週末時，可以把本地最後收市放在視野裡，卻不必把擬用代碼當成星期一上市。星期日的問題更窄：哪些所得取決於贖回、交割前坐着哪些表決與遷冊步驟、公司已經把哪一個臨床讀數寫在2027年下半年。
+
+創辦人可帶走的機械清單：協議日期、425表格與預期交割窗口寫在同一頁；2.02億美元拆成信託、PIPE與認股權證三行，並註明贖回假設；EPI-321的2027年下半年12個月數據與六人六個月初步發現分開標示；遷冊、更名、合併與表決留在交割步驟欄。
+
+把協議概括成已完成上市前核四項：2026年12月10日公布確定性業務合併協議，同日提交425表格，預期2027年上半年交割，擬用名稱Epicrispr Biotechnologies, Inc.與擬用代碼EPGX；最多約2.02億美元預期總所得，拆成信託現金、按每股10.00美元的9,000萬美元PIPE，以及約2,600萬美元C輪認股權證行使，2.75億美元投前與約5.11億美元交易後股權價值均假設沒有贖回；所得款框架為EPI-321開發、一／二期完成與2027年下半年12個月數據、GEMS擴展與公眾公司準備，六人六個月發現維持公司初步數據；開曼遷冊至德克薩斯、更名、合併與所需表決留在交割步驟，RNAQ仍是目前上市載體，且不把發明出來的星期日恒生收市掛上這則電訊。本文是研究桌把已簽署的空白支票協議讀成交割與贖回日曆的看法，不構成投資建議。

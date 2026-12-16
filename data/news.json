@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:20:34Z",
+ "updated": "2026-12-16T23:01:14Z",
  "sources": [
   "BBC News",
   "BioPharma Dive",
@@ -24,6 +24,16 @@
  ],
  "items": [
   {
+   "title": "Expansive blueprint of neuronal circuitry reveals hidden rules of brain architecture",
+   "summary": "NIH-funded consortium maps mouse brain networks in unprecedented detail.",
+   "link": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture",
+   "source": "NIH",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T23:01:14Z"
+  },
+  {
    "title": "U.S. Teens Continue to Abstain From Drug Use at Historically High Levels, Annual Survey Finds",
    "summary": "Survey also shows teen use of energy drinks on the rise.",
    "link": "https://www.nih.gov/news-events/news-releases/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds",
@@ -31,7 +41,7 @@
    "cats": [
     "biotech"
    ],
-   "date": "2026-12-16T15:20:34Z"
+   "date": "2026-12-16T23:01:14Z"
   },
   {
    "title": "Dr. Anna E. Mazzucco named director of the National Institute of Arthritis and Musculoskeletal and Skin Diseases",
@@ -41,7 +51,7 @@
    "cats": [
     "biotech"
    ],
-   "date": "2026-12-16T15:20:34Z"
+   "date": "2026-12-16T23:01:14Z"
   },
   {
    "title": "NIH study finds exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
@@ -51,7 +61,7 @@
    "cats": [
     "biotech"
    ],
-   "date": "2026-12-16T15:20:34Z"
+   "date": "2026-12-16T23:01:14Z"
   },
   {
    "title": "Patient-derived cancer models mirror drug response rates in human clinical trials",
@@ -61,57 +71,629 @@
    "cats": [
     "biotech"
    ],
-   "date": "2026-12-16T15:20:34Z"
+   "date": "2026-12-16T23:01:14Z"
   },
   {
-   "title": "NIH diagnostics accelerator enables first-ever FDA authorization for a point-of-care test for active syphilis",
-   "summary": "Four-pathogen test identifies the cause of skin lesions from a single swab in approximately 15 minutes.",
-   "link": "https://www.nih.gov/news-events/news-releases/nih-diagnostics-accelerator-enables-first-ever-fda-authorization-point-care-test-active-syphilis",
-   "source": "NIH",
+   "title": "以军承认“意外”击中联合国哨所致人员伤亡 古特雷斯发声",
+   "summary": "中新网12月17日电 综合外媒报道，当地时间16日，以色列军方发言人称，以军当天在叙利亚南部发射的一枚炮弹偏离预定目标，“误击”了联合国哨所，并对此表示遗憾，承诺将展开调查。",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750075.shtml",
+   "source": "中國新聞網",
    "cats": [
-    "biotech"
+    "zhpress"
    ],
-   "date": "2026-12-16T15:20:34Z"
+   "date": "2026-12-16T22:55:43Z"
   },
   {
-   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-   "summary": "President Trump was found liable for defaming the writer E. Jean Carroll when he denied her allegation that he raped her in a New York City department story.",
-   "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-   "source": "CNBC",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T15:19:39Z"
-  },
-  {
-   "title": "优中选优！2027年主要粮油作物优良品种和技术模式发布",
-   "summary": "今天，农业农村部印发《2027年国家主要粮油作物优良品种和技术模式》，聚焦水稻、小麦、玉米、大豆、油菜五种主要粮油作物，优中选优遴选出优良品种100个、配套技术模式33项，通过加快品种技术落地应用，为粮油作物大面积单产提升提供有力支撑。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIg93w2ZtRecwdV8l4TRj0261216.shtml",
+   "title": "AI算力“无限额度教程”几元兜售 靠谱吗？记者调查",
+   "summary": "最近不少打工人早上打开豆包桌面版的第一件事不是工作，而是点开左下角的弹窗“今日签到领额度”进行打卡。浙江省北大信息技术高等研究院IT主管周世聪告诉记者：“所谓‘解除限额’，无非两种路径：多注册账号轮流薅免费额度，或者倒卖共享账号池。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIszZKFjkX20gQtzMLcJng261217.shtml",
    "source": "央視網",
    "cats": [
     "zhpress"
    ],
-   "date": "2026-12-16T15:13:41Z"
+   "date": "2026-12-16T22:54:56Z"
+  },
+  {
+   "title": "Family of Olivia Kim Quinn says she had ‘psychological’ issues and agent who killed her should have ‘de-escalated’",
+   "summary": "Killing of San Francisco paraeducator by off-duty federal officer has sparked widespread scrutiny and vigils The family of the San Francisco educator killed by an off-duty US Customs and Border Protection (CBP) agent…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/olivia-kim-quinn-killed-by-officer-psychological-issues",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:54:43Z"
+  },
+  {
+   "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+   "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+   "source": "NPR",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:52:15Z"
+  },
+  {
+   "title": "'We're essentially still kids': The young Scots facing homelessness",
+   "summary": "Youth homelessness in Scotland continues to rise. Two young people who experienced homelessness as teenagers shared how it affected their lives, relationships and futures.",
+   "link": "https://www.bbc.co.uk/news/articles/cmzx9npn0l52o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T22:49:31Z"
+  },
+  {
+   "title": "新国标充电宝价格有的贵五成 企业：产品“全面升级”",
+   "summary": "12月11日，中国民航局运输司在中国民航局官网公布《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》（下称《规定》），向社会公开征求意见。12月16日，北京大兴机场客服人员向红星新闻记者表示，目前机场安检尚未要求旅客携带境内购买的充电宝须符合新国标。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIW489dk5uiePRblw7xTI3261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T22:48:44Z"
+  },
+  {
+   "title": "Democrats release report that denounces US immigration court system and calls for its overhaul",
+   "summary": "Senate report condemns Trump immigration policy and calls immigration court system a ‘deportation machine’ Leading Democrats have denounced what they call the “breakdown” of the US immigration courts under the second…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/democratic-lawmakers-immigration-court-system-overhaul",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:44:23Z"
+  },
+  {
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "source": "CNBC",
+   "cats": [
+    "finance",
+    "us"
+   ],
+   "date": "2026-12-16T22:44:02Z"
+  },
+  {
+   "title": "五中全会精神在基层丨党建引领赋能滇中铜都平安建设",
+   "summary": "冬日午后，云南玉溪市易门县绿汁镇，游客王先生把车开进绿汁派出所大院，接了杯热水、给手机充上电；老职工宿舍楼里，67岁的独居老人段秋华不慎摔倒，按下“爱心卡”按键后，不过几分钟，民警就到了他家门口……",
+   "link": "https://news.cctv.com/2026/12/17/ARTIFyID5uBjYcYlEre6aV9W261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T22:42:30Z"
+  },
+  {
+   "title": "Senate gives up confirmation for CENTCOM’s deputy commander after tense hearing",
+   "summary": "The Senate Armed Services Committee gave up on its confirmation of Lt. Gen. Patrick Frank, current deputy commander of U.S. Central Command, after intense grilling over the deaths of six U.S. soldiers under his command…",
+   "link": "https://www.washingtonexaminer.com/policy/defense/4836821/senate-gives-up-confirmation-centcom-deputy-commander/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:35:14Z"
+  },
+  {
+   "title": "以军误击致在叙维和人员伤亡 联合国发声、叙利亚谴责",
+   "summary": "当地时间12月16日，以军在叙利亚南部开展军事行动期间，一枚炮弹误击联合国脱离接触观察员部队一处设施，造成维和人员伤亡。以方称对此“深表遗憾”，并已成立调查委员会；联合国方面称已获悉相关事件；叙利亚方面则予以强烈谴责。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIIDgGdk9TpAhmAdBSJSbJ261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T22:33:40Z"
+  },
+  {
+   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-16T22:33:13Z"
+  },
+  {
+   "title": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+   "summary": "The New York City Police Department is deploying an additional 200 officers to the city’s subway system next week after Jacky Liang was attacked at a Brooklyn station last month. The newly announced deployment comes on…",
+   "link": "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:32:40Z"
+  },
+  {
+   "title": "泽连斯基拒绝前往莫斯科谈判 提出多个替代会晤地点",
+   "summary": "当地时间12月16日，乌克兰总统泽连斯基在接受法国方面采访时，拒绝了俄罗斯总统普京提出的前往莫斯科举行谈判的邀请。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIsfIjRzPBmVPyON5xeZ8J261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T22:31:03Z"
+  },
+  {
+   "title": "意大利通过新规 禁止15岁以下未成年人独立开设社媒账号",
+   "summary": "当地时间12月16日，意大利议会参议院以106票赞成、62票反对、1票弃权的表决结果，最终通过公共安全法案，对未成年人使用社交媒体作出限制。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIambjedfk1IAsYc8s7a8M261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T22:30:44Z"
+  },
+  {
+   "title": "即将卸任 古特雷斯肯定中国对多边主义和联合国的支持",
+   "summary": "当地时间12月16日，联合国秘书长古特雷斯在任期内最后一场记者会上就中国与联合国的合作表示，中国始终是支持多边主义和联合国的重要力量，也是联合国维和行动最重要的出兵国之一。",
+   "link": "https://news.cctv.com/2026/12/17/ARTI5chsIeykdvGBBUopu651261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T22:26:37Z"
+  },
+  {
+   "title": "JD Vance celebrates ‘proud dad moment’ after 9-year-old son bags 10-point buck",
+   "summary": "JD Vance reveals the Secret Service helped him learn to hunt for his son Ewan, whose 10-point buck in Virginia capped a year of shooting range practice.",
+   "link": "https://www.foxnews.com/politics/jd-vance-celebrates-proud-dad-moment-9-year-old-son-bags-10-point-buck",
+   "source": "Fox News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:24:27Z"
+  },
+  {
+   "title": "Rapper Doechii responds to Gotye's lawsuit over Anxiety sample",
+   "summary": "Doechii and record label Top Dawg Entertainment blame Capitol Records for not paying Gotye to use his Somebody That I Used to Know.",
+   "link": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:17:20Z"
+  },
+  {
+   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "source": "CNBC",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-16T22:11:21Z"
+  },
+  {
+   "title": "三大政策性银行 集体发声",
+   "summary": "近日，国家开发银行、中国进出口银行、中国农业发展银行召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-17/10750070.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T22:10:43Z"
+  },
+  {
+   "title": "US rejects Japan’s bid to build more Patriot interceptors: Report",
+   "summary": "The United States reportedly rejected a Japanese bid to boost Patriot interceptor missile production on its territory despite a historic interceptor shortage. The Pentagon has been clamoring to boost its Patriot…",
+   "link": "https://www.washingtonexaminer.com/policy/defense/4835943/us-japan-bid-build-more-patriot-interceptors/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T22:06:24Z"
+  },
+  {
+   "title": "A reunified Taiwan could keep its electoral practices, mainland Chinese academics suggest",
+   "summary": "Taiwan could retain its existing electoral practices and freedom of speech after reunification, under a five-point proposal unveiled at a forum hosted by a top mainland university. The proposal, released as an outcome…",
+   "link": "https://www.scmp.com/news/china/politics/article/3378308/reunified-taiwan-could-keep-its-electoral-practices-mainland-academics-suggest",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-16T22:00:12Z"
+  },
+  {
+   "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+   "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme…",
+   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T21:51:57Z"
+  },
+  {
+   "title": "UK unveils reduced BBC license fee after scrapping streaming tax",
+   "summary": "The British government unveiled its plan to fund the BBC with a levy that applies to every household in the United Kingdom, regardless of whether citizens use the broadcaster’s services. Under the new proposal, the…",
+   "link": "https://www.washingtonexaminer.com/news/world/4836549/uk-reduced-bbc-license-fee-streaming-tax/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T21:35:27Z"
+  },
+  {
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "source": "CNBC",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T21:29:28Z"
+  },
+  {
+   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-16T21:27:42Z"
+  },
+  {
+   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-16T21:15:58Z"
+  },
+  {
+   "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+   "summary": "Howard Lutnick's social media posts preview what he will say in his testimony before the Senate banking committee on Thursday at 9 a.m. ET.",
+   "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+   "source": "CNBC",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T21:15:47Z"
+  },
+  {
+   "title": "GSK gains COPD drug in buyout of stealthy startup",
+   "summary": "A potentially $1.4 billion acquisition of Clement Therapeutics gives GSK a double-barreled antibody drug aimed at two popular lung disease targets.",
+   "link": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+   "source": "BioPharma Dive",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T21:00:00Z"
+  },
+  {
+   "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
+   "summary": "Using CRISPRi-seq technology, researchers studied how different variants of pneumococcus respond to antibiotics, revealing shared weak spots that could guide the development of treatments to make these bacteria more…",
+   "link": "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness/",
+   "source": "GEN",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T20:47:03Z"
+  },
+  {
+   "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
+   "summary": "Researchers have created the most comprehensive blueprint of neuronal connectivity in mouse brains, revealing intricate circuit architecture and providing an unprecedented open-access resource for advancing…",
+   "link": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
+   "source": "GEN",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T20:39:01Z"
+  },
+  {
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "source": "CNBC",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T20:33:59Z"
+  },
+  {
+   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+   "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+   "source": "CNBC",
+   "cats": [
+    "finance",
+    "us"
+   ],
+   "date": "2026-12-16T20:13:36Z"
+  },
+  {
+   "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
+   "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
+   "link": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+   "source": "STAT News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T20:00:54Z"
+  },
+  {
+   "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+   "summary": "Democrats have vowed when they take majorities in the House and Senate in January to prioritize regulating AI.",
+   "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+   "source": "CNBC",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-16T19:46:38Z"
+  },
+  {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-16T19:05:16Z"
+  },
+  {
+   "title": "China committee in US Congress seeks to cement its role amid uncertain future",
+   "summary": "As the current US Congress draws to a close, a temporary House committee that has taken a consistently tough stance on China is making a fresh case for its continued existence, with endorsements from two heavyweight…",
+   "link": "https://www.scmp.com/news/us/diplomacy/article/3378381/china-committee-us-congress-seeks-cement-its-role-amid-uncertain-future",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-16T18:49:33Z"
+  },
+  {
+   "title": "中国气象局：“十五五”我国气象高质量发展实现良好开局",
+   "summary": "记者16日从中国气象局了解到，今年以来，我国扎实推进气象服务扩能提质，赋能经济社会高质量发展取得新实效，“十五五”气象高质量发展实现良好开局。",
+   "link": "https://news.cctv.com/2026/12/17/ARTImyv0nAVtjsAW5wcW3OU2261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T18:39:24Z"
+  },
+  {
+   "title": "STAT+: Were your 2026 health AI predictions right?",
+   "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+   "link": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+   "source": "STAT News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T18:26:10Z"
+  },
+  {
+   "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+   "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+   "link": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+   "source": "STAT News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T18:20:49Z"
+  },
+  {
+   "title": "‘I love your country’: Meloni’s young daughter writes to leaders of South Korea, Japan",
+   "summary": "K-pop diplomacy enjoyed a rare shining moment at the G20 summit in Miami, as South Korean President Lee Jae Myung lit up over a gift from Italian Prime Minister Giorgia Meloni. On Tuesday, the final day of the G20…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378380/i-love-your-country-melonis-k-pop-loving-daughter-writes-lee-korean",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-16T18:18:36Z"
+  },
+  {
+   "title": "Calls for public inquiry over new maternity hospital delays",
+   "summary": "The project is now more than a decade overdue and will cost more than £100m.",
+   "link": "https://www.bbc.co.uk/news/articles/c6808zzn4n7xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T17:22:41Z"
+  },
+  {
+   "title": "Alkermes pops on new data for sleep drug",
+   "summary": "Results from a study focused on “idiopathic hypersomnia” reinforced, at least to some analysts, that Alkermes is the leading developer in a market labeled as a multibillion-dollar opportunity.",
+   "link": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+   "source": "BioPharma Dive",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T17:14:00Z"
+  },
+  {
+   "title": "我国将深入实施“三北”工程集中攻坚行动",
+   "summary": "记者从国家林业和草原局了解到，“三北”工程攻坚战启动3年来，取得明显成效，下一步将深入实施“三北”工程集中攻坚行动。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIKRotScUKVCgFIvHsOCiI261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T17:11:55Z"
+  },
+  {
+   "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+   "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+   "link": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+   "source": "STAT News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T17:07:32Z"
+  },
+  {
+   "title": "130多种罕见病用药纳入国家医保目录",
+   "summary": "记者从国家医保局了解到，目前，国家医保目录内罕见病用药达到130多种，覆盖近60个病种，全国罕见病诊疗协作网医院已扩展到419家，罕见病患者医药保障持续改善。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIfIe0ZPCpry6KM6OnG7UQ261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T17:05:27Z"
+  },
+  {
+   "title": "Earthworm Drugs Hinge on Better Bioprocessing",
+   "summary": "A new systematic review of 41 studies finds earthworm-derived compounds show antimicrobial, anti-inflammatory, and clot-busting promise, but none have been tested in humans, and inconsistent extraction and purification…",
+   "link": "https://www.genengnews.com/topics/bioprocessing/earthworm-drugs-hinge-on-better-bioprocessing/",
+   "source": "GEN",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T17:00:59Z"
+  },
+  {
+   "title": "Using Wearable Tech and AI to Model Biologics Production",
+   "summary": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured. They will be used to train and support operators to improve…",
+   "link": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
+   "source": "GEN",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T17:00:53Z"
+  },
+  {
+   "title": "Three Strategies That Improve Downstream Productivity",
+   "summary": "Changing mindsets and metrics—as well as technology—can yield sizeable gains in downstream processing productivity for new classes of therapeutics as biomanufacturers scale up production. The post Three Strategies That…",
+   "link": "https://www.genengnews.com/topics/bioprocessing/three-strategies-that-improve-downstream-productivity/",
+   "source": "GEN",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T17:00:49Z"
+  },
+  {
+   "title": "湖北多地遭遇强降雪 如何应对保障？",
+   "summary": "12日开始，我国中东部出现了一轮大范围雨雪冰冻天气过程，15日进入最强影响时段。15日，湖北多地出现大到暴雪，局地大暴雪甚至特大暴雪。武汉也迎来今冬初雪，而且初雪就是暴雪量级。16日8时，武汉积雪深度达16厘米，打破当地12月中旬最深积雪纪录。目前，湖北省气象部门已启动低温雨雪冰冻三级应急响应，湖北省农业农村厅同步发布农业气象灾害风险预警。湖北本轮强降雪为什么这么强？成因是什么？同时，中央气象台预计17日夜间起，黄河以南大部地区将再次出…",
+   "link": "https://news.cctv.com/2026/12/17/ARTI8zLZYyFMbpzXou7vyizh261216.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T16:59:08Z"
+  },
+  {
+   "title": "Two arrested in fraud investigation at Evri",
+   "summary": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
+   "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-16T16:53:13Z"
+  },
+  {
+   "title": "Xenon bounces back with surprise win in depression study",
+   "summary": "A drug program recently slowed by safety concerns produced benefits in a late-stage trial that surpassed investor expectations and calmed some fears about its future.",
+   "link": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+   "source": "BioPharma Dive",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T16:50:00Z"
+  },
+  {
+   "title": "会宁5.8级地震抗震救灾工作有序推进",
+   "summary": "会宁5.8级地震抗震救灾各项工作稳步推进，各路救援力量积极做好受灾群众转移安置，千方百计保障灾区群众基本生活。",
+   "link": "https://news.cctv.com/2026/12/17/ARTIOgw9awUKqlePCAmF8B7o261217.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T16:33:46Z"
+  },
+  {
+   "title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
+   "summary": "新华社曼谷12月16日电(记者常天童 刘杨)12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T16:30:28Z"
+  },
+  {
+   "title": "新华图讯丨习近平圆满结束出席二十国集团领导人第二十一次峰会",
+   "summary": "当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750062.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T16:29:44Z"
+  },
+  {
+   "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+   "summary": "Citing a challenging financing environment, Adicet has put aside promising early study results in lupus to focus on “in vivo” cancer cell therapies not yet in the clinic.",
+   "link": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+   "source": "BioPharma Dive",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-16T16:27:35Z"
+  },
+  {
+   "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+   "summary": "新华社美国迈阿密12月16日电 运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750061.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T16:27:26Z"
+  },
+  {
+   "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
+   "summary": "中新社美国迈阿密12月16日电 (记者 郭金超 黄钰钦 谢雁冰)当地时间12月16日上午，中国国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750064.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T16:22:38Z"
+  },
+  {
+   "title": "Xi Jinping leaves for China from Miami as G20 summit concludes",
+   "summary": "Chinese President Xi Jinping departed from Miami aboard “Air China One” on Wednesday morning for the long flight back to Beijing after dinner with US President Donald Trump a few hours earlier, bilateral meetings with…",
+   "link": "https://www.scmp.com/news/us/diplomacy/article/3378376/xi-jinping-leaves-china-miami-g20-summit-concludes",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-16T16:07:38Z"
+  },
+  {
+   "title": "光合生物如何“随机应变”复杂光环境？光系统精细结构解析揭示机制",
+   "summary": "中新网北京12月17日电 (记者 孙自法)为适应复杂多变的光照环境，光合生物进化出“能量溢出”这一重要的光适应机制，但其背后的科学原理长期悬而未决，一直以来备受学界关注。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-17/10750063.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-16T16:03:59Z"
+  },
+  {
+   "title": "Scientists could be one step closer to high-temperature superconductors",
+   "summary": "Researchers in China and Germany have created a superconductor that brings physicists a step closer to their holy grail – a material that lets electricity flow with zero resistance at room temperature. Two groups at…",
+   "link": "https://www.scmp.com/news/china/science/article/3378351/scientists-could-be-one-step-closer-high-temperature-superconductors",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-16T16:00:10Z"
   },
   {
    "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-   "summary": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval left the door open for competitors.",
+   "summary": "An AI-designed drug demonstrated “proof-of-concept” in pattern baldness, but left investors skeptical. Elsewhere, a narrower-than-expected Novartis approval opened the door for competitors.",
    "link": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
    "source": "BioPharma Dive",
    "cats": [
     "biotech"
    ],
    "date": "2026-12-16T15:13:00Z"
-  },
-  {
-   "title": "运筹帷幄谋大势 自信从容显担当——中共中央政治局委员、外交部长王毅谈习近平主席赴美国出席二十国集团领导人第二十一次峰会",
-   "summary": "2026年12月13日至16日，国家主席习近平应邀赴美国出席二十国集团（G20）领导人第二十一次峰会。行程结束之际，中共中央政治局委员、外交部长王毅向随行记者介绍此访情况。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIxVQI2QiYiyWreGfDWSwo261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T15:11:34Z"
   },
   {
    "title": "学者：特朗普不支持民进党当局及其“台独”冒险 信号更加明确",
@@ -124,26 +706,6 @@
    "date": "2026-12-16T15:09:34Z"
   },
   {
-   "title": "习近平圆满结束出席二十国集团领导人第二十一次峰会",
-   "summary": "新华社美国迈阿密12月16日电(记者宿亮)当地时间12月16日上午，国家主席习近平结束出席二十国集团领导人第二十一次峰会，离开迈阿密返回北京。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750060.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T15:06:37Z"
-  },
-  {
-   "title": "A year after a man died in ICE custody, his family is still fighting for answers",
-   "summary": "Jean Wilson Brutus, a Haitian asylum seeker, died hours after he was taken to Delaney Hall. His family has spent the year fighting – but remains in the dark. Marie Belony was praying at church on a Friday evening last…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/haitian-ice-custudy-death-delaney-hall",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T15:00:41Z"
-  },
-  {
    "title": "China’s ‘common destiny’ or Trump’s ‘America first’? A lesson in evolution",
    "summary": "At the Apec summit in Shenzhen last month, US President Donald Trump made no mention of his familiar “America first” slogan. Instead, he spoke positively about Shenzhen and later recalled the good food he had enjoyed…",
    "link": "https://www.scmp.com/news/china/science/article/3378320/chinas-common-destiny-or-trumps-america-first-lesson-evolution",
@@ -154,67 +716,6 @@
    "date": "2026-12-16T15:00:06Z"
   },
   {
-   "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
-   "summary": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit Sign up for the Breaking News US email Also from the US supreme court today…",
-   "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T14:59:37Z"
-  },
-  {
-   "title": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
-   "summary": "Senate Democrats plan to repeal roughly $1 trillion in Republican health care cuts, per a memo from Sen. Ron Wyden targeting Trump's Medicaid changes.",
-   "link": "https://www.foxnews.com/politics/ill-served-dems-push-1t-spending-hike-amid-inflation-rising-rates-warn-against-debate-over-how-pay",
-   "source": "Fox News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T14:54:27Z"
-  },
-  {
-   "title": "Supreme Court takes up DOJ bid to overturn Trump’s $83 million E. Jean Carroll verdict",
-   "summary": "The Supreme Court agreed Wednesday to hear the Justice Department’s bid to overturn an $83.3 million defamation judgment against President Donald Trump in a lawsuit brought by former magazine columnist E. Jean Carroll…",
-   "link": "https://www.washingtonexaminer.com/news/supreme-court/4835831/supreme-court-doj-overturn-trump-e-jean-carroll-verdict/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T14:53:23Z"
-  },
-  {
-   "title": "Byron York: Should voters choose between Trump’s top two officials?",
-   "summary": "Washington Examiner chief political correspondent Byron York questioned who should lead the Republican Party’s pool of potential 2028 presidential candidates, given President Donald Trump’s unpopularity and the party’s…",
-   "link": "https://www.washingtonexaminer.com/news/entertainment/4835775/byron-york-should-voters-choose-between-trump-officials/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T14:50:54Z"
-  },
-  {
-   "title": "WATCH LIVE: Kevin McCarthy and Jake Sullivan testify at House hearing on US-China competition",
-   "summary": "Former Republican House Speaker Kevin McCarthy and former national security adviser Jake Sullivan will testify before the House Select Committee on Strategic Competition between the U.S. and the Chinese Communist Party…",
-   "link": "https://www.washingtonexaminer.com/news/4835826/watch-live-kevin-mccarthy-jake-sullivan-hearing-us-china-competition/",
-   "source": "Washington Examiner",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-16T14:50:47Z"
-  },
-  {
-   "title": "Five takeaways from the G20 summit: Russia, AI, tariffs, and more",
-   "summary": "President Donald Trump brought some of the world’s most powerful leaders to his golf resort in Doral, Florida, for two days of talks on trade, artificial intelligence, energy, and global security. The Group of 20 summit…",
-   "link": "https://www.washingtonexaminer.com/news/world/4835767/g20-summit-takeaways-russia-ai-tariffs/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T14:41:59Z"
-  },
-  {
    "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
    "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
    "link": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
@@ -223,16 +724,6 @@
     "biotech"
    ],
    "date": "2026-12-16T14:40:48Z"
-  },
-  {
-   "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
-   "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
-   "link": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
-   "source": "STAT News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T14:35:56Z"
   },
   {
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
@@ -247,26 +738,6 @@
    "date": "2026-12-16T14:30:12Z"
   },
   {
-   "title": "习言道｜中美元首一年四会，一条主线贯穿始终",
-   "summary": "中新网12月16日电 题：中美元首一年四会，一条主线贯穿始终",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750055.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T14:17:51Z"
-  },
-  {
-   "title": "（近观中国）中美关系“大年”，两国元首四次会晤创造历史",
-   "summary": "中新社北京12月16日电 (记者 李京泽 周昕)当地时间12月15日晚，中国国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750045.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T14:12:14Z"
-  },
-  {
    "title": "Travelodge criticised for ending bookings for rough sleepers",
    "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
    "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
@@ -275,36 +746,6 @@
     "finance"
    ],
    "date": "2026-12-16T14:12:01Z"
-  },
-  {
-   "title": "G20迈阿密时间，习近平三次讲话里的“共同关注”",
-   "summary": "中新社北京12月16日电 题：G20迈阿密时间，习近平三次讲话里的“共同关注”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750046.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T14:09:08Z"
-  },
-  {
-   "title": "Florida couple charged after pet raccoon kills baby at nursery",
-   "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T14:08:06Z"
-  },
-  {
-   "title": "纪录片《同心而行｜侠骨与长路》",
-   "summary": "中国跑者跟着非洲高手训练",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-16/10750033.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T14:06:00Z"
   },
   {
    "title": "解读中央经济工作会议：新动能“新”在哪",
@@ -325,16 +766,6 @@
     "china"
    ],
    "date": "2026-12-16T14:00:09Z"
-  },
-  {
-   "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
-   "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
-   "link": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
-   "source": "STAT News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T14:00:00Z"
   },
   {
    "title": "中央定调明年经济工作主线 这三类群体迎民生利好",
@@ -367,37 +798,6 @@
    "date": "2026-12-16T13:49:11Z"
   },
   {
-   "title": "北京丰台锚定万亿级现代化产业集群 加快建设“宇航科技城”",
-   "summary": "中新网北京12月16日电 (记者 杜燕)2027年，北京市丰台区将锚定万亿级现代化产业集群建设目标，坚持激活力、促创新、扩内需、优环境协同发力，因地制宜发展新质生产力，全力培育首都南部地区新的增长极。其中，将制定商业航天等领域支持政策，加快建设“宇航科技城”。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750042.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T13:47:21Z"
-  },
-  {
-   "title": "从林下物产到咖啡特调 丰林探索特产新卖法",
-   "summary": "中新网哈尔滨12月16日电(记者 刘璐)“珍果入咖·寻味丰林”原创特产咖啡品鉴创享会16日在哈尔滨举行，十位来自中国各地的咖啡师依次登台，将蓝莓、沙棘、白桦树汁等调入咖啡，一杯杯带着山林清鲜气息的特饮诞生，现场游客纷纷品鉴交流。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-16/10750035.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T13:46:49Z"
-  },
-  {
-   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
-   "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued top American and Chinese AI ⁠companies, seeking a court ​order to block the…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
-   "source": "The Guardian",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-16T13:43:32Z"
-  },
-  {
    "title": "Pregnancy sickness campaigners call for more support",
    "summary": "Campaigners calling for more support for women who experience extreme sickness during pregnancy have been backed by an MP.",
    "link": "https://www.bbc.co.uk/news/videos/ck9q8zrl8y23o?at_medium=RSS&at_campaign=rss",
@@ -418,37 +818,7 @@
    "date": "2026-12-16T13:30:11Z"
   },
   {
-   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-   "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-   "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T13:27:46Z"
-  },
-  {
-   "title": "焦点访谈｜合作范围不断扩大 中国以自身发展为世界提供新机遇",
-   "summary": "在二十国集团领导人第二十一次峰会上，习近平主席分别发表关于“增长和去监管”“能源富足”和“创新”三次重要讲话，围绕建设合作伙伴关系、促进世界经济增长提出中国方案，宣示中国同各方共享发展机遇的郑重承诺，引领二十国集团合作正确方向。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIKoOn6g5EnNCVvttLFKfG261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T13:16:11Z"
-  },
-  {
-   "title": "Sanae Takaichi courts Xi Jinping at G20 while rallying allies against China’s squeeze",
-   "summary": "With a handshake on Monday and a 90-second chat about Gansu earthquake relief support on Tuesday, Japanese Prime Minister Sanae Takaichi made a second high-profile overture in as many months to Chinese President Xi…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3378329/sanae-takaichi-courts-xi-jinping-g20-while-rallying-allies-against-chinas-squeeze",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-16T13:00:07Z"
-  },
-  {
-   "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+   "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
    "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
    "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -456,37 +826,6 @@
     "finance"
    ],
    "date": "2026-12-16T12:59:23Z"
-  },
-  {
-   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-   "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
-   "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-   "source": "CNBC",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-16T12:55:28Z"
-  },
-  {
-   "title": "Senate hearing puts pressure on whole-leaf kratom",
-   "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
-   "link": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-   "source": "STAT News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T12:52:53Z"
-  },
-  {
-   "title": "围绕世界经济增长、能源富足以及人工智能发展，习近平主席阐述中国主张",
-   "summary": "当地时间12月14日至15日，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会，围绕“增长和去监管”“能源富足”和“创新”议题发表重要讲话。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIJUumTu9Yh1b2sSTLq41h261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T12:51:36Z"
   },
   {
    "title": "Scientists make healthier bread using an ingredient we usually throw away",
@@ -497,76 +836,6 @@
     "biotech"
    ],
    "date": "2026-12-16T12:50:50Z"
-  },
-  {
-   "title": "AI oversight bill proposes an FDA-like regulatory agency for industry",
-   "summary": "Congress is grappling with the emerging threat of AI, as Democrats vow to make regulation a priority in the 120th Congress.",
-   "link": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html",
-   "source": "CNBC",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T12:50:01Z"
-  },
-  {
-   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-   "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-   "source": "CNBC",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-16T12:44:33Z"
-  },
-  {
-   "title": "From Trump’s logos to a US$4,000 dress, things you may have missed from G20 in Miami",
-   "summary": "We have put together stories from our reporting of the 2026 G20 summit in Miami. If you would like to see more of our reporting, please consider subscribing. 1. G20 or T20? Inside Trump’s logo-filled Miami summit At the…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-16T12:40:08Z"
-  },
-  {
-   "title": "Why cyber hacking is helping revive technology many thought obsolete",
-   "summary": "A family business is helping Kodak's return to the international microfilm market.",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2xz9lwz0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-16T12:39:36Z"
-  },
-  {
-   "title": "What is happening to UK prices?",
-   "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-16T12:28:25Z"
-  },
-  {
-   "title": "冰雪微笑曲线｜冰雪为媒联动发展 青春同行共赴盛会",
-   "summary": "12月16日，“开局之年看中国·冰雪微笑曲线——共赴大冬会青春之约”网络主题宣传活动启动仪式在吉林长春举行。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIQNzjUv5PnFkWFe9IzJwF261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T12:24:01Z"
-  },
-  {
-   "title": "时政新闻眼丨G20峰会闭幕，中美元首年内第四次会晤",
-   "summary": "当地时间12月15日，习近平主席的美国之行进入格外繁忙的第三天。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIU11DCuwjskfCYGB7rbUg261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T12:23:38Z"
   },
   {
    "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
@@ -589,126 +858,6 @@
    "date": "2026-12-16T12:07:00Z"
   },
   {
-   "title": "China slams US envoy to New Zealand over ‘inappropriate’ warnings on ties with Beijing",
-   "summary": "China has hit back at the US ambassador to New Zealand over what it labelled “inappropriate rhetoric”, stressing that Wellington’s foreign policy is not for Washington to dictate. The Chinese embassy’s rebuke on…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3378347/china-slams-us-envoy-new-zealand-over-inappropriate-warnings-ties-beijing",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-16T12:02:35Z"
-  },
-  {
-   "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-   "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-   "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-16T12:01:59Z"
-  },
-  {
-   "title": "学习贯彻党的二十届五中全会精神中央宣讲团在澳门宣讲",
-   "summary": "15日至16日，学习贯彻党的二十届五中全会精神中央宣讲团在澳门特区为中央驻澳机构和中资企业代表、澳门特区管治团队和社会各界代表进行了两场宣讲，并现场交流互动。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIygTdRD5BcCImZDXXMu26261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T12:00:58Z"
-  },
-  {
-   "title": "Trump and Xi’s G20 body language: warm friendship or political theatre?",
-   "summary": "From friendly pats on the arm during the G20 summit to walking into Monday’s Mar-a-Lago banquet side by side, the body language between Chinese President Xi Jinping and US President Donald Trump was a striking display…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3378337/trump-and-xis-g20-body-language-warm-friendship-or-political-theatre",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-16T12:00:10Z"
-  },
-  {
-   "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
-   "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
-   "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
-   "source": "STAT News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T12:00:00Z"
-  },
-  {
-   "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电",
-   "summary": "12月14日，国家主席习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电。",
-   "link": "https://news.cctv.com/2026/12/16/ARTI5VtlHhwnN23IJ3T23Zx1261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T11:52:48Z"
-  },
-  {
-   "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-   "summary": "12月16日出版的第24期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。",
-   "link": "https://news.cctv.com/2026/12/16/ARTImW0npaoigF6nL2LEMpZu261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T11:52:29Z"
-  },
-  {
-   "title": "Is Christmas more expensive this year?",
-   "summary": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National…",
-   "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-16T11:50:47Z"
-  },
-  {
-   "title": "习近平对高校思想政治工作作出重要指示",
-   "summary": "中共中央总书记、国家主席、中央军委主席习近平近日对高校思想政治工作作出重要指示指出，党的十八大以来，高校思想政治工作不断加强，取得明显成效。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIXitZGUUESMFX1oX4Wz8V261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T11:50:39Z"
-  },
-  {
-   "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
-   "summary": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination…",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
-   "source": "ScienceDaily",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T11:50:03Z"
-  },
-  {
-   "title": "习近平会见巴西总统卢拉",
-   "summary": "当地时间12月15日下午，国家主席习近平在迈阿密出席二十国集团峰会期间会见巴西总统卢拉。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIFAo6yoLGr2EOSgumOvQX261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T11:49:56Z"
-  },
-  {
-   "title": "习近平出席美国总统特朗普举行的晚宴",
-   "summary": "当地时间12月15日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。",
-   "link": "https://news.cctv.com/2026/12/16/ARTIyhFz00HKkSabnmLbGXB3261216.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-16T11:49:40Z"
-  },
-  {
    "title": "China-Europe Railway Express network extends to island province Hainan",
    "summary": "China’s southern island province of Hainan has joined the expanding China-Europe Railway Express network, marking its first international overland logistics route with the departure of an inaugural train to Russia. The…",
    "link": "https://www.scmp.com/economy/global-economy/article/3378310/china-europe-railway-express-network-extends-island-province-hainan",
@@ -717,56 +866,6 @@
     "china"
    ],
    "date": "2026-12-16T11:30:08Z"
-  },
-  {
-   "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-   "summary": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn…",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-   "source": "ScienceDaily",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T11:12:40Z"
-  },
-  {
-   "title": "Birmingham named as UK's 'most generous' city",
-   "summary": "Vinnie was born with half a heart and needs to be in a downstairs classroom, but faced being taught away from his friends.",
-   "link": "https://www.bbc.co.uk/news/videos/cm4gn1ypvgl1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T10:54:52Z"
-  },
-  {
-   "title": "The secret to a longer life may involve less protein, not fewer calories",
-   "summary": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival…",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
-   "source": "ScienceDaily",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T10:42:12Z"
-  },
-  {
-   "title": "China’s food safety under fire after diseased pork reportedly clears checks",
-   "summary": "Hundreds of tonnes of tainted pork from the northeastern city of Harbin reportedly cleared inspection in China’s latest food safety scandal, prompting state media to demand answers. There were clear warning signs that…",
-   "link": "https://www.scmp.com/news/china/politics/article/3378327/chinas-food-safety-under-fire-after-diseased-pork-reportedly-clears-checks",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-16T09:41:14Z"
-  },
-  {
-   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-16T09:11:30Z"
   },
   {
    "title": "Xi Jinping warns of ‘pitfalls’ as China builds modern industrial system",
@@ -789,26 +888,6 @@
    "date": "2026-12-16T08:05:02Z"
   },
   {
-   "title": "Woman fears contraceptive jab she had for 20 years could have caused her brain tumours",
-   "summary": "Michelle is one of hundreds of women joining legal action against Pfizer, which makes Depo-Provera.",
-   "link": "https://www.bbc.co.uk/news/articles/cw7v2pe0yyrpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T06:14:06Z"
-  },
-  {
-   "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
-   "summary": "Without food cravings, many say their focus shifts to family but others admit a Christmas with no indulgence can feel odd.",
-   "link": "https://www.bbc.co.uk/news/articles/cr5y1vn46476o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T05:56:05Z"
-  },
-  {
    "title": "China’s holdings of US Treasuries hit 18-year low amid American debt concerns",
    "summary": "China reduced its holdings of US Treasuries for a fifth consecutive month in October, taking them to an 18-year low, amid persistent US-China tensions and global concerns over Washington’s financial outlook. Its…",
    "link": "https://www.scmp.com/economy/economic-indicators/article/3378234/chinas-holdings-us-treasuries-hit-18-year-low-amid-american-debt-concerns",
@@ -829,26 +908,6 @@
    "date": "2026-12-16T01:30:39Z"
   },
   {
-   "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-   "summary": "Rhythm’s pipeline includes development programs to treat a variety of rare obesity indications starting with potential additional indications for setmelanotide, an MC4 receptor agonist that has been assessed in three…",
-   "link": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-   "source": "GEN",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-16T00:00:42Z"
-  },
-  {
-   "title": "Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice",
-   "summary": "Trillions of microbes in the gut help shape the immune defenses that protect distant organs, including the lungs. A new mouse study shows that diabetes can upset that balance and leave the body less able to fight…",
-   "link": "https://www.genengnews.com/topics/translational-medicine/diabetes-associated-microbiota-blunt-alveolar-macrophage-influenza-defense-in-mice/",
-   "source": "GEN",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-15T22:16:25Z"
-  },
-  {
    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
@@ -858,16 +917,6 @@
     "us"
    ],
    "date": "2026-12-15T20:34:26Z"
-  },
-  {
-   "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
-   "summary": "Researchers found that organized clusters of three immune cells—called triads—formed shortly after virotherapy targeting glioma, with study results suggesting that these triads play an important role in coordinating…",
-   "link": "https://www.genengnews.com/topics/cancer/immune-cell-triads-linked-with-clinical-response-to-glioma-virotherapy/",
-   "source": "GEN",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-15T19:32:27Z"
   },
   {
    "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
@@ -880,16 +929,6 @@
    "date": "2026-12-15T19:25:23Z"
   },
   {
-   "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
-   "summary": "The acquisition hands AstraZeneca a drug franchise that builds upon a 2020 buyout of Alexion and could generate more than $5 billion in yearly sales, executives said on a conference call.",
-   "link": "https://www.biopharmadive.com/news/astrazeneca-rhythm-acquisition-rare-disease-drugs-deal/877343/",
-   "source": "BioPharma Dive",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-15T17:17:00Z"
-  },
-  {
    "title": "The economy isn't doing Main Street many favors",
    "summary": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
    "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
@@ -898,16 +937,6 @@
     "finance"
    ],
    "date": "2026-12-15T17:00:32Z"
-  },
-  {
-   "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
-   "summary": "While tulisokibart succeeded in Phase 3 testing, analysts questioned the drug’s effect size as well as its ability to compete with emerging and marketed medicines for inflammatory bowel disease.",
-   "link": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
-   "source": "BioPharma Dive",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-15T16:57:00Z"
   },
   {
    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -959,37 +988,6 @@
     "finance"
    ],
    "date": "2026-12-15T00:06:26Z"
-  },
-  {
-   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "source": "CNBC",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-14T14:35:08Z"
-  },
-  {
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "summary": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
-   "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-   "source": "CNBC",
-   "cats": [
-    "finance",
-    "us"
-   ],
-   "date": "2026-12-14T14:31:33Z"
-  },
-  {
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
-   "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "source": "CNBC",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-14T14:21:00Z"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:48:30Z",
+ "updated": "2026-12-19T22:59:04Z",
  "sources": [
   "BBC News",
   "BioPharma Dive",
@@ -24,14 +24,155 @@
  ],
  "items": [
   {
-   "title": "Melania demands apology after Massie suggests 'there's something really embarrassing' to her in Epstein files",
-   "summary": "First lady Melania Trump calls for Rep. Thomas Massie to apologize for suggesting that there is something in the Epstein files that would be \"embarrassing\" to her.",
-   "link": "https://www.foxnews.com/politics/melania-demands-apology-massie-suggests-something-really-embarrassing-epstein-files",
+   "title": "新闻周刊丨快递小哥及时预警 拦截“货到付款”快递骗局",
+   "summary": "本周四，在北京昌平的一个社区，当工作人员敲开一位独居老人的家门时，看到的是通道两侧盖着布的一盒盒保健品。而工作人员之所以登门，是因为接到一位快递员的报告：老人可能正在遭遇“货到付款”的快递骗局。",
+   "link": "https://news.cctv.com/2026/12/20/ARTIue1IiPK0cz55bfa8E6rL261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-19T22:40:39Z"
+  },
+  {
+   "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+   "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-19T22:38:37Z"
+  },
+  {
+   "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
+   "summary": "JD Vance delivered a teleprompter-free AmericaFest speech in Phoenix, honoring Charlie Kirk and vowing to keep the faith after the GOP's midterm setbacks.",
+   "link": "https://www.foxnews.com/politics/vp-vance-honors-charlie-kirks-legacy-americafest-hopeful-message-restoring-american-dream",
    "source": "Fox News",
    "cats": [
     "us"
    ],
-   "date": "2026-12-19T19:31:13Z"
+   "date": "2026-12-19T22:32:26Z"
+  },
+  {
+   "title": "真相来了 周末盘点版上线！一起抽丝剥茧溯源求真",
+   "summary": "《真相来了》周末盘点版，为您精挑细选、抽丝剥茧、溯源求真、直击要点。",
+   "link": "https://news.cctv.com/2026/12/20/ARTIJrHkVs8aWO5GT3W1tf2C261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-19T22:29:51Z"
+  },
+  {
+   "title": "Tense moments at Turning Point USA's 'America Fest'",
+   "summary": "Tense moments for Vice President JD Vance when he spoke at Turning Point USA's annual America Fest conference, where thousands of young conservatives are meeting to discuss the future of the Republican party.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
+   "source": "NPR",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-19T22:27:15Z"
+  },
+  {
+   "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
+   "summary": "The Supreme Court hired outside counsel Beth Wilkinson as it moves to limit the Justice Department's Dobbs leak investigation, the New York Times reports.",
+   "link": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report",
+   "source": "Fox News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-19T22:05:18Z"
+  },
+  {
+   "title": "Doctors could have saved my husband's life - but they let him die",
+   "summary": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+   "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-19T22:01:06Z"
+  },
+  {
+   "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
+   "summary": "When President Xi Jinping and his then-Peruvian counterpart Dina Boluarte gave an order in November 2024 to “open the port” via video link, cranes began moving cargo at Chancay terminal, while a Cosco shipping vessel…",
+   "link": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-19T22:00:09Z"
+  },
+  {
+   "title": "China’s ‘Dune: Part Three’ screenings halted after Dalai Lama comments by costume designer",
+   "summary": "China canceled its premiere of Dune: Part Three on Saturday over a controversy involving the Dalai Lama. In an interview earlier this month, costume designer Jacqueline West said a robe she created to be worn by actor…",
+   "link": "https://www.washingtonexaminer.com/news/world/4840747/china-dune-part-three-screenings-halted-after-dalai-lama-comments/",
+   "source": "Washington Examiner",
+   "cats": [
+    "china",
+    "us"
+   ],
+   "date": "2026-12-19T21:58:26Z"
+  },
+  {
+   "title": "WNBA star A’ja Wilson and NBA’s Bam Adebayo announce they are expecting first child",
+   "summary": "Five-time WNBA MVP and Heat star due next year Star couple grew close at Tokyo Olympics in 2021 Wilson yet to announce plans for return to court A’ja Wilson is having a baby. The five-time WNBA MVP from the Las Vegas…",
+   "link": "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-19T21:13:15Z"
+  },
+  {
+   "title": "成年居民健康生活方式行动指南发布",
+   "summary": "这份指南从主动预防、风险防控、合理膳食、身体活动、健康体重、心理平衡、良好睡眠和社会联结8个维度给出33条正式推荐和5条良好实践声明，在提高公众健康素养、支持基层医疗卫生服务、促进健康环境建设等方面有着重要意义。",
+   "link": "https://news.cctv.com/2026/12/20/ARTIkkBXVId32PP7Hyupbz6B261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-19T21:10:49Z"
+  },
+  {
+   "title": "Vance’s speech at TPUSA AmFest disrupted by boos and heckles",
+   "summary": "Vice President JD Vance was disrupted by hecklers as he took to the stage at Turning Point USA’s AmericaFest conference on Saturday. Against a backdrop of uncertainty over the Republican Party’s future beyond President…",
+   "link": "https://www.washingtonexaminer.com/news/white-house/4840761/vances-speech-tpusa-amfest-disrupt-boo-heckle/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-19T21:08:30Z"
+  },
+  {
+   "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+   "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+   "source": "NPR",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-19T21:00:36Z"
+  },
+  {
+   "title": "Melania Trump demands Massie apologize for saying Epstein files contain ‘embarrassing’ details about first lady",
+   "summary": "First lady Melania Trump is demanding an apology from Rep. Thomas Massie (R-KY) after the congressman suggested that unreleased Jeffrey Epstein files could contain potentially embarrassing information about her. In a…",
+   "link": "https://www.washingtonexaminer.com/news/white-house/4840737/melania-trump-demand-massie-apologize-epstein-files-embarrassing/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-19T20:43:30Z"
+  },
+  {
+   "title": "年末文化消费升温 《八十七神仙卷》引发观展热潮",
+   "summary": "在中国美术馆，200多件徐悲鸿收藏及创作的艺术作品，热度居高不下。其中一件藏品，古代白描人物画《八十七神仙卷》限时展出，引发观展热潮。",
+   "link": "https://news.cctv.com/2026/12/20/ARTIBX3iq1dEcIcsSV1SRRht261219.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-19T19:47:32Z"
   },
   {
    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
@@ -74,56 +215,6 @@
    "date": "2026-12-19T18:40:38Z"
   },
   {
-   "title": "WATCH LIVE: Vance to speak at TPUSA’s ‘AmericaFest’ amid 2028 speculation",
-   "summary": "Vice President JD Vance is set to speak at Turning Point USA’s national conference, dubbed AmericaFest, on Saturday at 2 p.m. from Phoenix, Arizona. The vice president’s address comes as rumors swirl that he is…",
-   "link": "https://www.washingtonexaminer.com/news/white-house/4840687/watch-live-vance-speak-tpusa-americafest/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-19T18:38:26Z"
-  },
-  {
-   "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
-   "summary": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-19T18:33:53Z"
-  },
-  {
-   "title": "美味鱼生暗藏隐患 警惕肝吸虫感染风险",
-   "summary": "前几天，一位演员在社交媒体上分享了自己食用鱼生后感染肝吸虫的经历，冲上微博热搜。吃了鱼生就会感染肝吸虫吗？",
-   "link": "https://news.cctv.com/2026/12/20/ARTIDn8cBQ8Q3JB4TCSC7zMe261219.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-19T18:10:14Z"
-  },
-  {
-   "title": "厚植家国情怀 “大思政课”在各地开展",
-   "summary": "今年以来，各地积极探索青少年爱国主义教育新路径，一场场生动的“大思政课”在全国开展起来，从实景研学到舞台演绎，各地正以多元创新的形式引导广大青少年厚植家国情怀，赓续红色血脉。",
-   "link": "https://news.cctv.com/2026/12/20/ARTINRDjIfF1rkORtv1IHsHR261219.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-19T17:44:36Z"
-  },
-  {
-   "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
-   "summary": "Matthew Louis Wirgler allegedly rented opulent home and bought multiple cars while parishioners lived in poverty Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-19T16:50:19Z"
-  },
-  {
    "title": "雨雪冰冻天气来袭 各地积极应对",
    "summary": "中央气象台12月19日继续发布暴雪、低温、冰冻黄色预警，各地各部门积极应对，减少雨雪冰冻带来的不利影响。",
    "link": "https://news.cctv.com/2026/12/20/ARTIK2bZgOM6RKAg3DEQo1jm261219.shtml",
@@ -132,77 +223,6 @@
     "zhpress"
    ],
    "date": "2026-12-19T16:49:58Z"
-  },
-  {
-   "title": "孟加拉国安全部队与前总理哈西娜支持者冲突致5死",
-   "summary": "据孟加拉国媒体19日报道，该国安全部队当天在该国中部与前总理哈西娜的支持者发生冲突，造成5人死亡、50多人受伤。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIodiunEFonqy2ZId7Bu2j261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-19T16:49:45Z"
-  },
-  {
-   "title": "Hawley secures FDA concession on abortion pill challenges, backs year-end health bill",
-   "summary": "Sen. Josh Hawley, R-Mo., will back the health care package after Sen. Bill Cassidy said Section 603 won't block FDA citizen petitions on abortion drugs.",
-   "link": "https://www.foxnews.com/politics/hawley-secures-fda-concession-abortion-pill-challenges-backs-year-end-health-bill",
-   "source": "Fox News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-19T16:42:21Z"
-  },
-  {
-   "title": "Trump hires MAGA loyalist Caroline Wren for senior White House role",
-   "summary": "President Donald Trump has hired longtime Republican fundraiser Caroline Wren for a senior White House job focused on outreach to his conservative base. Wren’s title will be assistant to the president for engagement, a…",
-   "link": "https://www.washingtonexaminer.com/news/white-house/4840610/trump-maga-loyalist-caroline-wren-white-house-role/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-19T16:18:22Z"
-  },
-  {
-   "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-   "summary": "Secretary of state claimed they posed a national security threat, which allows DHS to begin removal proceedings The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-19T16:16:45Z"
-  },
-  {
-   "title": "东观军情 | 一边喊缺钱 一边扩舰队：日本打的什么算盘？",
-   "summary": "一段时间以来，日本右翼势力加速推进“再军事化”动作频频，扩编舰队的行径十分危险，值得地区国家高度警惕。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIX8BXE1uhaF1sEFMoFbwv261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-19T16:13:21Z"
-  },
-  {
-   "title": "Venezuelan oil tankers bound for China divert to Southeast Asia",
-   "summary": "Tankers carrying approximately 1.3 million barrels of Venezuelan heavy crude oil diverted from their expected route to China. The two vessels, which loaded Merey crude through ship-to-ship transfers off Malaysia in late…",
-   "link": "https://www.washingtonexaminer.com/news/world/4840631/venezuela-oil-tanker-bound-china-divert-southeast-asia/",
-   "source": "Washington Examiner",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-19T16:04:17Z"
-  },
-  {
-   "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-   "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-19T15:55:16Z"
   },
   {
    "title": "解读中央经济工作会议：进出口增长如何延续？",
@@ -535,16 +555,6 @@
    "date": "2026-12-19T06:39:30Z"
   },
   {
-   "title": "'My vape is always in my hand'",
-   "summary": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
-   "link": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-19T06:26:25Z"
-  },
-  {
    "title": "What will China’s funding of governance research in Africa mean for its soft power?",
    "summary": "Moving beyond railways, airports and power plants, Beijing is expanding its footprint inside Africa’s public sector through a string of newly launched joint research centres under a 2024 pledge. In October, Chinese and…",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3378662/what-will-chinas-funding-governance-research-africa-mean-its-soft-power",
@@ -613,16 +623,6 @@
     "china"
    ],
    "date": "2026-12-18T23:01:59Z"
-  },
-  {
-   "title": "A star is born? Pop Mart’s Twinkle Twinkle chases Labubu’s success with China gala role",
-   "summary": "Chinese collectible toymaker Pop Mart International’s Twinkle Twinkle has been selected as one of three official mascots for the 2027 Spring Festival Gala – the annual variety spectacle that offers a rare nationwide…",
-   "link": "https://www.scmp.com/business/china-business/article/3378647/star-born-pop-marts-twinkle-twinkle-chases-labubus-success-china-gala-role",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-18T23:00:09Z"
   },
   {
    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",

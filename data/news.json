@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:28:17Z",
+ "updated": "2026-12-20T19:59:58Z",
  "sources": [
   "BBC News",
   "BioPharma Dive",
@@ -24,44 +24,225 @@
  ],
  "items": [
   {
-   "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-   "summary": "And why does he recommend industrial bleach and antiparasitics to treat Covid, flu and cancer? Viliam “William” Makis lost his medical license in Canada in 2019 and was forbidden this year from referring to himself as a…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+   "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+   "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+   "link": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+   "source": "STAT News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-20T19:56:40Z"
+  },
+  {
+   "title": "金饰克价，年内跌超600元！这类产品销量大增",
+   "summary": "岁末临近，羊年生肖消费提前升温，市场涌动年味。",
+   "link": "https://news.cctv.com/2026/12/21/ARTIM3JGxXizocSVI2ORg01s261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T19:52:36Z"
+  },
+  {
+   "title": "NFL week 15: Bengals v Panthers, Browns v Giants, Ravens v Steelers, and more – live",
+   "summary": "NFL updates from the 6pm GMT / 1pm ET kick-offs Bills battle past Bears to clinch AFC East | Mail Graham TOUCHDOWN! Colts 0-7 Titans 10:33, 1st quarter C Ward to E Ayomanor for 10 yards A Szmyt 27 yard field goal…",
+   "link": "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live",
    "source": "The Guardian",
    "cats": [
     "us"
    ],
-   "date": "2026-12-20T14:09:17Z"
+   "date": "2026-12-20T19:47:48Z"
   },
   {
-   "title": "Trump’s own party delivers a ‘danger sign’ before Democrats even get their hands on Congress",
-   "summary": "Lawmakers voted 415–5 in the House and 98–1 in the Senate to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
-   "link": "https://www.foxnews.com/politics/trumps-own-party-delivers-danger-sign-before-democrats-get-hands-congress",
+   "title": "网红“氛围棒”暗藏风险！实为打火机 喷口温度300℃",
+   "summary": "临近元旦，一款效果与烟花相近的“手持氛围棒”在网络上走红。",
+   "link": "https://news.cctv.com/2026/12/21/ARTIaRWpqw2k3tK9npzLf3sm261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T19:46:31Z"
+  },
+  {
+   "title": "“脆皮捏捏乐”火到国外了 海外订单排到一个月后",
+   "summary": "质感偏脆、挤压后会有碎裂声响……今年，以“脆皮捏捏乐”为代表的解压玩具在社交平台走红，火到了全球多地。",
+   "link": "https://jingji.cctv.com/2026/12/21/ARTIsNlgmcB8GA0eefWXPplU261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T19:36:07Z"
+  },
+  {
+   "title": "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says",
+   "summary": "Sen. John Kennedy (R-LA) said Sunday that the Pentagon was reluctant to meet with Democratic lawmakers during negotiations over the annual defense policy bill, arguing the lack of communication may have contributed to…",
+   "link": "https://www.washingtonexaminer.com/news/senate/4840965/pentagon-reluctant-meet-democrats-defense-bill-kennedy/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-20T19:26:18Z"
+  },
+  {
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+   "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "source": "CNBC",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-20T19:06:43Z"
+  },
+  {
+   "title": "迎战雨雪冰冻 各地保障“菜篮子”供给",
+   "summary": "从蔬菜生产基地到各大农贸市场、商超，各地各部门全力应对雨雪冰冻天气带来的不利影响，多措并举，保障百姓“菜篮子”量足价稳。",
+   "link": "https://news.cctv.com/2026/12/21/ARTIJP0fKZMpUgmVn7MPuGyj261221.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T18:51:51Z"
+  },
+  {
+   "title": "北京落叶去哪儿了？一起了解园林废弃物的“重生之路”→",
+   "summary": "眼下，北京街头和公园的秋色已褪去。据了解，每年北京市产生的园林绿化废弃物约520万吨，其中落叶占了大约一半。被清扫收集的落叶去了哪里呢？它们还有利用价值吗？",
+   "link": "https://news.cctv.com/2026/12/21/ARTIdffOcJTu3YJVtrfkWFf3261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T18:31:49Z"
+  },
+  {
+   "title": "法国确定戴高乐机场旅客附加税额 用于还贷",
+   "summary": "法国官方公报网站当地时间20日公布一项行政令，宣布将对巴黎戴高乐机场的非中转航空旅客征收一项1.07欧元的额外税款。",
+   "link": "https://news.cctv.com/2026/12/21/ARTIfmp5YGkdvMl9j0KQC5Zn261220.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T18:26:45Z"
+  },
+  {
+   "title": "“神舟第一伞”到底有多硬核？",
+   "summary": "11月30日凌晨，神舟二十三号载人飞船成功着陆，3名航天员顺利出舱。红白相间的巨型航天器降落伞如约绽放，成为航天员安全回家的“最后一道屏障”。",
+   "link": "https://news.cctv.com/2026/12/21/ARTIPqCmmMrVWDRp2fPQ96kH261221.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T18:20:54Z"
+  },
+  {
+   "title": "Storm to cause 'problems with Christmas travel' in the US",
+   "summary": "It's going to be a white Christmas for some, but this week's storm is likely to create travel chaos.",
+   "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-20T18:20:30Z"
+  },
+  {
+   "title": "Senate extends surveillance power without new safeguards for Americans",
+   "summary": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
+   "link": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
    "source": "Fox News",
    "cats": [
     "us"
    ],
-   "date": "2026-12-20T14:00:31Z"
+   "date": "2026-12-20T17:46:44Z"
   },
   {
-   "title": "The man who brought down El Chapo: ‘We’re never going to arrest our way out of the drug problem’",
-   "summary": "Eric Balliet on his 25 years as a top federal agent – and his epiphany that the drug war was never meant to be won, merely managed It should have been the pinnacle of his 25-year career in law enforcement, the moment…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/el-chapo-us-drug-war-eric-balliet",
+   "title": "The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial",
+   "summary": "Despite multiple damning revelations, Fifa’s president is the favourite to win a fourth term in office in March. Fans must hope for a shock result That there is to be no 2026 winner of the Fifa peace prize must count as…",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
    "source": "The Guardian",
    "cats": [
     "us"
    ],
-   "date": "2026-12-20T14:00:09Z"
+   "date": "2026-12-20T17:25:11Z"
   },
   {
-   "title": "Why does the US give Israel so much aid? Your questions answered | Politics Weekly America",
-   "summary": "Jonathan Freedland and Shrai Popat answer listener questions, including what language we should use to describe senior politicians, why the US sends so much money to Israel, and why Democrats haven't invoked the…",
-   "link": "https://www.theguardian.com/politics/video/2026/dec/18/why-does-the-us-give-israel-so-much-aid-politics-weekly-america",
+   "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
+   "summary": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson Florida authorities have arrested four young men after the fatal shooting of a college student who was…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
    "source": "The Guardian",
    "cats": [
     "us"
    ],
-   "date": "2026-12-20T14:00:08Z"
+   "date": "2026-12-20T17:23:26Z"
+  },
+  {
+   "title": "Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks",
+   "summary": "Radiologist Nicole Saphier cleared the Senate in a 50-47 vote as one of 103 Trump nominees confirmed in a rushed weekend slate before Congress expires.",
+   "link": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks",
+   "source": "Fox News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-20T17:21:08Z"
+  },
+  {
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-20T17:12:28Z"
+  },
+  {
+   "title": "Massie ‘absolutely confident’ Epstein bill legally sound after Trump pushback",
+   "summary": "Rep. Thomas Massie (R-KY) said he is “absolutely confident” the Epstein Files Transparency Act II is constitutional, pushing back against President Donald Trump’s objections and warnings from DOJ officials that the law…",
+   "link": "https://www.washingtonexaminer.com/news/house/4840930/massie-epstein-bill-constitutional-trump/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-20T16:47:14Z"
+  },
+  {
+   "title": "Tim Scott says ‘hard to tell’ if Lutnick gave ‘the whole truth’ in Nvidia testimony",
+   "summary": "Sen. Tim Scott (R-SC) signaled uncertainty Sunday about whether Commerce Secretary Howard Lutnick was entirely honest in his Senate testimony on advanced Nvidia chips being smuggled to China. Scott, the outgoing…",
+   "link": "https://www.washingtonexaminer.com/news/senate/4840921/tim-scott-lutnick-nvidia-testimony/",
+   "source": "Washington Examiner",
+   "cats": [
+    "china",
+    "us"
+   ],
+   "date": "2026-12-20T16:30:37Z"
+  },
+  {
+   "title": "王毅会见吉尔吉斯斯坦外长库鲁巴耶夫",
+   "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的吉尔吉斯斯坦外长库鲁巴耶夫。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752135.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T14:59:15Z"
+  },
+  {
+   "title": "王毅会见乌兹别克斯坦外长赛义多夫",
+   "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的乌兹别克斯坦外长赛义多夫。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752134.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T14:58:57Z"
+  },
+  {
+   "title": "王毅会见哈萨克斯坦外长特列乌别尔季",
+   "summary": "中新社泉州12月20日电 12月20日，中共中央政治局委员、外交部长王毅在福建泉州会见来华出席中国—中亚外长第七次会晤的哈萨克斯坦外长特列乌别尔季。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752136.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-20T14:58:33Z"
   },
   {
    "title": "Suspected Chinese spy satellite survived collision with space rock, study says",
@@ -72,26 +253,6 @@
     "china"
    ],
    "date": "2026-12-20T14:00:08Z"
-  },
-  {
-   "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-   "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-20T14:00:07Z"
-  },
-  {
-   "title": "January 2027 Supplemental Security Income direct payment up to $1,029 goes out in 11 days",
-   "summary": "The January 2027 Supplemental Security Income payments, worth up to $1,029 for an individual filer, will be sent to recipients in 11 days. SSI payments are typically issued on the first day of each month, or on the last…",
-   "link": "https://www.washingtonexaminer.com/news/4814392/january-2027-supplemental-security-direct-payment-11-days/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-20T14:00:00Z"
   },
   {
    "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
@@ -124,26 +285,6 @@
    "date": "2026-12-20T13:30:25Z"
   },
   {
-   "title": "日本新版“安保三文件”引发国际社会坚决反对和强烈抗议",
-   "summary": "日本政府18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动所谓“防卫力变革”，谋求增强持续作战能力，并称将研究是否引进核动力潜艇。日本加速“再军事化”引发国际社会坚决反对和强烈抗议。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIqlORY6xp5LbRTxZ6j052261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T13:28:33Z"
-  },
-  {
-   "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
-   "summary": "据日本媒体19日报道，日本政府通过新版“安保三文件”的次日，日本多地民众举行集会，反对大幅增加防卫费，呼吁政府优先保障民生。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIhO1DDTQm5Gr4K6DlIjZI261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T13:26:37Z"
-  },
-  {
    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
    "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
@@ -152,16 +293,6 @@
     "us"
    ],
    "date": "2026-12-20T13:26:34Z"
-  },
-  {
-   "title": "心相近丨跨越大洋，感受中美青春之约的暖流",
-   "summary": "在中美关系历史性、标志性的一年，习近平主席多次复信美国青少年，并在9月访美时宣布“未来5年，中方将邀请10万名美国青少年来华交流学习”，亲力亲为推动中美人文交流。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIxmqtlphG8r6iAplQrcol261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T13:25:38Z"
   },
   {
    "title": "焦点访谈｜“政策含金量”变成“实在获得感” 海南自贸港书写新的开放篇章",
@@ -194,16 +325,6 @@
    "date": "2026-12-20T13:23:16Z"
   },
   {
-   "title": "中国为推动包容性全球发展贡献重要力量（国际论坛）",
-   "summary": "当前，国际形势复杂多变，世界经济增长动能不足，地缘政治冲突持续。日前举行的二十国集团领导人迈阿密峰会，既是世界主要经济体沟通协调的重要平台，也是观察全球经济治理走向、探寻国际发展合作未来的重要窗口。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIQLemKARKARtyqaGthOh4261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T13:21:50Z"
-  },
-  {
    "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
    "summary": "12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。",
    "link": "https://news.cctv.com/2026/12/20/ARTI9IPuwjbecBFm4kVYTBxu261220.shtml",
@@ -222,16 +343,6 @@
     "zhpress"
    ],
    "date": "2026-12-20T13:17:57Z"
-  },
-  {
-   "title": "Senate passes Protect College Sports Act, reshaping rules on athlete pay and transfers",
-   "summary": "The Senate passed a sweeping overhaul of college sports in a 71-27 vote early Sunday morning, sending the Protect College Sports Act to President Donald Trump’s desk, where he is expected to sign it into law. The vote…",
-   "link": "https://www.washingtonexaminer.com/news/senate/4840697/senate-protect-college-sports-act/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-20T13:17:12Z"
   },
   {
    "title": "金观平：坚守实体经济不动摇 坚持传统产业不能丢",
@@ -254,47 +365,6 @@
    "date": "2026-12-20T13:14:21Z"
   },
   {
-   "title": "内蒙古额济纳旗：农牧民喜提分红",
-   "summary": "12月18日，内蒙古阿拉善盟额济纳旗苏泊淖尔苏木策克嘎查召开集体经济分红大会。此次分红共计135.38万元，惠及198户547人。当地依托口岸优势，发展土地租赁、村企合作、文旅融合等多元业态，不断拓宽农牧民增收渠道，推进兴边富民行动。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIc6C9jiKBFycdVJ7Hcwym261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T13:13:18Z"
-  },
-  {
-   "title": "国际随笔丨日本新“安保三文件”暴露“再军事化”野心",
-   "summary": "日本政府18日召开内阁会议正式通过新版“安保三文件”，决定大幅提升防卫费，提出进一步强化“对敌基地攻击能力”，并计划建造可垂直发射远程导弹的新型潜艇。日方以“安保”为幌子扩军备武，严重背离日方承诺的“专守防卫”原则，严重违背日方应遵守的国际义务，严重挑战战后国际秩序，严重威胁地区和平稳定。",
-   "link": "https://news.cctv.com/2026/12/20/ARTIoVsebOyYFSIbDLhrCQeo261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T13:11:47Z"
-  },
-  {
-   "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-   "summary": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light to a clinical trial in which highly…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-   "source": "The Guardian",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-20T13:10:23Z"
-  },
-  {
-   "title": "Senate renews government spy powers for six months",
-   "summary": "The Senate has taken action on a six-month extension of a controversial surveillance authority, setting up another chapter in the ongoing fight over national security, government oversight, and Americans’ privacy…",
-   "link": "https://www.washingtonexaminer.com/news/senate/4840671/senate-renews-fisa-government-spy-power-six-months/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-20T13:00:45Z"
-  },
-  {
    "title": "韩文秀：地方政府隐性债务于2028年底之前清零",
    "summary": "中新社北京12月20日电 (记者 陈溯)中央财办分管日常工作的副主任、中央农办主任韩文秀表示，扎实有序化解地方政府债务风险，严防新增隐性债务、虚假化债、变相举债。地方政府隐性债务于2028年底之前清零、地方政府融资平台于2027年6月底之前退出。",
    "link": "https://www.chinanews.com.cn/cj/2026/12-20/10752108.shtml",
@@ -303,16 +373,6 @@
     "zhpress"
    ],
    "date": "2026-12-20T13:00:30Z"
-  },
-  {
-   "title": "USC prof who called looting 'perhaps justified' tapped to advise LA's new city attorney on public safety",
-   "summary": "USC professor Jody David Armour, a police abolitionist, was tapped for LA City Attorney Marissa Roy's public safety transition team, City Journal says.",
-   "link": "https://www.foxnews.com/politics/usc-prof-who-called-looting-perhaps-justified-tapped-advise-las-new-city-attorney-public-safety",
-   "source": "Fox News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-20T13:00:28Z"
   },
   {
    "title": "浙江构建“耐心资本“支持企业科创 省级基金规模超3500亿元",
@@ -345,36 +405,6 @@
    "date": "2026-12-20T12:34:36Z"
   },
   {
-   "title": "热解读 | G20谋发展：中国方案回应全球南方共同关切",
-   "summary": "丨热解读丨“二十国集团成员都是国际和地区重要力量，应该展现应有担当，为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。”",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752094.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T12:32:24Z"
-  },
-  {
-   "title": "近镜头｜共商全球治理 共谋发展合作",
-   "summary": "12月13日至16日，习近平主席应邀赴美国迈阿密出席二十国集团领导人第二十一次峰会。其间，习近平主席密集出席一系列重要多双边活动，把脉世界经济，促进大国互动，共商全球治理，共谋发展合作，充分彰显以人类前途为怀、以人民福祉为念的世界级领袖担当。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-20/10752092.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T12:29:24Z"
-  },
-  {
-   "title": "澳门举行活动庆祝回归祖国27周年",
-   "summary": "澳门特别行政区政府12月20日早上在金莲花广场举行升旗仪式，庆祝澳门回归祖国27周年。中式队列步操首次亮相澳门回归纪念日的升旗仪式。澳门特区政府主要官员、中央驻澳机构负责人、社会各界人士等在现场观礼。",
-   "link": "https://news.cctv.com/2026/12/20/ARTI4zhDiwklDf1LjbaXyUQ6261220.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T12:25:50Z"
-  },
-  {
    "title": "Gemstones lose their lustre as an investment for Chinese consumers but gold still shines",
    "summary": "Chinese consumers are paring back purchases of gemstones as store-of-value assets because of price volatility, the rise of synthetic diamonds and an unregulated resale market, sellers said. Although emeralds, rubies and…",
    "link": "https://www.scmp.com/economy/china-economy/article/3378112/gemstones-lose-their-lustre-investment-chinese-consumers-gold-still-shines",
@@ -383,16 +413,6 @@
     "china"
    ],
    "date": "2026-12-20T12:00:07Z"
-  },
-  {
-   "title": "伊朗德黑兰省发生两辆汽车爆炸事件",
-   "summary": "中新网12月20日电 据伊朗媒体当地时间20日报道，伊朗德黑兰省马拉德地区发生两辆汽车爆炸事件，爆炸造成人员伤亡。",
-   "link": "https://www.chinanews.com.cn/gj/2026/12-20/10752080.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-20T11:54:32Z"
   },
   {
    "title": "World badminton champion Shi Yuqi outlasts robot in real-world AI showdown",
@@ -686,16 +706,6 @@
    "date": "2026-12-18T22:43:03Z"
   },
   {
-   "title": "FDA Grants First Authorizations for Xylazine Detection Tests for Human Use",
-   "summary": "FDA granted the first FDA marketing authorizations for drugs of abuse tests intended for the preliminary detection of xylazine.",
-   "link": "http://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-   "source": "US FDA",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-18T22:34:36Z"
-  },
-  {
    "title": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
    "summary": "Luigi Mangione was sentenced to more than 35 years in prison for killing UnitedHealthcare CEO Brian Thompson.",
    "link": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
@@ -714,17 +724,6 @@
     "us"
    ],
    "date": "2026-12-18T21:47:27Z"
-  },
-  {
-   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-   "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-   "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-   "source": "CNBC",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-18T21:38:05Z"
   },
   {
    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
@@ -769,16 +768,6 @@
    "date": "2026-12-18T16:53:00Z"
   },
   {
-   "title": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-   "summary": "Today, the U.S. Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate and modernize U.S…",
-   "link": "http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-   "source": "US FDA",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-18T16:47:26Z"
-  },
-  {
    "title": "STAT+: Claude ‘conjectures’ some very weird biology",
    "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
    "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
@@ -799,16 +788,6 @@
    "date": "2026-12-18T15:48:00Z"
   },
   {
-   "title": "CDC director announces some laid-off employees are returning to agency",
-   "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
-   "link": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-   "source": "STAT News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-18T15:27:03Z"
-  },
-  {
    "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
    "summary": "Tenaya aims to partner two heart disease gene therapies ready for pivotal testing. Elsewhere, Merck boosted the case for its cholesterol pill and Pfizer again tapped a vaccine technology from Novavax.",
    "link": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
@@ -817,16 +796,6 @@
     "biotech"
    ],
    "date": "2026-12-18T15:13:00Z"
-  },
-  {
-   "title": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk Through Donated Human Cells and Tissues",
-   "summary": "The U.S. Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect patients from serious infections.",
-   "link": "http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-   "source": "US FDA",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-18T14:23:07Z"
   },
   {
    "title": "Scientists reveal the hidden cost of losing weight too quickly",
@@ -950,6 +919,26 @@
    "date": "2026-12-17T18:03:40Z"
   },
   {
+   "title": "CAR-DC1 Therapy Triggers Broad Immune Response Against Solid Tumors in Mice",
+   "summary": "A type of cell-based cancer therapy using CAR-engineered type 1 conventional dendritic cells triggered a broad immune response against solid tumors in preclinical models, without evidence of side effects or treatment…",
+   "link": "https://www.genengnews.com/topics/cancer/car-dc1-therapy-triggers-broad-immune-response-against-solid-tumors-in-mice/",
+   "source": "GEN",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-17T17:48:09Z"
+  },
+  {
+   "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+   "summary": "News that intismeran cleared an interim study threshold suggested to investors that it could be useful treating more than just melanoma — and added billions to both companies' stock prices.",
+   "link": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154/",
+   "source": "BioPharma Dive",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-17T17:13:00Z"
+  },
+  {
    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
    "summary": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
@@ -989,6 +978,16 @@
     "finance"
    ],
    "date": "2026-12-17T08:56:23Z"
+  },
+  {
+   "title": "Volumetric imaging",
+   "summary": "",
+   "link": "https://www.nature.com/articles/s41587-026-03380-1",
+   "source": "Nature Biotechnology",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-15T00:00:00Z"
   }
  ]
 }

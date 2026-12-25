@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:15:53Z",
+ "updated": "2026-12-25T05:53:28Z",
  "sources": [
   "BBC News",
   "BioPharma Dive",
@@ -24,6 +24,437 @@
  ],
  "items": [
   {
+   "title": "箭楼话中轴 佳酿传京味——红星以“三个一”讲述北京中轴线的文化传承",
+   "summary": "12月21日，由北京京企中轴线保护公益基金会主办、北京红星股份有限公司支持的《箭楼对话——北京中轴线文化遗产价值与非遗表达》在位于北京中轴线上的正阳门箭楼开播。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754705.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:44:40Z"
+  },
+  {
+   "title": "特朗普称将通过北约向乌克兰提供“爱国者”拦截弹",
+   "summary": "美国总统特朗普24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。",
+   "link": "https://news.cctv.com/2026/12/25/ARTITOa1tEnx9DJqQuT9dPbA261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:43:08Z"
+  },
+  {
+   "title": "人均GDP超10万元意味什么",
+   "summary": "人均GDP即将突破10万元，是中国经济质的有效提升和量的合理增长共同作用的结果。在肯定这一新突破的同时，也要保持清醒认识。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754704.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:29:39Z"
+  },
+  {
+   "title": "各地展开2027年春季征兵工作 一文带你了解应征入伍流程清单",
+   "summary": "2027年春季征兵工作已在全国各地有序推进。各地兵役部门创新宣传方式，改变以往发放手册、口头宣讲的传统模式，通过装备观摩、实地体验、互动交流等沉浸式活动，让广大青年近距离认识军营。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754703.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:24:54Z"
+  },
+  {
+   "title": "日本政府大幅增加防卫费遭批：加重国民负担 极不负责",
+   "summary": "中新网12月25日电 据日本共同社报道，当地时间25日，日本内阁会议通过2027财年预算案，其中防卫费达13.3891万亿日元，创下新高。与此同时，高市早苗政府强军扩武的系列动向，持续引发日本多方的批评和反对。",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754699.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:20:12Z"
+  },
+  {
+   "title": "2027年抓好粮食保供稳价 全国粮食和物资储备工作会议召开",
+   "summary": "中新网北京12月25日电 (记者 陈溯)24日至25日，全国粮食和物资储备工作会议在北京召开。会议总结2026年粮食和物资储备工作，分析当前形势，部署2027年重点任务。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754698.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:19:58Z"
+  },
+  {
+   "title": "年终报道｜2026，中国科技创新惠及世界",
+   "summary": "新华社北京12月24日电(记者孙晶 林昊)2026年，新一轮科技革命和产业变革深入发展，中国科技创新不断取得新突破，国际科技合作的广度和深度持续拓展。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754669.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:18:28Z"
+  },
+  {
+   "title": "“重装铁骑”驰骋钢铁运输线",
+   "summary": "中新网郑州12月25日电 题：“重装铁骑”驰骋钢铁运输线",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754695.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:16:14Z"
+  },
+  {
+   "title": "“深海一号”船起航 执行中国大洋101航次科学考察任务",
+   "summary": "今天(12月25日)，“深海一号”综合调查船携“蛟龙”号载人潜水器从深圳蛇口码头起航，执行中国大洋101航次科学考察任务，赴中印度洋开展深海典型生境和生态环境综合调查。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754700.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:15:26Z"
+  },
+  {
+   "title": "广湛园开放十大应用场景 以智慧农业助湛江特色农渔产业升级",
+   "summary": "中新网广州12月25日电 (记者 王坚)据广州市—湛江市产业转移合作园管理委员会25日消息，立足广湛协作“1+9”产业园区联动发展体系和对口帮扶工作实际，聚焦湛江本地特色产业发展需求，“智慧农业·产销协同”广湛合作应用场景供需对接活动近日在广州市—湛江市产业转移合作园(简称“广湛园”)举办。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754694.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:13:16Z"
+  },
+  {
+   "title": "山西：黎霍高速公路全线通车",
+   "summary": "中新网太原12月25日电 (陆祁国 胡金鹏)12月25日，山西黎城至霍州高速公路(简称“黎霍高速公路”)全线通车，进一步完善了晋东南高速路网布局，打通了山西连接京津冀经济圈和东西部区域的快速交通通道。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754691.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:10:54Z"
+  },
+  {
+   "title": "大众汽车首次出口在华开发的新能源车型",
+   "summary": "中新社北京12月25日电 (记者 刘文文)大众汽车ID.ERA 9X日前在越南正式上市。这是大众汽车首次出口在华开发的新能源车型，也是其在东南亚市场推出的首款具备智能网联功能的车型，配备高级辅助驾驶系统、智能泊车功能及智能座舱。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-25/10754690.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T05:09:59Z"
+  },
+  {
+   "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
+   "summary": "Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins When it comes to following annual traditions, some…",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-25T05:00:45Z"
+  },
+  {
+   "title": "广东15岁少年做CT摔落后身亡，涉事医院回应",
+   "summary": "12月25日，广东医科大学附属医院发布情况通报。",
+   "link": "https://news.cctv.com/2026/12/25/ARTIiTooluosP6DhDAG9XxbZ261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T04:54:36Z"
+  },
+  {
+   "title": "新飞船、新着陆器……2027年载人航天任务清单公布",
+   "summary": "昨天，中国载人航天工程办公室启动2027年度飞行任务标识征集，并公布明年计划实施的八次飞行任务和试验任务，明年，中国航天将在近地轨道与地月之间同时发力。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754686.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T04:47:36Z"
+  },
+  {
+   "title": "日本防卫预算连续15年创新高 鼓吹“新型作战方式”",
+   "summary": "日本政府25日在内阁会议上通过2027财年（2027年4月至2028年3月）预算案，其中防卫费超过13万亿日元（100日元约合4.13元人民币），连续第15年创新高。防卫预算构成显示，日本将进一步谋求远程打击能力，鼓吹“新型作战方式”。",
+   "link": "https://news.cctv.com/2026/12/25/ARTIp1c91bm70pJmHK4bTuln261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T04:46:17Z"
+  },
+  {
+   "title": "中国官方支持博士学位授予单位联合行业领军企业等培养研究生",
+   "summary": "中新社北京12月25日电 (记者 曾玥)为试点实施“学位+急需高层次人才培养专项”(“学位+专项”)，中国国务院学位委员会近日印发《“学位+急需高层次人才培养专项”管理办法(试行)》，支持博士学位授予单位作为牵头单位，联合行业领军企业等单位，以项目制方式培养研究生。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754678.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T04:41:46Z"
+  },
+  {
+   "title": "印尼总统普拉博沃：我就任总统的第一个月就拒绝了10亿美元贿赂",
+   "summary": "中新网12月25日电 综合外媒报道，印度尼西亚总统普拉博沃22日在雅加达总检察长办公室的一场活动上透露，曾有人试图贿赂他，行贿开价从500万美元到10亿美元不等。",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754684.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T04:40:40Z"
+  },
+  {
+   "title": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits",
+   "summary": "US President Donald Trump has signalled that his administration could take a selective approach to enforcing new US restrictions on China’s access to advanced AI chips. He suggested the most sophisticated semiconductors…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-25T04:21:36Z"
+  },
+  {
+   "title": "Type 05 vehicles: the PLA’s armoured vanguard in a Taiwan attack?",
+   "summary": "If the People’s Liberation Army ever attempts an amphibious landing on Taiwan, its Type 05 armoured vehicles are likely to play a central role in the operation, according to US defence analysts. Launched from amphibious…",
+   "link": "https://www.scmp.com/news/china/military/article/3379303/type-05-vehicles-plas-armoured-vanguard-taiwan-attack",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-25T04:12:32Z"
+  },
+  {
+   "title": "冷如三九四九！北方气温将大范围创新低 南方多地也将遭遇冰冻",
+   "summary": "中国天气网讯 年末寒潮最冷时段到来，今天(12月25日)北方最高气温将大范围刷新今年下半年来新低，多地寒冷程度堪比常年三九、四九。明天，南方气温继续下跌，长江中下游多地也将迎今年下半年来最冷白天。27日，寒潮影响趋于结束，全国大部气温将陆续回升，31日前中东部气温会维持在接近常年同期或略偏高水平。",
+   "link": "https://www.chinanews.com.cn/sh/2026/12-25/10754674.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T04:11:04Z"
+  },
+  {
+   "title": "Musk calls Democrat a ‘traitor’ over inquiry into Starlink slowdown in Ukraine",
+   "summary": "SpaceX CEO Elon Musk is attacking one congressional Democrat who has demanded an investigation into the company after it admitted this week that it hindered Ukraine’s ability to use Starlink. “First of all, you are a…",
+   "link": "https://www.washingtonexaminer.com/policy/technology/4844617/elon-musk-calls-jimmy-panetta-traitor-inquiry-ukraine-starlink-disruptions/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-25T04:10:08Z"
+  },
+  {
+   "title": "财政部：2027年财政政策更加积极有效",
+   "summary": "12月24日至25日，全国财政工作会议在北京召开。",
+   "link": "https://news.cctv.com/2026/12/25/ARTIXQU8hXPunTX6AknXgp4B261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T04:08:05Z"
+  },
+  {
+   "title": "全国检察机关共办理公益诉讼案件136.8万件",
+   "summary": "记者从2026年12月25日在京举行的全国公益诉讼检察工作会议获悉，十二年来，公益诉讼检察实践持续深化。",
+   "link": "https://news.cctv.com/2026/12/25/ARTIIy9PIfdT0LQeuLZbJTcX261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T03:57:50Z"
+  },
+  {
+   "title": "美加宇航员未完成空间站故障模块更换任务",
+   "summary": "美国航空航天局24日表示，国际空间站两名宇航员当天进行了历时约6小时20分钟的太空行走，以更换空间站一个故障泵模块，但因拆卸过程中遇到设备卡滞，模块更换工作未能完成。",
+   "link": "https://news.cctv.com/2026/12/25/ARTIki2wbog8jUSDKwTrPjzT261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T03:57:38Z"
+  },
+  {
+   "title": "从快速上新到适配海外 技术创新激活内外市场双向活力",
+   "summary": "消费者的需求日新月异，跟得上新服务、新场景的是中国美妆研发和制造的整体提速。",
+   "link": "https://news.cctv.com/2026/12/25/ARTI4ODftNHC3Z9YRMPQWsyP261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T03:56:21Z"
+  },
+  {
+   "title": "供给创新撬动需求 体验式消费迎来蓬勃增长",
+   "summary": "今年以来，国货美妆行业高速发展，消费者不再满足于标准化的成品购买，而是追求“独一份”的参与感和体验感。",
+   "link": "https://news.cctv.com/2026/12/25/ARTIR0hXfyWUHeHCdeHVMpOf261225.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T03:53:03Z"
+  },
+  {
+   "title": "新华社权威快报｜全国检察机关共办理公益诉讼案件136.8万件",
+   "summary": "2014年10月，党的十八届四中全会立足全面依法治国战略全局，作出“探索建立检察机关提起公益诉讼制度”重大决策部署。记者从2026年12月25日在京举行的全国公益诉讼检察工作会议获悉，十二年来，公益诉讼检察实践持续深化，截至2026年11月，全国检察机关共办理公益诉讼案件136.8万件，其中行政公益诉讼123.2万件、民事公益诉讼13.6万件，提出公益诉讼检察建议96.1万件，回复整改到位率98.2%，向法院提起诉讼7.8万件。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754664.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-25T03:38:12Z"
+  },
+  {
+   "title": "Karl-Anthony Towns agrees to $220m extension with struggling champion New York Knicks",
+   "summary": "Six-time All-Star takes $56m less than maximum salary Four-year extension keeps center in New York until 2031 Defending NBA champions off to disappointing 15-15 start Karl-Anthony Towns has agreed to a four-year, $220m…",
+   "link": "https://www.theguardian.com/sport/2026/dec/24/karl-anthony-towns-new-york-knicks-contract-extension-nba",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-25T02:25:18Z"
+  },
+  {
+   "title": "How the wars of 2026 are reshaping China’s military strategy for the year ahead",
+   "summary": "Despite four presidential summits in 2026, relations between Beijing and Washington face greater challenges following the profound shifts in both the global balance of power and the nature of modern warfare over the…",
+   "link": "https://www.scmp.com/news/china/military/article/3379249/how-wars-2026-are-reshaping-chinas-military-strategy-year-ahead",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-25T02:00:12Z"
+  },
+  {
+   "title": "Trump signs tariff on anthracite coal imports, saying US coal mines will ‘boom’",
+   "summary": "President Donald Trump said he signed documents imposing a 100% tariff on imports of anthracite coal, a move he said will significantly boost domestic coal producers. “I have just signed documents imposing a 100% Tariff…",
+   "link": "https://www.washingtonexaminer.com/policy/energy-and-environment/4844594/trump-signs-tariff-anthracite-coal-imports-us-mining-boom/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-25T01:52:32Z"
+  },
+  {
+   "title": "Jake Paul’s Christmas Day knockout nightmare in Dubai – in pictures",
+   "summary": "France’s Cédric Doumbé knocked out Jake Paul in the sixth round in the small hours of Christmas Day in Dubai, where the YouTuber-turned-boxer’s second career was left at a crossroads Continue reading...",
+   "link": "https://www.theguardian.com/sport/gallery/2026/dec/24/jake-paul-cedric-doumbe-christmas-day-knockout-dubai-boxing-in-pictures",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-25T01:48:16Z"
+  },
+  {
+   "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-25T01:21:15Z"
+  },
+  {
+   "title": "China’s rust-belt province proposes 1,350km waterway project following Pinglu Canal",
+   "summary": "Following the opening of the Pinglu Canal in southern China, a Chinese province is now advancing plans to revive a centuries-old inland waterway and link several cities directly to the sea. A proposed 1,350km canal will…",
+   "link": "https://www.scmp.com/economy/china-economy/article/3379279/chinas-rust-belt-province-proposes-1350km-waterway-project-following-pinglu-canal",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-25T01:00:14Z"
+  },
+  {
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+   "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+   "source": "The Guardian",
+   "cats": [
+    "china",
+    "us"
+   ],
+   "date": "2026-12-25T00:33:24Z"
+  },
+  {
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+   "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "source": "CNBC",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-25T00:22:25Z"
+  },
+  {
+   "title": "What it's like to work the Christmas shift - by those on the NHS front line",
+   "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-25T00:06:55Z"
+  },
+  {
+   "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
+   "summary": "Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.",
+   "link": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
+   "source": "Fox News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-24T23:39:27Z"
+  },
+  {
+   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+   "summary": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-24T22:54:03Z"
+  },
+  {
+   "title": "Trump plans to ‘figure out’ need for military action against Cuba over next few weeks",
+   "summary": "President Donald Trump said on Thursday that the U.S. government will move to review whether there is a need for the administration to take military action in Cuba within the next few weeks. “We don’t know, but over the…",
+   "link": "https://www.washingtonexaminer.com/policy/defense/4844511/trump-plans-figure-out-need-military-action-cuba-next-few-weeks/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-24T22:49:31Z"
+  },
+  {
+   "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+   "summary": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-24T22:28:24Z"
+  },
+  {
+   "title": "USDA secretary speaks out after court blocks Christmas emails to federal workers",
+   "summary": "Agriculture Secretary Brooke Rollins called out the 9th Circuit Court of Appeals on Wednesday evening for blocking her from sending Christmas-themed emails to federal employees. Appeals judges ruled 2-1 against lifting…",
+   "link": "https://www.washingtonexaminer.com/news/justice/4844487/brooke-rollins-appeals-court-christmas-emails-usda/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-24T22:26:20Z"
+  },
+  {
+   "title": "China must build up home-grown AI for ethnic minority languages: expert",
+   "summary": "Beijing must build up its own AI language models to bolster border security and counter biased foreign narratives, according to a leading academic at China’s top military university. The call by Liang Xiaobo, a…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379217/china-must-build-home-grown-ai-ethnic-minority-languages-expert",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-24T22:00:11Z"
+  },
+  {
    "title": "Trump says he’ll sign sweeping chip bills as China vows ‘resolute countermeasures’",
    "summary": "US President Donald Trump on Thursday said that he will reluctantly sign a package of sweeping China-specific export control bills, a day after Washington and Beijing extended their trade agreement for six more months…",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3379293/trump-says-hell-sign-sweeping-chip-bills-china-vows-resolute-countermeasures",
@@ -34,77 +465,7 @@
    "date": "2026-12-24T21:07:24Z"
   },
   {
-   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-   "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T20:54:43Z"
-  },
-  {
-   "title": "NORAD Santa tracker goes live as PETA’s push to retire Rudolph falls flat",
-   "summary": "It’s Christmas Eve, and the North American Aerospace Defense Command’s Santa tracker is live, letting families follow Santa’s gift-delivery journey around the world, reindeer and all, despite the People for the Ethical…",
-   "link": "https://www.washingtonexaminer.com/news/entertainment/4844431/norad-santa-tracker-goes-live-despite-peta-push-retirement/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T20:23:12Z"
-  },
-  {
-   "title": "【感知中国活力】多个经济数据发布",
-   "summary": "近日，一系列经济数据发布，涉及能源、经贸等多个领域。",
-   "link": "https://news.cctv.com/2026/12/25/ARTIHZdlTZ1mYvAYQE1oSebn261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T19:52:54Z"
-  },
-  {
-   "title": "十个关键词，回望会宁 5.8 级地震震后十日",
-   "summary": "12月14日5时13分，甘肃省白银市会宁县发生5.8级地震，造成重大人员伤亡和财产损失。震后十日，我们用十个关键词，回望这片黄土地上的守望相助。",
-   "link": "https://news.cctv.com/2026/12/25/ARTILtX6zAcEY1TV7u8wyY6i261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T19:41:28Z"
-  },
-  {
-   "title": "Judge tosses legal challenge to Trump’s presidential library in Miami",
-   "summary": "A federal judge has thrown out a lawsuit seeking to thwart President Donald Trump’s presidential library plans in downtown Miami. U.S. District Court Judge Rodolfo Ruiz, an appointee of Trump, ruled on Wednesday that…",
-   "link": "https://www.washingtonexaminer.com/news/white-house/4844407/judge-toss-legal-challenge-trump-presidential-library-miami/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T19:28:29Z"
-  },
-  {
-   "title": "口粮“做体检”成色如何？2026小麦质量报告来了",
-   "summary": "《2026年中国小麦质量品质报告》近日对外发布。《报告》结合2025年实施的新《优质小麦》国家标准（GB/T 17892-2024），首次对我国小麦品质监测结果进行评估。我国小麦质量如何？未来如何将这样的口粮质量检测常态化？",
-   "link": "https://news.cctv.com/2026/12/25/ARTIJy666nfDouldDuWphloE261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T19:28:13Z"
-  },
-  {
-   "title": "Blanche approves FBI’s firing of agents who investigated Trump",
-   "summary": "Attorney General Todd Blanche approved the FBI’s choice to terminate three agents involved in past investigations into President Donald Trump, the Department of Justice revealed in court Wednesday. A Dec. 9 directive…",
-   "link": "https://www.washingtonexaminer.com/news/justice/4844398/blanche-approves-fbi-firing-agents-investigated-trump/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T19:17:10Z"
-  },
-  {
-   "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -112,46 +473,6 @@
     "finance"
    ],
    "date": "2026-12-24T19:16:27Z"
-  },
-  {
-   "title": "12处世界风光，承包你的新年手机壁纸",
-   "summary": "2026年即将远去，你的回忆里留下了哪些风景呢？2027年，愿你携着热爱与勇气出发，一路向前奔赴山海。每一程旅途都看见新的风景，每一次相遇都书写新的美好！",
-   "link": "https://news.cctv.com/2026/12/25/ARTI7nHm5Up4uMUn2Uud11KN261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T19:06:59Z"
-  },
-  {
-   "title": "Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’",
-   "summary": "Lamb says he’s paid ‘well over’ $200,000 in fines Receiver says he has been fined for every game Five-time Pro Bowler tied for NFL lead in receptions Dallas Cowboys wide receiver CeeDee Lamb feels as though he has been…",
-   "link": "https://www.theguardian.com/sport/2026/dec/24/ceedee-lamb-dallas-cowboys-nfl-fines-200000",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T19:05:42Z"
-  },
-  {
-   "title": "罕见“叶花同枝”！早花蜡梅最佳观赏期，就在这几天",
-   "summary": "这段时间，国家植物园里早花蜡梅绽放，黄色的花朵缀满枝头，芳香浓郁，吸引众多游客来此游览赏花。",
-   "link": "https://news.cctv.com/2026/12/25/ARTI8QxJSAFMPIw2qhU7YBf3261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T19:02:55Z"
-  },
-  {
-   "title": "How an iconic White House Christmas tradition honors fallen troops",
-   "summary": "The 18-foot White House Christmas tree honors Gold Star Families with 5,000 gold stars, delivered by Army veteran and FedEx Freight driver Chuck Jensen.",
-   "link": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops",
-   "source": "Fox News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T19:00:20Z"
   },
   {
    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
@@ -164,96 +485,6 @@
    "date": "2026-12-24T19:00:00Z"
   },
   {
-   "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
-   "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial…",
-   "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T18:55:21Z"
-  },
-  {
-   "title": "各地持续挖掘“电影+”消费新场景 赋能文旅新体验",
-   "summary": "今天中午，2026年电影贺岁档票房已超15亿元，2026年度电影总票房已超337亿元。",
-   "link": "https://news.cctv.com/2026/12/25/ARTI0rO3c7auaHSz4tvIu1oc261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T18:53:51Z"
-  },
-  {
-   "title": "ICE officer who shot Renée Good given deadline to respond to lawsuit alleging unjustified use of deadly force",
-   "summary": "Jonathan Ross, the Immigration and Customs Enforcement officer who fatally shot Renée Good during an altercation in Minneapolis, was given 60 days to respond to a lawsuit alleging he used excessive deadly force and…",
-   "link": "https://www.washingtonexaminer.com/news/investigations/4844389/ice-officer-renee-good-lawsuit-unjustified-deadly-force/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T18:51:10Z"
-  },
-  {
-   "title": "重庆发现新属种恐龙 1.66亿年前“顶级掠食者”也会团队合作？",
-   "summary": "一只成年龙、一只亚成年龙，还有一只幼龙……在重庆市云阳县普安乡老君村的恐龙化石墙上，三具同种恐龙的骨骼化石紧挨在一起，埋藏范围不足10平方米。",
-   "link": "https://news.cctv.com/2026/12/25/ARTIMnDRuUo06ZkQlGH4gNAs261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T18:35:59Z"
-  },
-  {
-   "title": "聚焦数字经济、人工智能等领域 新职业征集启动！",
-   "summary": "记者从人力资源社会保障部了解到，2027年度新职业征集工作今天启动，面向社会各级各类法人单位和个人开放申报，征集持续到2027年1月21日。",
-   "link": "https://news.cctv.com/2026/12/25/ARTIiUnlTc7IvxKqqXxjZF4N261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T18:32:27Z"
-  },
-  {
-   "title": "“无醇酒”不是零酒精 这些关于酒驾的误区要弄清",
-   "summary": "“无醇”≠没有酒精，“无醇”是一种国标概念，是指酒精含量极低的酒，并非完全不含酒精。",
-   "link": "https://news.cctv.com/2026/12/25/ARTIkeeM3vxFUtysP5GYnPPk261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T18:25:16Z"
-  },
-  {
-   "title": "新一代载人飞船来了！梦舟一号明年到访“天宫”",
-   "summary": "按计划，神舟二十五号、神舟二十六号载人飞行任务均从酒泉卫星发射中心发射，飞行乘组各由3名航天员组成。",
-   "link": "https://news.cctv.com/2026/12/25/ARTIbwyfMg8alaicJgoog4r5261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T18:19:59Z"
-  },
-  {
-   "title": "新增5家成员！东北亚绿色船燃供应链联盟扩容至62家",
-   "summary": "近两年，多方协同发力，打通“北醇南运”“中醇外运”通道，完成北方首单绿色甲醇船舶加注，绿色船燃加注服务从集装箱船拓展至滚装船。",
-   "link": "https://jingji.cctv.com/2026/12/25/ARTIek25jA8d7UJCxijwlu7E261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T18:12:43Z"
-  },
-  {
-   "title": "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-   "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T18:08:52Z"
-  },
-  {
    "title": "'It's so nice to see them smile' - the staff making Christmas special for children in hospital",
    "summary": "Rugby players, hospital staff and families work hard to bring Christmas cheer to children in hospital.",
    "link": "https://www.bbc.co.uk/news/articles/c3grry28wkkzo?at_medium=RSS&at_campaign=rss",
@@ -262,26 +493,6 @@
     "biotech"
    ],
    "date": "2026-12-24T17:34:32Z"
-  },
-  {
-   "title": "多个工程项目建设加速推进 为高质量发展积蓄动能",
-   "summary": "12月24日，我国最大的煤炭运输港——黄骅港煤炭港区五期工程码头主体通过验收。",
-   "link": "https://news.cctv.com/2026/12/25/ARTIYMeyjr3jToVa8d76sWLH261224.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T17:00:04Z"
-  },
-  {
-   "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
-   "summary": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-24T16:56:34Z"
   },
   {
    "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -304,16 +515,6 @@
    "date": "2026-12-24T16:34:28Z"
   },
   {
-   "title": "中国成功发射遥感五十一号01-03星",
-   "summary": "中新社北京12月24日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月24日22时27分，中国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-25/10754471.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T16:03:04Z"
-  },
-  {
    "title": "Council seeks to reassure people over bank details request",
    "summary": "Colchester City Council has been contacting about 15,000 households about banking details.",
    "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
@@ -334,76 +535,6 @@
    "date": "2026-12-24T15:28:06Z"
   },
   {
-   "title": "顺着大河流向海｜江河尽处是潮头——海南自贸港封关一年看海口",
-   "summary": "编者按：南渡江、万泉河、昌化江三大母亲河从热带雨林源头奔涌而出，构筑起海南岛发展的天然骨架。时值“十五五”开局之年，海南自由贸易港全岛封关运作满一年，央广网大型融媒体行进式纪实专题《顺着大河流向海》如约启程。专题秉持“同饮一江水，共赴一片海”的理念，紧扣海南“三极一带一区”开放发展格局，走访沿线12个市县，深入山林村寨、河畔城乡与开放前沿，记录雨林保护、流域治水实践，解码生态价值转化、乡村振兴、产业转型样本，循着江河脉络讲述人与自然和谐…",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754463.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T15:20:33Z"
-  },
-  {
-   "title": "湾区速评丨从“开门等客”到“按需生产” 一匹花布里的制造业破立之道",
-   "summary": "当传统制造业迎面遇上人工智能，谁该给谁“让路”？",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754462.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T15:15:49Z"
-  },
-  {
-   "title": "我国成功发射遥感五十一号01-03星",
-   "summary": "中新网北京12月24日电(马帅莎 崔婉莹)北京时间12月24日22时27分，我国在西昌卫星发射中心使用长征二号丙运载火箭，成功将遥感五十一号01-03星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。该卫星主要用于科学试验、电磁环境探测等领域。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754461.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T15:07:51Z"
-  },
-  {
-   "title": "把内需潜力变为发展势能 这些赛道增长可期",
-   "summary": "晶采观察丨把内需潜力变为发展势能 这些赛道增长可期",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754460.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T15:04:34Z"
-  },
-  {
-   "title": "人这一辈子，一定要在冬天看一场“吉林雾凇”！",
-   "summary": "冬天的浪漫",
-   "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754459.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T14:53:28Z"
-  },
-  {
-   "title": "云南农商银行在昆明揭牌开业 资产规模超1.4万亿元",
-   "summary": "中新网昆明12月24日电 (时文枝)24日，云南农村商业银行股份有限公司(以下简称云南农商银行)揭牌开业活动在昆明举行。国家金融监督管理总局云南监管局、中国人民银行云南省分行和云南省市场监督管理局分别为该行颁发金融许可证、金融机构代码证和营业执照。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754454.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T14:44:17Z"
-  },
-  {
-   "title": "冰雪微笑曲线｜一片冰雪串起一条链，吉林让“冷资源”奔涌“热动能”",
-   "summary": "这个冬天，吉林冰雪旅游的消费场景不断铺展：林海雪原上，马拉爬犁欢快驶过，雪地摩托穿过树梢；山顶咖啡馆里，游客围炉小憩，凭窗望群山银装素裹。可赏雪、玩雪之外，旅拍、市集、特色餐饮纷纷融入，为冬日旅程平添几分烟火与闲趣。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754452.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T14:34:48Z"
-  },
-  {
    "title": "US and China agree to extend trade truce by six months",
    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
@@ -416,26 +547,6 @@
    "date": "2026-12-24T14:25:11Z"
   },
   {
-   "title": "中国央行行长和证监会主席会谈 讨论完善资本市场稳市机制等议题",
-   "summary": "中新社北京12月24日电 据中国央行消息，中国央行行长潘功胜与中国证监会主席吴清24日举行会谈。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754414.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T14:24:14Z"
-  },
-  {
-   "title": "广西首次大规模陆域石英砂勘查收官 保障千亿元硅基新材料产业发展",
-   "summary": "中新网南宁12月24日电(黄葛炎 杨光 李宇鑫)广西壮族自治区自然资源厅24日介绍，“广西北海市陆域石英砂矿资源潜力评价及成果集成”项目成果报告，近日在南宁通过专家评审。这标志着由该厅开展的首次成规模、成系统陆域石英砂勘查(2023—2025年)全面收官。勘查三年间累计投入财政资金约3000万元，部署28处勘查区块，探获玻璃用石英砂矿原矿石资源量12.5亿吨。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754388.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T14:24:14Z"
-  },
-  {
    "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
    "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This unexpected biological…",
    "link": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
@@ -444,26 +555,6 @@
     "biotech"
    ],
    "date": "2026-12-24T14:22:59Z"
-  },
-  {
-   "title": "四川教育发展“十五五”规划：从“有学上”迈向“上好学”",
-   "summary": "中新网成都12月24日电 (王利文)顺应群众从“有学上”向“上好学”的期盼，四川未来五年要让好学校越来越多、好教育更多更公平地服务群众。四川省人民政府新闻办公室24日在成都举行“万千气象看四川·起步奋进‘十五五’”系列主题新闻发布会，解读《四川省教育发展“十五五”规划》(下称《规划》)。四川省委教育工委副书记、省教育厅一级巡视员张澜涛从三个方面概括《规划》：锚定一个目标、突出五个聚焦、着力五个方向。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754421.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T14:19:13Z"
-  },
-  {
-   "title": "“中国梦·劳动美”全国职工宣讲团走进自然资源部",
-   "summary": "中新网北京12月24日电 (记者 余湛奕)为大力弘扬劳模精神、劳动精神、工匠精神，“中国梦·劳动美”全国职工宣讲团24日走进自然资源部，来自能源、地质、林业等战线的7名劳模工匠和一线职工分享奋斗心声。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754424.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-24T14:17:47Z"
   },
   {
    "title": "‘Very difficult’ Miami talks – and the US-China trade truce that nearly unravelled",
@@ -526,16 +617,6 @@
    "date": "2026-12-24T11:22:05Z"
   },
   {
-   "title": "China protests to Japan after knifeman gets suspended jail term for embassy break-in",
-   "summary": "China has lodged a protest with Japan and accused it of downplaying the seriousness of the offence after a former armed forces officer was given a suspended sentence for breaking into the Chinese embassy and threatening…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379275/china-protests-japan-after-knifeman-who-broke-embassy-gets-suspended-jail-term",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-24T11:00:13Z"
-  },
-  {
    "title": "China to ease cross-border transfer rules, reducing hurdles for firms expanding abroad",
    "summary": "Xia Quan, who runs a cross-border logistics business in Shenzhen, needs to regularly make US dollar payments to business partners, most of whom are based in Southeast Asia. When he first started out, he relied on his…",
    "link": "https://www.scmp.com/economy/policy/article/3378920/china-ease-cross-border-transfer-rules-reducing-hurdles-firms-expanding-abroad",
@@ -586,56 +667,6 @@
    "date": "2026-12-24T09:30:00Z"
   },
   {
-   "title": "China patrols near Sabina Shoal in push for routine presence in contested waters",
-   "summary": "The Chinese coastguard has highlighted its “regular” patrols near a strategic and contested South China Sea shoal, part of Beijing’s efforts to project a routine presence in the area. On its social media account on…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-24T09:18:46Z"
-  },
-  {
-   "title": "Mum of boy, 6, with childhood dementia targeted by scammers raising money in her name",
-   "summary": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
-   "link": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-24T09:11:00Z"
-  },
-  {
-   "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-   "summary": "Bangladesh is set to join Pakistan and Uzbekistan in operating China’s J-10CE multi-role fighters after signing an agreement to acquire what local media reported would be 20 of the jets, marking another breakthrough for…",
-   "link": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-24T08:02:33Z"
-  },
-  {
-   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
-   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
-   "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-24T07:51:44Z"
-  },
-  {
-   "title": "Beijing launches maritime operation east of Taiwan over Japan-Philippines boundary talks",
-   "summary": "Mainland China’s transport ministry launched its second special law enforcement operation east of Taiwan on Wednesday in response to maritime boundary talks between Japan and the Philippines. The special maritime…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379240/beijing-launches-maritime-operation-east-taiwan-over-japan-philippines-boundary-talks",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-24T07:32:15Z"
-  },
-  {
    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
    "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
    "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
@@ -644,16 +675,6 @@
     "finance"
    ],
    "date": "2026-12-24T06:41:17Z"
-  },
-  {
-   "title": "I struggle to eat since having cancer - Christmas is daunting",
-   "summary": "Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
-   "link": "https://www.bbc.co.uk/news/articles/cm98xx71ex6ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-24T06:11:50Z"
   },
   {
    "title": "Pure EVs cross 50% milestone as battery tech drives electrification on China’s roads",
@@ -747,17 +768,6 @@
    "date": "2026-12-23T16:40:33Z"
   },
   {
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "source": "CNBC",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-23T16:04:16Z"
-  },
-  {
    "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
    "summary": "A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest.",
    "link": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
@@ -817,16 +827,6 @@
     "china"
    ],
    "date": "2026-12-23T14:00:06Z"
-  },
-  {
-   "title": "American Airlines offers passengers US$8,000 to deplane Shanghai-bound flight",
-   "summary": "American Airlines’ generous US$8,000 compensation for passengers on an oversold Shanghai-bound flight has renewed calls from Chinese travellers for more vigorous consumer protection by China’s domestic carriers…",
-   "link": "https://www.scmp.com/economy/china-economy/article/3379133/american-airlines-offers-passengers-us8000-deplane-shanghai-bound-flight",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-23T13:30:07Z"
   },
   {
    "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",

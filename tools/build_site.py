@@ -42,7 +42,7 @@ def bi(en, zh):
 
 
 def fmt_date(d):
-    en = d.strftime("%-d %b %Y")
+    en = f"{d.day} {d:%b %Y}"
     zh = f"{d.year}年{d.month}月{d.day}日"
     return en, zh
 

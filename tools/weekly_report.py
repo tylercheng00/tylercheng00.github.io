@@ -21,7 +21,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 HISTORY = ROOT / "data" / "markets-history.json"
 OUTDIR = ROOT / "content" / "insights"
 sys.path.insert(0, str(ROOT / "tools"))
-from fetch_markets import GROUPS  # noqa: E402
+from fetch_markets import REGIONS  # noqa: E402
+from nyse_calendar import is_trading_day
+
+GROUPS = [(gid, en, zh, rows) for gid, en, zh, _, rows in REGIONS["us"]]
 
 INDICES = ["S&P 500", "Nasdaq", "Dow 30", "Russell 2000"]
 ZH_NAME = {"S&P 500": "標普 500", "Nasdaq": "納斯達克", "Dow 30": "道瓊斯", "Russell 2000": "羅素 2000"}
@@ -90,7 +93,7 @@ def main():
         return
     stocks = [(s, p) for s, (p, _) in moves.items() if s in GROUP_OF and GROUP_OF[s][0] != "indices"]
     stocks.sort(key=lambda x: x[1], reverse=True)
-    up, down = stocks[:3], [s for s in stocks[::-1][:3] if s[1] < 0]
+    up, down = [s for s in stocks[:3] if s[1] > 0], [s for s in stocks[::-1][:3] if s[1] < 0]
 
     groups = []
     for gid, en, zh, rows in GROUPS:
@@ -103,12 +106,12 @@ def main():
     vix = moves.get("VIX")
     sp = dict((s, p) for s, p, _ in idx).get("S&P 500", idx[0][1])
     d0, d1 = dt.date.fromisoformat(week[0]), dt.date.fromisoformat(week[-1])
-    span_en = f"{d0:%-d %b}–{d1:%-d %b %Y}"
+    span_en = f"{d0.day} {d0:%b}–{d1.day} {d1:%b %Y}"
     span_zh = f"{d0.year}年{d0.month}月{d0.day}日至{d1.month}月{d1.day}日"
     ndays = len(week)
 
     en = [
-        f"Weekly data summary for {span_en} ({ndays} trading days). Figures compare the last recorded close of the week "
+        f"Weekly data summary for {span_en} ({ndays} recorded closes). Figures compare the last recorded close of the week "
         "with the close before the week began. This page is generated automatically from delayed public quotes and "
         "contains data only, no views.",
         "",
@@ -125,7 +128,7 @@ def main():
     en += ["", "Live charts and today's numbers are on the [Markets](/markets.html) page."]
 
     zh = [
-        f"{span_zh}（共 {ndays} 個交易日）的每週數據摘要。數字以本週最後一個收市價，與本週開始前的收市價比較。"
+        f"{span_zh}（有 {ndays} 日收市紀錄）的每週數據摘要。數字以本週最後一個有紀錄的收市價，與本週開始前的收市價比較。"
         "本頁根據延遲的公開報價自動生成，只列數據，不含任何觀點。",
         "",
         "### 主要指數",
@@ -140,6 +143,11 @@ def main():
     zh += [f"- 下跌：" + "、".join(f"**{s}**（{NAMES[s]}）{fmt(p)}" for s, p in down)] if down else []
     zh += ["", "即時圖表及今日數字見[股票市場](/markets.html)頁。"]
 
+    dates = [monday + dt.timedelta(days=i) for i in range(5)]
+    missing = [d.isoformat() for d in dates if is_trading_day(d) and d.isoformat() not in days]
+    if missing:
+        en.insert(1, "\nMissing closes in the archive: " + ", ".join(missing) + ".")
+        zh.insert(1, "\n以下日期缺少收市紀錄：" + "、".join(missing) + "。")
     summary_en = "; ".join(f"{s} {fmt(p)}" for s, p, _ in idx[:3]) + f". Data for {span_en}, generated automatically."
     summary_zh = "；".join(f"{ZH_NAME[s]} {fmt(p)}" for s, p, _ in idx[:3]) + f"。{span_zh}數據，自動生成。"
     front = "\n".join([

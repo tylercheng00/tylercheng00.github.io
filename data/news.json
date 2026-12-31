@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:01:58Z",
+ "updated": "2026-12-31T06:09:43Z",
  "sources": [
   "BBC News",
   "BioPharma Dive",
@@ -24,6 +24,501 @@
  ],
  "items": [
   {
+   "title": "Dignity lost as blood cancer patients isolate for weeks with just a commode",
+   "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
+   "link": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-31T06:08:22Z"
+  },
+  {
+   "title": "广西灵山通报“一水库被附近养殖场污染”：相关处置工作正有序进行",
+   "summary": "据“灵山发布”公众号消息，广西灵山县联合调查组发布情况通报。",
+   "link": "https://news.cctv.com/2026/12/31/ARTISyP5DrYwAi7EZ693hgFi261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T06:04:58Z"
+  },
+  {
+   "title": "中国调整对原产于加拿大的部分进口商品加征关税措施",
+   "summary": "中新社北京12月31日电 (记者 赵建华)中国国务院关税税则委员会2026年12月31日发布公告，调整对原产于加拿大的部分进口商品加征关税措施。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757853.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T06:04:08Z"
+  },
+  {
+   "title": "中国调整对加拿大反歧视措施",
+   "summary": "中新社北京12月31日电 (记者 尹倩芸)中国商务部2026年12月31日发布公告，宣布相应调整对加拿大反歧视措施，对原产于加拿大的部分进口商品不加征反歧视措施相关关税。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757852.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T06:03:22Z"
+  },
+  {
+   "title": "PLA showcases missile-bristled amphibious ‘tank killer’ in Taiwan landing force video",
+   "summary": "China has debuted an amphibious “tank killer” featuring a 12-tube missile launcher, as the People’s Liberation Army accelerates its push for the heavy firepower needed for a potential Taiwan Strait assault. The new…",
+   "link": "https://www.scmp.com/news/china/military/article/3379880/pla-showcases-missile-bristled-amphibious-tank-killer-taiwan-landing-force-video",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-31T06:00:14Z"
+  },
+  {
+   "title": "到2030年 我国智能化煤矿产能比例将达到75%以上",
+   "summary": "国家能源局、国家矿山安监局近日联合修订印发《煤矿智能化建设指南(2026年)》，提出到2030年，井工煤矿、露天煤矿、选煤厂核心生产环节实现少人无人常态化作业，智能化煤矿产能比例提升至75%以上。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757812.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:59:34Z"
+  },
+  {
+   "title": "习近平致信祝贺中国国际电视台开播10周年",
+   "summary": "在中国国际电视台开播10周年之际，中共中央总书记、国家主席、中央军委主席习近平发来贺信表示祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候。",
+   "link": "https://news.cctv.com/2026/12/31/ARTIlXhfYhLthF8rWvOtUL6g261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:58:13Z"
+  },
+  {
+   "title": "回望2026年搜索“中国AI”会看到什么？四个答案见证技术创新“加速度”",
+   "summary": "央视网消息：2026年，人工智能正在以前所未有的速度重塑全球科技、经济和社会发展格局。机器能干的活越来越多，但人还在场，谁说了算？此外，2026年，全球范围内遭受AI网络攻击的事件频发，为各国拉响了安全警报，AI越来越聪明，安全边界将被推向哪儿？",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757857.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:41:12Z"
+  },
+  {
+   "title": "国务院批准推广自贸试验区第八批改革试点经验",
+   "summary": "中新网12月31日电…",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757809.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:40:28Z"
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "source": "CNBC",
+   "cats": [
+    "china",
+    "us"
+   ],
+   "date": "2026-12-31T05:39:43Z"
+  },
+  {
+   "title": "“最严”芯片禁令损人害己 “美国封堵不住中国”成为集体共识与稳定预期",
+   "summary": "美国国会近日通过了一项《2026年出口管制现代化法案》，这到底是一份什么样的法案？会带来什么危害？来看财经老王的解读。",
+   "link": "https://news.cctv.com/2026/12/31/ARTIGeiEwak3KS2Zas5sSuKc261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:39:11Z"
+  },
+  {
+   "title": "2026年四季度中国非制造业景气平稳趋升",
+   "summary": "中新社北京12月31日电 (记者 阮煜琳)中国物流与采购联合会2026年12月31日发布的12月份中国非制造业商务活动指数为50%，环比上升0.3个百分点。四季度，中国非制造业商务活动指数均值49.8%，较三季度上升0.4个百分点，意味着四季度中国非制造业整体景气水平要好于三季度。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757848.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:28:50Z"
+  },
+  {
+   "title": "赶大集、观花灯、赏冰雪……新年氛围浓 文旅“热气腾腾”尽显澎湃活力",
+   "summary": "2027年1月1日就是元旦假期，新年的氛围这几天持续升温。赶大集、观花灯、看舞狮、赏冰雪，人们在多样的活动中迎接新的一年。",
+   "link": "https://news.cctv.com/2026/12/31/ARTIwutcPCN0nxr0Qb1GsEPu261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:28:12Z"
+  },
+  {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "china",
+    "finance",
+    "us"
+   ],
+   "date": "2026-12-31T05:26:06Z"
+  },
+  {
+   "title": "土耳其一大巴坠崖致23人死亡25人受伤",
+   "summary": "当地时间12月31日凌晨，一辆从土耳其迪亚巴克尔驶往格鲁吉亚首都第比利斯的旅游大巴在埃尔祖鲁姆至阿尔特温公路上坠入约50米深的山崖。土耳其埃尔祖鲁姆省省长表示，事故已造成23人死亡、25人受伤。目前，受伤人员已被送往当地医院接受治疗。(总台记者 陈瀚乔)",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757833.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T05:01:14Z"
+  },
+  {
+   "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
+   "summary": "After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptions to digital…",
+   "link": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-31T05:00:23Z"
+  },
+  {
+   "title": "土耳其一大巴坠入峡谷致20余人死亡",
+   "summary": "据土耳其媒体12月31日报道，当天凌晨，一辆从该国迪亚巴克尔前往格鲁吉亚首都第比利斯的旅游大巴在土耳其东部坠入峡谷，造成20多人死亡，另有25人受伤。",
+   "link": "https://news.cctv.com/2026/12/31/ARTIVaIPjJSCbUR4UPWLlQjy261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T04:57:34Z"
+  },
+  {
+   "title": "日本宫崎县拟设外国人“监视员”？ 民众猛批：赤裸裸的歧视",
+   "summary": "中新网12月31日电 据日本共同社等日媒报道，近日，日本宫崎县候任知事东国原英夫表示，有意掌握住在县内的外国人的实际生活状况及刑事犯罪案件数量，将根据需要，讨论设置“生活监视员”和“指导员”。该提议引发日本网民强烈批评，称这是“赤裸裸的歧视”。",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757832.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T04:48:51Z"
+  },
+  {
+   "title": "2026年12月中国制造业PMI升至49.5%",
+   "summary": "中新社北京12月31日电 (记者 王恩博)中国国家统计局2026年12月31日公布，12月份，中国制造业采购经理指数(PMI)为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。",
+   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757828.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T04:46:29Z"
+  },
+  {
+   "title": "全国铁路元旦假期预计发送旅客7800万人次 日均计划开行旅客列车1.3万列",
+   "summary": "记者从国铁集团获悉，铁路元旦假期运输2026年12月31日启动，至2027年1月4日结束，为期5天。全国铁路预计发送旅客7800万人次，日均发送1560万人次；其中元旦当天为客流最高峰，预计发送旅客1850万人次。元旦假期运输期间，全国铁路实行高峰运行图，日均计划开行旅客列车1.3万列，加开跨铁路局集团公司旅客列车518列。",
+   "link": "https://news.cctv.com/2026/12/31/ARTI429yBQ75CnSBOACHEdyw261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T04:35:59Z"
+  },
+  {
+   "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
+   "summary": "New York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul unveiled a $1.9 million push funding habeas corpus petitions against ICE detentions.",
+   "link": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
+   "source": "Fox News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T04:24:23Z"
+  },
+  {
+   "title": "中国造船业延续全球领跑态势 2026年中国船都有哪些“惊喜”？先睹为快↓",
+   "summary": "央视网消息：今年，中国造船业延续全球领跑态势，数据显示，前三季度，全球每十艘新船订单里就有超过八艘给到了中国。预计，我国三大造船指标将连续十七年位居全球首位。不止于此，从超大型LNG运输船到大型邮轮，中国已经具备船海产品全谱系总装建造能力。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757827.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T04:20:27Z"
+  },
+  {
+   "title": "People ‘chose to look the other way’ at Epstein’s Zorro Ranch: New Mexico report",
+   "summary": "A report released by the New Mexico legislature on Wednesday found that Jeffrey Epstein’s sex crimes at Zorro Ranch continued for so long because people “chose to look the other way.” The New Mexico Survivors Truth…",
+   "link": "https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T04:12:39Z"
+  },
+  {
+   "title": "China takes step closer to clean hydrogen fuel with megawatt-power trial",
+   "summary": "China has carried out the world’s largest sea trial of a technology that makes hydrogen directly from seawater, bringing it closer to turning offshore wind into a clean fuel for everything from steel mills to cargo…",
+   "link": "https://www.scmp.com/news/china/science/article/3379888/china-boosts-sea-hydrogen-production-160-times-megawatt-power-trial",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-31T04:12:39Z"
+  },
+  {
+   "title": "医保钱包2.0共济近38亿元 代缴居民医保费超267万人",
+   "summary": "中新网12月31日电 据国家医保局微信公众号消息，截至12月30日，医保钱包2.0发生共济额度510.29万笔，涉及金额37.80亿元。消费金额14.61亿元，包括：代缴居民医保费10.27亿元，就医消费金额3.56亿元，购药消费金额7809万元。其中，跨省就医购药消费金额7585万元。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757825.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T04:09:21Z"
+  },
+  {
+   "title": "时政微观察丨重温习主席新年贺词，感悟欣欣向荣的中国",
+   "summary": "岁月长河奔涌向前，我们即将迎来新的一年。12月31日晚，国家主席习近平将发表二〇二七年新年贺词。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757819.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T04:04:46Z"
+  },
+  {
+   "title": "4.6%、1.4万亿斤、49.8万亿元……从多维数据透视“十五五”实现良好开局",
+   "summary": "“十五五”时期是基本实现社会主义现代化夯实基础、全面发力的关键时期。2026年，“十五五”扬帆启序，实现良好开局。",
+   "link": "https://news.cctv.com/2026/12/31/ARTI5RTy2RbqECQUCPIS0WVM261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T03:52:04Z"
+  },
+  {
+   "title": "从长征到运载火箭“长征”续写信仰华章 2026中国航天交出亮眼答卷",
+   "summary": "央视网消息：每一代人有每一代人的长征，在长征胜利90年后，“长征”从红色沃土开始奔向浩瀚星空。1966年，我国运载火箭的名字被定为“长征”，寓意着研制火箭就像奔赴新长征，经过千辛万苦，最后一定会走向胜利。秉持着这样坚定的信念，一代代航天人接续攻关。今年是中国航天事业创建70周年，我国航天发射次数达到99次，创历史新高。",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757815.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T03:40:59Z"
+  },
+  {
+   "title": "Powerful storm forces first weather postponement of Rose Parade in event’s history",
+   "summary": "Southern California’s annual Rose Parade on New Year’s Day is being postponed to Saturday for now, marking the first time the event has been pushed back due to severe weather. The Pasadena Tournament of Roses, which…",
+   "link": "https://www.washingtonexaminer.com/news/entertainment/4848551/storm-weather-postponement-rose-parade/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T03:30:11Z"
+  },
+  {
+   "title": "新年戏曲晚会在京举行 习近平等出席观看",
+   "summary": "2027年新年戏曲晚会30日晚在国家大剧院举行。",
+   "link": "https://news.cctv.com/2026/12/31/ARTI2NBLjs88kGqR3hQbOExh261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T03:28:22Z"
+  },
+  {
+   "title": "习近平致中国国际电视台开播10周年的贺信",
+   "summary": "习近平致中国国际电视台开播10周年的贺信。",
+   "link": "https://news.cctv.com/2026/12/31/ARTIWW5tRE68baeaVEzaaAsQ261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T03:25:18Z"
+  },
+  {
+   "title": "台湾青年宓欣怡：让四川好物走向更广阔的市场",
+   "summary": "中新网成都12月31日电 题：台湾青年宓欣怡：让四川好物走向更广阔的市场",
+   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10757801.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T03:22:24Z"
+  },
+  {
+   "title": "市场监管总局修订公布《强制性产品认证机构和实验室管理办法》",
+   "summary": "据“市说新语”公众号消息，为规范强制性产品认证机构和实验室管理，保障强制性产品认证制度有效实施，近日，市场监管总局修订公布《强制性产品认证机构和实验室管理办法，自2027年2月1日起施行。",
+   "link": "https://news.cctv.com/2026/12/31/ARTIcr4hY5yORNzGM55uBWcB261231.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2026-12-31T03:19:04Z"
+  },
+  {
+   "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
+   "summary": "China’s top defence tech university has showcased more than 100 innovations to prospective manufacturers and investors at a new conference aiming to answer Beijing’s call to get more military research out of the lab and…",
+   "link": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-31T03:00:15Z"
+  },
+  {
+   "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+   "summary": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
+   "link": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+   "source": "Fox News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T02:45:01Z"
+  },
+  {
+   "title": "China's factory activity contracts for a third straight month",
+   "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+   "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "source": "CNBC",
+   "cats": [
+    "china",
+    "finance"
+   ],
+   "date": "2026-12-31T02:42:53Z"
+  },
+  {
+   "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+   "summary": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+   "link": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+   "source": "Fox News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T02:32:49Z"
+  },
+  {
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T02:19:56Z"
+  },
+  {
+   "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+   "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+   "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-31T02:10:25Z"
+  },
+  {
+   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-31T01:52:39Z"
+  },
+  {
+   "title": "Can the food we eat boost our mood?",
+   "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
+   "link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2026-12-31T01:18:06Z"
+  },
+  {
+   "title": "‘A day of reckoning’: landmark report condemns failures to investigate abuse at Epstein’s New Mexico ranch",
+   "summary": "Commission delivers scathing attack on officials for not following up on reports of trafficking and sexual abuse Interviews with workers at Jeffrey Epstein’s sprawling ranch in New Mexico reveal they saw young women…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T01:09:30Z"
+  },
+  {
+   "title": "Taxes, trade and Trump: everything you need to know about China’s economy in 2026",
+   "summary": "From a new five-year plan to a historic number of Xi-Trump meetings, 2026 brought some major developments for China’s economy. In our end-of-year review, we connect the dots and lay out the biggest questions the nation…",
+   "link": "https://www.scmp.com/economy/china-economy/article/3379824/chinas-fiscal-overhaul-xi-trump-summits-years-biggest-economic-stories",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-31T01:00:23Z"
+  },
+  {
+   "title": "Rose Parade postponed as potentially ‘life-threatening’ storm to hit southern California",
+   "summary": "Pasadena organizers say they hope famed New Year’s Day parade can go ahead a day later on Saturday California’s annual Rose Parade has been postponed as a potentially “life-threatening” storm is predicted to hit the Los…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-31T00:11:28Z"
+  },
+  {
+   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2026-12-31T00:07:05Z"
+  },
+  {
+   "title": "US companies and 3 countries were main winners from Iran war, Chinese analysis says",
+   "summary": "American corporations, Russia, Turkey and Oman were the main beneficiaries of the US-Israeli attacks on Iran, according to a new Chinese study. “Those who orchestrate wars do not necessarily profit from them – and…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379826/us-companies-and-3-countries-were-main-winners-iran-war-chinese-analysis-says",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-31T00:00:16Z"
+  },
+  {
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "source": "CNBC",
+   "cats": [
+    "china",
+    "finance"
+   ],
+   "date": "2026-12-30T23:13:14Z"
+  },
+  {
+   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+   "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+   "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+   "source": "NPR",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-30T22:44:09Z"
+  },
+  {
+   "title": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+   "summary": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route Federal legislation aimed at recognizing and preserving Route 66…",
+   "link": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2026-12-30T22:11:39Z"
+  },
+  {
    "title": "How China hawk Mike Waltz’s new role as Trump mouthpiece is set to clip his wings",
    "summary": "In June 2023, Mike Waltz had a blunt message for the White House: stop handing Beijing easy diplomatic wins. As then-secretary of state Antony Blinken prepared to visit China and meet President Xi Jinping, Waltz, a…",
    "link": "https://www.scmp.com/news/china/diplomacy/article/3379827/how-china-hawk-mike-waltzs-new-role-trump-mouthpiece-set-clip-his-wings",
@@ -34,36 +529,6 @@
    "date": "2026-12-30T22:00:23Z"
   },
   {
-   "title": "现实题材影片闪耀2026年银幕",
-   "summary": "“贺岁”携手“元旦”，中外新片接连登场，电影市场持续升温。截至12月30日，2026年我国电影总票房超339亿元。",
-   "link": "https://news.cctv.com/2026/12/31/ARTIBi63LtqUKH431mBI2vHH261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T21:54:23Z"
-  },
-  {
-   "title": "Judge denies group's motion to stop Trump administration's plan to approve new mines",
-   "summary": "The Trump administration is using an Obama-era transportation law to fast track new mines. A federal judge just denied an environmental group's motion to stop it.",
-   "link": "https://www.npr.org/2026/12/30/nx-s1-6078862-e1/judge-denies-groups-motion-to-stop-trump-administrations-plan-to-approve-new-mines",
-   "source": "NPR",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T21:48:19Z"
-  },
-  {
-   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-   "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-   "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T21:31:57Z"
-  },
-  {
    "title": "China and EU can cooperate on clean tech – in Africa on African terms",
    "summary": "In 2001, in what is now South Sudan, I watched children lay down their weapons. I was the Unicef official leading the demobilisation of 3,551 child soldiers. As a former soldier myself, I found helping them reclaim…",
    "link": "https://www.scmp.com/opinion/world-opinion/article/3379706/china-and-eu-can-cooperate-clean-tech-africa-african-terms",
@@ -72,148 +537,6 @@
     "china"
    ],
    "date": "2026-12-30T21:30:08Z"
-  },
-  {
-   "title": "长三角铁路2027年寒假学生票预售期外预约服务上线",
-   "summary": "记者12月30日从中国铁路上海局集团有限公司（以下简称上铁集团）获悉，2027年寒假学生票预售期外预约服务目前已开放办理，学生旅客可登录12306手机客户端相关服务入口进行预约操作。",
-   "link": "https://news.cctv.com/2026/12/31/ARTI6dXHY3iewvUGeq1Y2lVu261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T21:29:45Z"
-  },
-  {
-   "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
-   "summary": "Both pilots ejected the Taiwan-owned F-16 military planes without injuries but are undergoing further medical evaluation.",
-   "link": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-30T21:25:52Z"
-  },
-  {
-   "title": "Lawyer at firm Trump targeted allegedly used sex to compromise US diplomats for China: Report",
-   "summary": "The year before President Donald Trump sought to suspend security clearances at WilmerHale, the law firm reportedly fired a lawyer accused of using sex to try to compromise U.S. diplomats on behalf of Chinese…",
-   "link": "https://www.washingtonexaminer.com/news/justice/4848105/wilmerhale-lawyer-chinese-espionage-trump-security-clearances/",
-   "source": "Washington Examiner",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-30T21:24:43Z"
-  },
-  {
-   "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-   "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for…",
-   "link": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T21:20:02Z"
-  },
-  {
-   "title": "天津“以体育人”有新招：拟推进高校体育资源服务中小学",
-   "summary": "天津市基础教育以体育人现场会30日在天津体育学院举行。记者获悉，天津将充分利用高校体育资源推进中小学“以体育人”工作，将高校专业资源与基础教育需求精准对接、双向赋能。",
-   "link": "https://news.cctv.com/2026/12/31/ARTIqNt8r3v68BcFhFj5qbww261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T21:15:45Z"
-  },
-  {
-   "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-   "summary": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court.",
-   "link": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T21:04:48Z"
-  },
-  {
-   "title": "陈楚生被“开盒”案细节公开 遭遇“开盒”该如何维权→",
-   "summary": "我们的个人信息从何泄露，遇到“开盒”又该如何自救？",
-   "link": "https://news.cctv.com/2026/12/31/ARTIYZVYIf8C51HuB5xSINqM261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T21:00:23Z"
-  },
-  {
-   "title": "Al Green accuses legacy media of siding with Trump on impeachment",
-   "summary": "Rep. Al Green (D-TX) accused legacy news organizations of siding with President Donald Trump to stifle efforts to impeach him, arguing that press coverage has largely sought to minimize growing calls for Congress to…",
-   "link": "https://www.washingtonexaminer.com/news/house/4848039/al-green-media-siding-with-trump-impeachment/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T20:58:30Z"
-  },
-  {
-   "title": "四部门保障元旦春节期间“菜篮子”产品稳产保供",
-   "summary": "近日，农业农村部、国家发展改革委、交通运输部、商务部等四部门联合部署元旦春节期间“菜篮子”产品稳产保供工作，要求各地坚持量质并重，保障冬春季节特别是元旦春节期间“菜篮子”产品供应充足、质量安全、价格基本平稳。",
-   "link": "https://news.cctv.com/2026/12/31/ARTIdgUJuURPZeHnbLfbE0uK261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T20:46:34Z"
-  },
-  {
-   "title": "从这些数字，看2026年健康“账本”里的民生温度",
-   "summary": "一本健康账，连着千万家。翻开2026年健康“账本”，一组数字让人暖心——部分检查费用下降超20%，长护险基金累计支出超1300亿元，超2900万人领到育儿补贴，中央投资200多亿元对2万间病房改造升级……",
-   "link": "https://news.cctv.com/2026/12/31/ARTIzgRmt4EX6bjkYxljLMd0261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T20:18:33Z"
-  },
-  {
-   "title": "Thom Tillis warns Trump military actions are ‘recipe for another disaster’ for GOP in 2028",
-   "summary": "Retiring Sen. Thom Tillis (R-NC) warned Wednesday that President Donald Trump’s military efforts abroad could result in another cycle of election losses for the Republican Party. Tillis, a Trump critic who opted to…",
-   "link": "https://www.washingtonexaminer.com/news/senate/4848139/thom-tillis-military-actions-recipe-for-disaster-gop-2028/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T20:08:50Z"
-  },
-  {
-   "title": "外卖补贴“十条”剑指内卷 创新平台竞争治理方式",
-   "summary": "为营造良好市场生态，深入整治“内卷式”竞争，国家给外卖平台的补贴行为划出红线。一段时间以来，外卖平台将流量分配与促销行为挂钩，向消费者大量发送“0元配送”“9.9元奶茶”“1元炸鸡”等“福利券”。",
-   "link": "https://news.cctv.com/2026/12/31/ARTIXEP0brT75CMFV4vxCSBU261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T20:03:33Z"
-  },
-  {
-   "title": "Ro Khanna increases battleground-state appearances in January as 2028 chatter gets louder",
-   "summary": "Rep. Ro Khanna (D-CA) is headed to Michigan, South Carolina, and Pennsylvania, three of the most important primary and battleground states for presidential candidates, as pundits expect him to launch a 2028 White House…",
-   "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4848017/ro-khanna-battleground-state-appearances-increase-2028/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T19:57:58Z"
-  },
-  {
-   "title": "一首《割猪草》感动全网 志愿者把大山生活写成歌",
-   "summary": "赵晋是上海人，毕业于武汉大学国际软件学院，此前曾在云南、湖南等地支教，2023年初开始在凉山做助学和志愿者，2026年9月起在苏洛小学校教学点从事助学工作，被孩子们叫作大秋老师。",
-   "link": "https://people.cctv.com/2026/12/31/ARTIxHwOx9h5o6f4azYeIXN0261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T19:52:40Z"
   },
   {
    "title": "Prediction market traders are split on rate outlook for 2027",
@@ -235,46 +558,6 @@
     "us"
    ],
    "date": "2026-12-30T19:43:41Z"
-  },
-  {
-   "title": "‘Perverts’: Lauren Boebert taunts critics of her Cameo business after leaving Congress",
-   "summary": "Former Rep. Lauren Boebert is turning criticism of her new Cameo business into publicity, calling her online detractors “perverts” and saying they are “triggered” as she pivots to life outside Congress. “Uh-oh! The…",
-   "link": "https://www.washingtonexaminer.com/news/4847984/lauren-boebert-taunts-perverts-cameo-business-after-leaving-congress/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T19:20:57Z"
-  },
-  {
-   "title": "元旦将至 各地推出多彩民俗活动吸引游客打卡",
-   "summary": "从现在起至春节期间，陕西将围绕冰雪、民俗等主题，推出千余项文旅活动和系列惠民措施，持续丰富文旅供给。",
-   "link": "https://news.cctv.com/2026/12/31/ARTIP4rbnX33fFX2cz5a6905261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T17:56:07Z"
-  },
-  {
-   "title": "多项成果发布 我国智能机器人从技术突破走向规模化应用",
-   "summary": "今年，由中央广播电视总台主办的《智竞未来——首届智能机器人应用技能大展》系列活动先后走进北京、杭州、南京、泰山等地，以实景竞技推动智能机器人加速落地。",
-   "link": "https://news.cctv.com/2026/12/31/ARTIorM0yPpOgn64JrtjvEY5261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T17:16:50Z"
-  },
-  {
-   "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
-   "summary": "此刻已是年终岁末，文旅市场也将迎来一波新年热潮。记者从国家移民管理局获悉，据预测，元旦假期日均出入境旅客将达236万人次，较去年同期增长7%；出入境客流高峰主要集中在2026年12月31日晚间和2027年1月1日。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T17:02:27Z"
   },
   {
    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
@@ -307,16 +590,6 @@
    "date": "2026-12-30T16:10:10Z"
   },
   {
-   "title": "年轮2026丨这一年，AI变局给我们带来哪些变化？",
-   "summary": "2026年，我国生成式人工智能用户规模突破7亿人。人形机器人全年产量预计突破10万台。AI+医疗、AI+数学、AI+科研、AI+生产……",
-   "link": "https://news.cctv.com/2026/12/31/ARTIUWu6l8bRacEeanz0NCk6261231.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T16:07:34Z"
-  },
-  {
    "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
    "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
@@ -325,36 +598,6 @@
     "finance"
    ],
    "date": "2026-12-30T15:32:19Z"
-  },
-  {
-   "title": "回眸2026 中国人的文化生活蒸蒸日上",
-   "summary": "2026年，中国人的生活里充盈着文化之美，烟火日常里有诗，也有远方。从文博场馆到影院剧院，从家门口的文化馆到旅途中的目的地，这一年，中国人的文化生活正从观看走向深度参与、亲身体验。一起跟随总台央视记者曹岩，去感受2026年文化生活的新气象。",
-   "link": "https://news.cctv.com/2026/12/30/ARTIAEU45Qwrqjh2pgMghaO1261230.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T15:23:23Z"
-  },
-  {
-   "title": "新年将至 多地年宵花热销 监管护航安心购",
-   "summary": "新年临近，山东菏泽郓城县年宵花消费持续升温。花卉市场、门店和种植基地迎来销售旺季，当地市场监管部门同步展开专项监管，规范经营秩序。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757617.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T15:21:56Z"
-  },
-  {
-   "title": "从多个产业增加值占GDP比重数据透视中国经济发展韧性 数字经济表现亮眼",
-   "summary": "央视网消息：国家统计局29日发布2025年全国数字经济核心产业增加值、文化及相关产业增加值等多项数据占GDP比重情况。数据显示，多项产业增加值占GDP比重有所提升。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757616.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T15:20:28Z"
   },
   {
    "title": "Adult obesity has risen in past decade - survey",
@@ -367,66 +610,6 @@
    "date": "2026-12-30T15:18:40Z"
   },
   {
-   "title": "应对气候变化 中国以务实行动引领全球绿色转型发展",
-   "summary": "由中国社科院生态文明研究所和中国气象局国家气候中心联合编写的《应对气候变化报告(2026)》29日在北京发布。《报告》指出，受全球气候变暖叠加超强厄尔尼诺影响，当前极端气候事件频发，全球气候治理面临系统性挑战。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757614.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T15:15:32Z"
-  },
-  {
-   "title": "电往东送，厂往西来：内蒙古想把绿电变成产业",
-   "summary": "中新网呼和浩特12月30日电 题：电往东送，厂往西来：内蒙古想把绿电变成产业",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757606.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T15:08:53Z"
-  },
-  {
-   "title": "舟岱大桥通车五年：飞虹贯浙东 山海共富启新程",
-   "summary": "中新网舟山12月30日电(蓝伊旎 姚弘 张玲玥)12月29日，浙江舟山岱山岛连接大陆的唯一陆路通道——舟岱大桥迎来通车5周年。2021年，舟岱大桥建成通车，结束了岱山岛不通高速的历史。五年来，这条跨海通道串联山海、服务民生、赋能产业，成为浙东沿海交通格局重塑与海岛共同富裕纵深推进的重要支撑。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-30/10757604.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T15:05:25Z"
-  },
-  {
-   "title": "少年志｜我们的足球梦",
-   "summary": "新疆喀什的绿茵场上，一个足球转动少年的梦想。2014年，习近平总书记来到疏附县托克扎克镇中心小学，听孩子们朗读课文，在操场上同师生合影。如今，当年的土操场变成了标准足球场，旧平房翻建为新教学楼；课间，孩子们在绿茵场上奔跑传球，欢呼阵阵。体育运动强健体魄，也教会少年协作与担当。这群像石榴籽一样紧紧抱在一起的新时代少年，正以同心同向的姿态，奔向德智体美劳全面发展的广阔天地。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757551.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T14:30:11Z"
-  },
-  {
-   "title": "时习之丨重温习近平主席新年贺词，句句暖心!",
-   "summary": "百舸争流，万象更新。我们即将告别2026年，迎来2027年。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757550.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T14:29:53Z"
-  },
-  {
-   "title": "一见·从“全年主要目标”到“百年奋斗目标”",
-   "summary": "日月其迈，岁律更新。时间的答卷上，一个个目标铭刻奋斗历程，指明前进方向。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757554.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T14:29:37Z"
-  },
-  {
    "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
    "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice…",
    "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
@@ -435,16 +618,6 @@
     "biotech"
    ],
    "date": "2026-12-30T14:13:57Z"
-  },
-  {
-   "title": "新年戏曲晚会在京举行 习近平等出席观看",
-   "summary": "原标题：新年戏曲晚会在京举行 习近平李强赵乐际王沪宁蔡奇丁薛祥李希韩正出席观看",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757573.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T14:09:06Z"
   },
   {
    "title": "Stranded and stockpiling: how Chinese in Cuba are coping after the US strikes",
@@ -477,26 +650,6 @@
    "date": "2026-12-30T13:40:21Z"
   },
   {
-   "title": "国台办发布会聚焦特朗普涉台言论遭指责、武汉至台南航线复航等热点",
-   "summary": "中新社北京12月30日电 (记者 张晓曦 陈建新)国务院台办12月30日在北京举行2026年最后一场例行新闻发布会。发言人朱凤莲就民进党当局指责美国总统特朗普发表“错误言论”、武汉至台南航线复航等热点回答记者提问。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757517.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T13:21:29Z"
-  },
-  {
-   "title": "青海省青海湖景区保护利用管理局党组书记、局长尕玛朋措被查",
-   "summary": "中新网12月30日电 据青海省纪委监委消息：青海省青海湖景区保护利用管理局党组书记、局长尕玛朋措涉嫌严重违纪违法，主动投案，目前正接受青海省纪委监委纪律审查和监察调查。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-30/10757531.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-30T13:19:13Z"
-  },
-  {
    "title": "A simple blood test catches 3 out of 4 Alzheimer’s diagnostic errors",
    "summary": "A simple blood test accurately detected a hallmark of Alzheimer’s disease and pointed to the correct diagnosis in roughly three out of four cases that doctors initially got wrong. The FDA-cleared test could help…",
    "link": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm",
@@ -505,6 +658,16 @@
     "biotech"
    ],
    "date": "2026-12-30T12:56:44Z"
+  },
+  {
+   "title": "New Dune film to be released in China despite cancellation of premiere",
+   "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+   "link": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "china"
+   ],
+   "date": "2026-12-30T12:51:21Z"
   },
   {
    "title": "From tourism to ‘Chinamaxxing’, is this a very Chinese time for soft power?",
@@ -525,16 +688,6 @@
     "china"
    ],
    "date": "2026-12-30T12:00:06Z"
-  },
-  {
-   "title": "China and Japan locked in stand-off over Osaka, Chongqing consular appointments",
-   "summary": "China and Japan have been locked in a log-jam over replacing key consuls in major cities amid persisting tensions. Beijing said on Wednesday that it was in talks with Tokyo over approving its new consul general in…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379843/china-and-japan-locked-stand-over-osaka-chongqing-consular-appointments",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-30T11:52:14Z"
   },
   {
    "title": "How low should your blood pressure go? Researchers make the case for going lower",
@@ -575,26 +728,6 @@
     "finance"
    ],
    "date": "2026-12-30T10:47:35Z"
-  },
-  {
-   "title": "I've missed out on life due to endometriosis pain",
-   "summary": "A woman from North Yorkshire says she has \"missed out on life\" due to endometriosis pain.",
-   "link": "https://www.bbc.co.uk/news/videos/cq0llp7034r7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-30T10:33:19Z"
-  },
-  {
-   "title": "Touchdown in Antarctica for China’s Y-12E fixed-wing transport aircraft",
-   "summary": "China’s Y-12E aircraft is spreading its wings, touching down at a snow and ice airfield at one of the country’s Antarctic bases for the first time. The fixed-wing aircraft landed near Zhongshan Station on December 21…",
-   "link": "https://www.scmp.com/news/china/science/article/3379828/touchdown-antarctica-chinas-y-12e-fixed-wing-transport-aircraft",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-30T10:02:06Z"
   },
   {
    "title": "Chinese exporters face choice as India tariffs phone cases: relocate or risk losing out?",
@@ -647,56 +780,6 @@
    "date": "2026-12-30T09:30:00Z"
   },
   {
-   "title": "China pivots to targeted 2027 trade-in subsidies as short-term consumption boosts fade",
-   "summary": "China has rolled out trade-in subsidies for 2027 – the scheme’s fourth consecutive year – to stimulate domestic demand, narrowing its scope in a shift analysts say signals Beijing’s caution over fiscal costs and waning…",
-   "link": "https://www.scmp.com/economy/policy/article/3379790/china-pivots-targeted-2027-trade-subsidies-short-term-consumption-boosts-fade",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-30T08:00:53Z"
-  },
-  {
-   "title": "SCMP Plus’ year in review 2026: Chinese firms’ global expansion",
-   "summary": "Electric-vehicle (EV) makers led Chinese firms’ global expansion in 2026, adding overseas production capacity as fuel price increases triggered by the US-Israeli war on Iran stoked interest in EVs and hybrid vehicles…",
-   "link": "https://www.scmp.com/plus/business/china-business/article/3378096/scmp-plus-year-review-2026-chinese-firms-global-expansion",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-30T08:00:23Z"
-  },
-  {
-   "title": "China’s ‘super X-ray machine’; experts combine 10,000 laser beams: 7 science highlights",
-   "summary": "We have put together stories from our coverage on science from the past two weeks to help you stay informed. If you would like to see more of our reporting, please consider subscribing. 1. China launches ‘super X-ray…",
-   "link": "https://www.scmp.com/news/china/science/article/3379793/chinas-super-x-ray-machine-experts-combine-10000-laser-beams-7-science-highlights",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-30T07:30:08Z"
-  },
-  {
-   "title": "China’s cooling price wars",
-   "summary": "–",
-   "link": "https://www.scmp.com/plus/economy/china-economy/article/3379787/chinas-cooling-price-wars",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-30T06:50:28Z"
-  },
-  {
-   "title": "Living in my car meant I had to turn down bowel surgery",
-   "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property",
-   "link": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-30T06:38:54Z"
-  },
-  {
    "title": "Young people have 'important part' in politics",
    "summary": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
    "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
@@ -705,16 +788,6 @@
     "finance"
    ],
    "date": "2026-12-30T06:38:21Z"
-  },
-  {
-   "title": "Through something utterly traumatic, I found a true passion",
-   "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-30T06:14:20Z"
   },
   {
    "title": "India's biggest corporate feuds that went public in 2026",
@@ -727,26 +800,6 @@
    "date": "2026-12-30T01:40:10Z"
   },
   {
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-   "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-30T01:03:49Z"
-  },
-  {
-   "title": "How Japan got 10 times more of a key rare earth than China says it exported",
-   "summary": "In the first 11 months of 2026, China Customs showed that the country exported only 26.2 tonnes of yttrium oxide – a rare earth compound essential in the production of aerospace coatings that has been put under…",
-   "link": "https://www.scmp.com/economy/global-economy/article/3379683/how-japan-got-10-times-more-key-rare-earth-beijing-says-it-exported",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-30T01:00:08Z"
-  },
-  {
    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
    "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
    "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
@@ -755,27 +808,6 @@
     "us"
    ],
    "date": "2026-12-29T21:53:43Z"
-  },
-  {
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-   "link": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
-   "source": "CNBC",
-   "cats": [
-    "china",
-    "us"
-   ],
-   "date": "2026-12-29T21:31:47Z"
-  },
-  {
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-29T16:18:28Z"
   },
   {
    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -797,16 +829,6 @@
     "biotech"
    ],
    "date": "2026-12-29T09:30:00Z"
-  },
-  {
-   "title": "Man who sofa surfed for two years calls for housing action",
-   "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-29T07:10:17Z"
   },
   {
    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -919,16 +941,6 @@
     "biotech"
    ],
    "date": "2026-12-21T16:29:51Z"
-  },
-  {
-   "title": "Author Correction: Near-cognate tRNAs increase the efficiency and precision of pseudouridine-mediated readthrough of premature termination codons",
-   "summary": "",
-   "link": "https://www.nature.com/articles/s41587-026-03436-2",
-   "source": "Nature Biotechnology",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-21T00:00:00Z"
   }
  ]
 }

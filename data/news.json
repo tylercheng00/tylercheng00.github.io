@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:22:08Z",
+ "updated": "2027-01-01T12:44:05Z",
  "sources": [
   "BBC News",
   "BioPharma Dive",
@@ -24,114 +24,556 @@
  ],
  "items": [
   {
-   "title": "Potentially catastrophic new year storm bears down on California",
-   "summary": "Evacuation orders issued as forecasters warn of ‘life-threatening’ floods, heavy snow rain and even tornadoes Southern California is ringing in the new year while facing a potentially catastrophic rainstorm, with…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
-   "source": "The Guardian",
+   "title": "习近平主席新年贺词里的科技热词，是成绩单更是动员令",
+   "summary": "时序流转，岁华新至。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758720.shtml",
+   "source": "中國新聞網",
    "cats": [
-    "us"
+    "zhpress"
    ],
-   "date": "2027-01-01T01:10:05Z"
+   "date": "2027-01-01T12:40:29Z"
   },
   {
-   "title": "Trump orders DOJ to target Cuba-tied groups using Communist Control Act",
-   "summary": "President Donald Trump invoked the Communist Control Act on Thursday, ordering Attorney General Todd Blanche to investigate “persons and organizations involved with the Communist Cuban regime” and enforce the act…",
-   "link": "https://www.washingtonexaminer.com/news/white-house/4849478/trump-doj-cuba-tied-groups-communist-control-act/",
+   "title": "拥抱时代 共创未来——告别2026，你好2027",
+   "summary": "在变局中抓住一切可能",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758724.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:32:15Z"
+  },
+  {
+   "title": "扩容提质——消费蓄能增长的焕新答卷",
+   "summary": "新华社旗下四大财经媒体看“十五五”开局成绩单｜扩容提质——消费蓄能增长的焕新答卷",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758722.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:23:52Z"
+  },
+  {
+   "title": "“六张网”强基赋能 撑起高质量发展“骨架”",
+   "summary": "焦点访谈｜“六张网”强基赋能 撑起高质量发展“骨架”",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758717.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:22:28Z"
+  },
+  {
+   "title": "共祝新年好、祖国好 2027年元旦升国旗仪式纪实",
+   "summary": "新年第一天",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758715.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:20:40Z"
+  },
+  {
+   "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
+   "summary": "Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule, in a speech made public for the first time on New Year’s…",
+   "link": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T12:19:15Z"
+  },
+  {
+   "title": "时政微纪录丨直抵人心的声音2027",
+   "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。",
+   "link": "https://news.cctv.com/2027/01/01/ARTI2yHZPFjDyrXuVjjLZ1tQ270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:14:42Z"
+  },
+  {
+   "title": "旺市大集华南首展登陆深圳 点亮深港跨年消费",
+   "summary": "中新网深圳1月1日电 (记者 索有为)“旺市大集”华南首展1日在深圳领展中心城启幕，活动为期三天，以“逛旺市，有旺事”为核心，联动广府“行花街、行大运”传统民俗，不仅为深圳市民带来了一场集吃、喝、玩、乐于一体的综合性消费体验，更为粤港澳大湾区注入了浓浓的“旺”气。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758703.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:13:34Z"
+  },
+  {
+   "title": "珠海机场2026年旅客吞吐量达1323万人次",
+   "summary": "中新网珠海1月1日电 (记者 邓媛雯)珠海机场1日披露的2026年度运行数据显示，珠海机场全年完成旅客吞吐量1323万人次，保障航班起降9.08万架次，全年通达航点增至83个。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758704.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:13:12Z"
+  },
+  {
+   "title": "一起奔赴2027",
+   "summary": "在二〇二七年新年贺词中，习近平主席说：“幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。”",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758486.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:13:08Z"
+  },
+  {
+   "title": "拾光纪·新年贺词中，习主席一次次深情寄语台湾同胞",
+   "summary": "“常念乡音无改，最是故乡月明。”“谁也无法割断我们的血脉亲情，谁也不能阻挡祖国统一的历史大势！”历年新年贺词中，习近平主席一次次深情寄语台湾同胞。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758487.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:13:06Z"
+  },
+  {
+   "title": "续写中国奇迹新篇章——习近平总书记2026年治国理政纪实",
+   "summary": "2026年，是中国共产党成立105周年，是“十五五”开局之年。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIy604PwmuxaCJZnvoUJNe270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:07:32Z"
+  },
+  {
+   "title": "天南地北迎新年 喜气洋洋庆元旦",
+   "summary": "元旦假期，各地开展丰富多彩的活动，迎接新年的到来。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIp1boKhFK2VUtPWVcQjb3270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:06:55Z"
+  },
+  {
+   "title": "北京天安门广场隆重举行2027年元旦升国旗仪式",
+   "summary": "1月1日清晨，首都北京天安门广场隆重举行升国旗仪式，现场群众满怀憧憬，向伟大祖国送上新年祝福。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIzgShHfMDMHAfiUQvLhYG270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T12:06:35Z"
+  },
+  {
+   "title": "John McEntee’s 2028 buzz tests power — and limits — of online Right",
+   "summary": "Former White House aide John McEntee has become an unlikely hero among a disaffected faction of young conservatives, and his relative overnight fame has ignited debate about how much influence it could wield in the…",
+   "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4848912/john-mcentee-2028-republican-primary-maga/",
    "source": "Washington Examiner",
    "cats": [
     "us"
    ],
-   "date": "2027-01-01T01:07:01Z"
+   "date": "2027-01-01T12:00:00Z"
   },
   {
-   "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
-   "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or organizations whose support for…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "title": "The top 2027 electoral races to watch",
+   "summary": "The 2027 off-year elections will offer the first clues about the nation’s direction after November’s midterm elections saw Democrats flip control of both chambers of Congress. This year, Democrats made inroads in…",
+   "link": "https://www.washingtonexaminer.com/news/campaigns/congressional/4831816/2027-elections-to-watch/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-01T12:00:00Z"
+  },
+  {
+   "title": "2027年1月全国自然灾害风险形势发布 部分地区雪灾风险高",
+   "summary": "中新网1月1日电 据应急管理部微信公众号消息，近日，国家防灾减灾救灾委员会办公室、应急管理部会同自然资源部、水利部、农业农村部、中国气象局、国家能源局、国家林草局等部门召开会商会，对2027年1月全国自然灾害风险形势进行会商研判。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758687.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:59:51Z"
+  },
+  {
+   "title": "总台《启航2027——跨年晚会》唱响美好新程",
+   "summary": "唱响新年“新”愿，共赴美好新程！12月31日晚，《启航2027——中央广播电视总台跨年晚会》在总台多平台同步播出，总收视率为1.63%、收视份额达13.12%。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIOQ7tchmokS6dGdEkIouy270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:56:17Z"
+  },
+  {
+   "title": "加强国际传播能力建设 为深化文明交流互鉴 推动构建人类命运共同体作出新贡献——习近平总书记致信祝贺中国国际电视台开播10周年引发热烈反响",
+   "summary": "总书记的贺信在中央广播电视总台广大干部职工和外国专家、友人中引发热烈反响。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIG0UjVLWmzjKZEOr1O9wD270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:48:18Z"
+  },
+  {
+   "title": "团结一心拼搏进取 走好新的长征路——习近平主席二〇二七年新年贺词引发热烈反响",
+   "summary": "新年前夕，习近平主席发表二〇二七年新年贺词，回顾过去一年的不平凡历程，深情点赞“千万奋斗者的奉献”，激励全国各族人民团结一心、拼搏进取，走好新的长征路。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIOqCkwyq9yeQsXP5kTHqe270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:47:38Z"
+  },
+  {
+   "title": "习言道｜反腐败斗争永远在路上，没有休止符",
+   "summary": "2027年1月1日出版的《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《深入学习贯彻党的二十届五中全会精神》。这是习近平总书记2026年10月29日在党的二十届五中全会第二次全体会议上讲话的主要部分。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758668.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:44:46Z"
+  },
+  {
+   "title": "平台：大批外国游客将中国选为新年旅行首站",
+   "summary": "中新社北京1月1日电 (记者 刘亮)中国在线旅游平台去哪儿1月1日公布的数据显示，当天，中国各大景区迎来客流高峰；多座举办热门演唱会的城市迎来酒店预订热潮；随着入境政策更加便利，大批外国游客将中国选为新年旅行第一站。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758683.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:42:50Z"
+  },
+  {
+   "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+   "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in…",
+   "link": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
    "source": "The Guardian",
    "cats": [
     "us"
    ],
-   "date": "2027-01-01T01:02:27Z"
+   "date": "2027-01-01T11:33:45Z"
   },
   {
-   "title": "医疗保障法今天正式施行 这部新法将如何影响你的就医保障",
-   "summary": "今天起，医疗保障法正式施行。这是我国医疗保障领域的首部基础性、综合性法律，它将我国多年来行之有效的医保制度上升为法律，明确公民依法参加基本医疗保险的权利和义务，夯实多层次医疗保障体系，也为长期护理保险制度提供了法律支撑。从基本医保参保到失能人员长期护理保障，从灵活就业人员参保到异地就医结算，法律的施行将给群众的医疗保障带来哪些新变化？",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758307.shtml",
-   "source": "中國新聞網",
+   "title": "大国外交最前线丨2026年终特别节目·何为大国 大国何为",
+   "summary": "大国外交最前线，我们2027年见！",
+   "link": "https://news.cctv.com/2027/01/01/ARTISrwG7LtDzdovH5t4g0pK270101.shtml",
+   "source": "央視網",
    "cats": [
     "zhpress"
    ],
-   "date": "2027-01-01T00:56:27Z"
+   "date": "2027-01-01T11:24:40Z"
   },
   {
-   "title": "轻体育带动“顺便消费”",
-   "summary": "当FISE上海站选手们在上海徐汇西岸梦中心坡道上飞舞时，这里没有检票口、没有围挡；它们与上海宝山校园里翻飞的彩绳、上海静安大宁公园罗马广场上的三人篮球，共同指向一个赛道——轻体育正在成为城市消费的新入口。它不靠大型场馆的重资产投入，而是把赛事、运动体验嵌入滨水、商圈、校园和社区，让“顺便运动”的人群成为“顺便消费”的人群。",
-   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758303.shtml",
-   "source": "中國新聞網",
+   "title": "习近平向瑞士新任联邦主席卡西斯致贺电",
+   "summary": "1月1日，国家主席习近平向瑞士新任联邦主席卡西斯致贺电，祝贺他就任瑞士联邦主席。",
+   "link": "https://news.cctv.com/2027/01/01/ARTI0OtdiRphV4OZS1QJePFq270101.shtml",
+   "source": "央視網",
    "cats": [
     "zhpress"
    ],
-   "date": "2027-01-01T00:35:25Z"
+   "date": "2027-01-01T11:23:33Z"
   },
   {
-   "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
-   "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
-   "link": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+   "title": "《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》",
+   "summary": "2027年1月1日出版的第1期《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《深入学习贯彻党的二十届五中全会精神》。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIgBJiPv9Q8Y0sM94rXS2I270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:22:02Z"
+  },
+  {
+   "title": "Democrat-aligned Electoral College plan within striking distance of 2028",
+   "summary": "Democrats are eyeing a renewed opportunity to change how the country elects its president, with victories in several key states reviving a long-running effort to move toward a national popular vote without amending the…",
+   "link": "https://www.washingtonexaminer.com/premium/4845791/democrat-aligned-electoral-college-plan-within-striking-distance-of-2028/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-01T11:20:00Z"
+  },
+  {
+   "title": "Congressional Dems mull how to pay for Trump policy-reversals as new majority",
+   "summary": "Congressional Democrats hoping for universal healthcare and a Green New Deal face a major fiscal roadblock: they will struggle to find the revenue just to carry out the promised reversal of policies implemented by…",
+   "link": "https://www.washingtonexaminer.com/premium/4845754/congressional-democrats-now-in-the-majority-wrestle-with-how-to-pay-for-trump-policy-reversal-proposals-some-suggest-ditching-fiscal-offsets/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-01T11:10:00Z"
+  },
+  {
+   "title": "China to keep up energy aid to Cuba in aftermath of US air strikes",
+   "summary": "China will continue to help Cuba tackle power shortages and offer other aid, Beijing’s top man in Havana said, following the surprise US strikes against the Caribbean nation. In an embassy statement on Friday, Hua Xin…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T11:05:47Z"
+  },
+  {
+   "title": "2027年1月全国自然灾害风险形势发布 部分地区阶段性雪灾风险高",
+   "summary": "国家防灾减灾救灾委员会办公室、应急管理部发布2027年1月全国自然灾害风险形势。",
+   "link": "https://news.cctv.com/2027/01/01/ARTIJnIR3W1eCQhEAZ3MWtlp270101.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-01T11:04:35Z"
+  },
+  {
+   "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
+   "summary": "Ohio Gov. Mike DeWine signed a bill creating Charlie Kirk Memorial Day and letting schools display the Ten Commandments in certain classrooms by 2027.",
+   "link": "https://www.foxnews.com/politics/ohio-clears-way-ten-commandments-classrooms-charlie-kirk-legacy-enters-new-chapter",
    "source": "Fox News",
    "cats": [
     "us"
    ],
-   "date": "2027-01-01T00:28:50Z"
+   "date": "2027-01-01T11:00:26Z"
   },
   {
-   "title": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
-   "summary": "Ali Motamedi was fired by the State Department after appearing with John McEntee at events where McEntee slammed the Iran war and mocked Marco Rubio.",
-   "link": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
-   "source": "Fox News",
+   "title": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+   "summary": "Bipartisan legislation signed into law by US President Donald Trump on December 30 is expected to add further tension to the already fragile relationship between Beijing and Washington over the issue of arms sales to…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380031/how-us-porcupine-act-will-fast-track-taiwan-arms-sales-and-allied-transfers",
+   "source": "SCMP",
    "cats": [
-    "us"
+    "china"
    ],
-   "date": "2027-01-01T00:22:20Z"
+   "date": "2027-01-01T11:00:10Z"
   },
   {
-   "title": "千亿消费补贴“续费”，如何释放更大效能？",
-   "summary": "以旧换新撬动万亿销售，新一年政策实施将进一步优化",
-   "link": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+   "title": "纽约时报广场百万人迎新年 中国元素增添文化韵味",
+   "summary": "中新社纽约1月1日电 (记者 王帆)当地时间2026年12月31日，美国纽约市举行一年一度的时报广场跨年夜庆祝活动，吸引约一百万人参加。本次庆典融入多项中国元素，为现场增添了独特的文化韵味。",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758630.shtml",
    "source": "中國新聞網",
    "cats": [
     "zhpress"
    ],
-   "date": "2027-01-01T00:21:39Z"
+   "date": "2027-01-01T10:59:53Z"
   },
   {
-   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2027-01-01T10:43:50Z"
+  },
+  {
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-01T10:41:37Z"
+  },
+  {
+   "title": "Why China’s air force has turned to Russia to ease its tanker shortage",
+   "summary": "China’s reported purchase of Russian Il-78MK-90A aerial refuelling tankers could help the People’s Liberation Army address a tanker shortage as it seeks to extend its operational reach, according to military analysts…",
+   "link": "https://www.scmp.com/news/china/military/article/3380035/why-chinas-air-force-has-turned-russia-ease-its-tanker-shortage",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T10:00:17Z"
+  },
+  {
+   "title": "Luxury rebound? Western brands face challenges from local peers, changing consumer habits",
+   "summary": "At the basement level of China World Mall, a luxury hub in downtown Beijing, hoardings cover the future store for Los Angeles yoga apparel brand Alo Yoga. The large space became vacant three months ago, following the…",
+   "link": "https://www.scmp.com/business/article/3378792/luxury-rebound-western-brands-face-challenges-local-peers-changing-consumer-habits",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T10:00:12Z"
+  },
+  {
+   "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+   "summary": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
+   "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+   "source": "NPR",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-01T09:16:06Z"
+  },
+  {
+   "title": "Energy bills are soaring - here are four things you can do",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2027-01-01T09:15:44Z"
+  },
+  {
+   "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+   "summary": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revenge The best division in football reaches its climax on Sunday. It may even be the…",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-01T09:00:17Z"
+  },
+  {
+   "title": "Made to order: Shanghai Disney teams up with another tourism college on talent training",
+   "summary": "An increasing number of Chinese colleges are offering tailor-made talent through “order-based” programmes in cooperation with employers to improve graduates’ employment prospects in a tough job market. In the latest…",
+   "link": "https://www.scmp.com/economy/china-economy/article/3380056/made-order-shanghai-disney-teams-another-tourism-college-talent-training",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T09:00:17Z"
+  },
+  {
+   "title": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
+   "summary": "On the heels of another sports year that was chock full of surprises, Guardian US contributors make their bold predictions for the months to come The best, worst and weirdest of American sports in 2026 Here are our bold…",
+   "link": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
+   "source": "The Guardian",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-01T09:00:15Z"
+  },
+  {
+   "title": "It's now easier to end a subscription - here's how to do it",
    "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
    "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "cats": [
     "finance"
    ],
-   "date": "2027-01-01T00:15:13Z"
+   "date": "2027-01-01T08:59:50Z"
   },
   {
-   "title": "元旦假期寒潮影响持续 南方冷意回归北方寒意加剧",
-   "summary": "今明两天（1月1日至2日），寒潮将继续影响我国，南方大部迎明显降温，大部地区将转为偏冷；北方的最低气温也会进一步下降，寒意十分突出。明天，川西高原南部、云南西北部、西藏东南部和西部等地部分地区有中到大雪或雨夹雪，其中，西藏西部等地部分地区有暴雪。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIq13fsvyyNRmPK2YsbTYo270101.shtml",
-   "source": "央視網",
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "source": "CNBC",
    "cats": [
-    "zhpress"
+    "us"
    ],
-   "date": "2027-01-01T00:10:15Z"
+   "date": "2027-01-01T08:05:30Z"
   },
   {
-   "title": "Energy bills rise for millions as new price cap kicks in",
-   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "title": "Competing in Miss Universe was 'life-changing'",
+   "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2027-01-01T07:42:39Z"
+  },
+  {
+   "title": "Closed community hub premises could be sold",
+   "summary": "Administrators explore options for the sale and future use of Romney Marsh Community Hub in Kent.",
+   "link": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2027-01-01T07:04:26Z"
+  },
+  {
+   "title": "Death of doctor arrested over ‘poison’ liquor post revives rule-of-law debate in China",
+   "summary": "Tan Qindong, a former Chinese anaesthesiologist whose arrest over a social media post sparked nationwide discussions on the limits of police power and free speech, died on Monday. He was 47. Tan’s wife, Liu Xuan, wrote…",
+   "link": "https://www.scmp.com/news/china/politics/article/3380027/death-doctor-arrested-over-poison-liquor-post-revives-rule-law-debate-china",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T07:00:14Z"
+  },
+  {
+   "title": "Why it's getting easier to end your subscriptions",
+   "summary": "Why it's getting easier to end your subscriptions",
+   "link": "https://www.bbc.co.uk/news/videos/cw5y1y0lg1gmo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "cats": [
     "finance"
    ],
-   "date": "2027-01-01T00:03:35Z"
+   "date": "2027-01-01T06:41:47Z"
+  },
+  {
+   "title": "What do teens think about UK plan for smoke-free generation",
+   "summary": "What do teens think about UK plan for smoke-free generation",
+   "link": "https://www.bbc.co.uk/news/videos/c6vg22dqe8eyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2027-01-01T06:26:05Z"
+  },
+  {
+   "title": "Could you be entitled to a £100 energy payment?",
+   "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite…",
+   "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2027-01-01T06:18:08Z"
+  },
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "china",
+    "finance",
+    "us"
+   ],
+   "date": "2027-01-01T04:10:27Z"
+  },
+  {
+   "title": "What is the arts body China’s first lady Peng Liyuan helps lead?",
+   "summary": "Videos of attendees dancing after the latest national congress of the China Federation of Literary and Art Circles (CFLAC) went viral on Chinese social media last month, renewing curiosity about an organisation little…",
+   "link": "https://www.scmp.com/news/china/politics/article/3379958/what-arts-body-chinas-first-lady-peng-liyuan-helps-lead",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T04:00:17Z"
+  },
+  {
+   "title": "What will the US ban on Chinese cars mean for the auto industry’s future?",
+   "summary": "US President Donald Trump has signed legislation banning the sale of Chinese cars until at least 2042, writing into law a blockade that effectively shuts China’s carmakers out of the American market. The bill, backed by…",
+   "link": "https://www.scmp.com/economy/china-economy/article/3380010/what-will-us-ban-chinese-cars-mean-auto-industrys-future",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T03:00:12Z"
+  },
+  {
+   "title": "Taiwan question and tech rivalry to test US-China ties in 2027, Wang Jisi warns",
+   "summary": "A full reversal in US-China ties is unlikely in 2027, but friction and periodic volatility will be hard to avoid, veteran Peking University academic Wang Jisi predicts. “Stability will hinge not only on how often the…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379975/taiwan-question-and-tech-rivalry-test-us-china-ties-2027-wang-jisi-warns",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-01T02:00:35Z"
+  },
+  {
+   "title": "Why your hangover might feel especially bad - and food swaps to try today",
+   "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
+   "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2027-01-01T01:43:13Z"
   },
   {
    "title": "Lifelong smoking ban for under-18s starts in UK",
@@ -144,36 +586,6 @@
    "date": "2027-01-01T00:03:29Z"
   },
   {
-   "title": "Trump hikes tariffs on Canadian vehicles and auto parts to 35%",
-   "summary": "President Donald Trump announced Thursday that he would increase tariffs on Canadian passenger vehicles and automobile parts to 35% from the current 25% rate. The president had threatened a 50% tariff on the goods in…",
-   "link": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-31T23:45:41Z"
-  },
-  {
-   "title": "Trump’s new fraud division closes 2026 with more than $8 billion in alleged fraud cases",
-   "summary": "President Donald Trump’s new fraud division has announced charges against more than 780 defendants since April in cases involving over $8 billion in alleged fraud. More than 300 defendants received prison sentences…",
-   "link": "https://www.washingtonexaminer.com/news/justice/4849359/trump-doj-fraud-crackdown-8-billion-780-defendants/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-31T23:25:04Z"
-  },
-  {
-   "title": "寒意浓！元旦假期首日北京以晴为主 最高气温将处于冰点附近",
-   "summary": "今天（1月1日）是元旦假期首日，北京将在晴冷中迎来新的一年，最高气温可达0℃左右。昨天，北京寒风凛冽，大部地区出现6至7级阵风，房山、门头沟、延庆、怀柔等局地达8级以上，午后平原地区气温仅有零下6℃左右，风寒效应明显。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIT54YATItN0dTu1opauS0270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T23:24:30Z"
-  },
-  {
    "title": "Trump hikes Canada auto tariffs to 35%",
    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
    "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
@@ -182,26 +594,6 @@
     "us"
    ],
    "date": "2026-12-31T23:22:08Z"
-  },
-  {
-   "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-   "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-   "source": "NPR",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-31T23:16:36Z"
-  },
-  {
-   "title": "四川甘孜州康定市发生3.9级地震，震源深度6千米",
-   "summary": "中国地震台网正式测定，01月01日04时37分在四川甘孜州康定市（北纬29.91度，东经101.95度）发生3.9级地震，震源深度6千米。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIu2yxsyB8HXczuHX5dl2o270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T23:06:01Z"
   },
   {
    "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
@@ -214,96 +606,6 @@
    "date": "2026-12-31T22:58:21Z"
   },
   {
-   "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
-   "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
-   "source": "NPR",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-31T22:52:55Z"
-  },
-  {
-   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-   "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will…",
-   "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-31T22:48:10Z"
-  },
-  {
-   "title": "2027好好照顾自己，从这6件小事开始",
-   "summary": "新的一年，你的健康“小目标”是什么？",
-   "link": "https://news.cctv.com/2027/01/01/ARTIef00LecEHTfLAYBfBCzo270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T22:46:31Z"
-  },
-  {
-   "title": "寒潮+大风双预警 部分地区风力可达9级",
-   "summary": "受寒潮影响，预计，2027年1月1日08时至2日08时，黑龙江中部和东部、江苏东南部、上海、浙江大部、安徽南部、江西北部、福建东部、广东北部、云南南部等地部分地区气温下降6℃～8℃，其中，黑龙江东部、浙江中东部等地部分地区下降8℃～10℃。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIQEnB3l1Z5XDyncQ2uSJD270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T22:33:53Z"
-  },
-  {
-   "title": "寒假即将到来，转发收藏这份学生票预约攻略",
-   "summary": "一个学期接近尾声，寒假即将到来，各位学生旅客们，你们的火车票预约了吗？一起回顾学生预约购票流程，学生优惠资质核验。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIrtSDXb3IlXDuUXoRP0Y4270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T22:32:18Z"
-  },
-  {
-   "title": "节日“菜篮子”底气拉满！果蔬供应货丰价稳",
-   "summary": "元旦已至，春节临近，各地果蔬市场呈现旺销景象。多地提前统筹货源、强化产地对接，保障节日“菜篮子”量足价稳。",
-   "link": "https://news.cctv.com/2027/01/01/ARTI2yIQ7ufoM9MlMrCAEXPH270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T22:23:33Z"
-  },
-  {
-   "title": "希腊15岁以下人群社交媒体禁令今起生效",
-   "summary": "自2027年1月1日起，希腊15岁以下人群使用社交媒体的禁令开始生效。2026年10月，希腊议会通过法案，禁止15岁以下人群使用社交媒体。根据该法案，互联网平台企业将承担用户年龄核验的职责，如违反此项规定，希腊政府将对互联网平台处以罚款，最高可达其全球营业额的6%。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIv1Zm2m4ksMeeV2FDe7FW270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T22:21:49Z"
-  },
-  {
-   "title": "5个健康提醒转给家人 出现这些症状需警惕",
-   "summary": "冬春季是流感等急性呼吸道传染病、诺如病毒胃肠炎、食源性疾病、一氧化碳中毒及低温相关健康风险的高发期。以下从五方面提示主要表现和防护建议。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIHLC5NeM9zvtrnzd9fJ8P270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T22:17:08Z"
-  },
-  {
-   "title": "消息人士：美情报机构未发现古巴正在研发可打击美国本土的导弹",
-   "summary": "央视记者当地时间12月31日获悉，据三名熟悉美国情报评估结果的消息人士称，美国情报机构尚未发现证据表明古巴正在研发能够打击美国本土的导弹，相关情报评估并不支持美国总统特朗普此前的说法。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIZtU3VSQqzk6N7WvvS3JN270101.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T22:16:08Z"
-  },
-  {
    "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
    "summary": "After over a decade in the US, computational social scientist Michal Kosinski has moved to Hong Kong to look under the bonnet of artificial intelligence – a tool he warns could be less controllable than nuclear weapons…",
    "link": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
@@ -312,46 +614,6 @@
     "china"
    ],
    "date": "2026-12-31T22:00:18Z"
-  },
-  {
-   "title": "服务提效 中欧班列（西安）2026年开行超过6000列",
-   "summary": "2026年，中欧班列继续织密国际物流网络。在西安国际港站，平均每80分钟就有一趟中欧班列启程或抵达。",
-   "link": "https://news.cctv.com/2027/01/01/ARTIdEL1jcgWkxVA1C6Sbrbu261231.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T21:04:25Z"
-  },
-  {
-   "title": "深圳公积金新增装修提取、单列物业费提取",
-   "summary": "《深圳市住房公积金管理委员会关于支持装修住房提取住房公积金等有关事项的通知》31日发布，新增装修住房提取、单列支付住房物业费提取等，进一步加大对职工住房消费的支持力度。",
-   "link": "https://jingji.cctv.com/2027/01/01/ARTIGIdKJQutp3N4JtYnLJ4i261231.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T20:49:00Z"
-  },
-  {
-   "title": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
-   "summary": "In a flurry of year-end moves this week, US President Donald Trump signed two key bills targeting China and imposed a fresh tariff on refined copper imports, as he seeks to protect America’s domestic industries. Marking…",
-   "link": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T20:39:45Z"
-  },
-  {
-   "title": "5 years on, Chinese graduate’s killing in Chicago still unresolved: ‘I often dream of him’",
-   "summary": "Li Rong still pictures her son’s smiling, youthful face as it was when she last saw him before he left China to study in the United States. Nowadays, when she hears about his classmates’ weddings, she thinks about how…",
-   "link": "https://www.scmp.com/news/us/article/3379999/i-often-dream-him-5-years-chinese-graduates-killing-chicago-still-unresolved",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T20:03:41Z"
   },
   {
    "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
@@ -375,66 +637,6 @@
    "date": "2026-12-31T17:03:21Z"
   },
   {
-   "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
-   "summary": "中新网北京1月1日电(记者 李京统)2027年的大幕今日拉开。这一年，党的二十一大将要召开，一些特殊时间节点也值得铭记。",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758278.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T16:24:07Z"
-  },
-  {
-   "title": "（近观中国）习近平新年贺词里的中国科技创新“长跑”",
-   "summary": "中新社北京12月31日电 题：习近平新年贺词里的中国科技创新“长跑”",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-01/10758277.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T16:01:33Z"
-  },
-  {
-   "title": "国产商用飞机C909和C919载客超5000万人次",
-   "summary": "2026年，我国国产商用飞机迎来多个重要里程碑。大飞机C919累计承运旅客突破千万人次，首次执飞国际商业航线。支线客机C909迎来商业运营十周年，已成为我国支线航空运输市场的主力机型。国产商用飞机C909和C919累计载客已超5000万人次，正在走进越来越多普通人的出行清单。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10758273.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T15:21:27Z"
-  },
-  {
-   "title": "国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》",
-   "summary": "记者今天(31日)了解到，国家知识产权局印发《知识产权代理业务互联网营销行为规范指引》(以下简称《指引》)。",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10758272.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T15:20:03Z"
-  },
-  {
-   "title": "受权发布丨全国人民代表大会常务委员会任免名单",
-   "summary": "新华社北京12月31日电",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10758271.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T15:19:03Z"
-  },
-  {
-   "title": "受权发布丨全国人民代表大会常务委员会免职名单",
-   "summary": "新华社北京12月31日电",
-   "link": "https://www.chinanews.com.cn/gn/2026/12-31/10758270.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T15:18:59Z"
-  },
-  {
    "title": "Why has the US banned Chinese cars?",
    "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
@@ -456,16 +658,6 @@
    "date": "2026-12-31T15:00:11Z"
   },
   {
-   "title": "What do the US military’s 2026 advances mean for its arms race with China?",
-   "summary": "From its first long-range hypersonic missile battery to a live-fire uncrewed combat aircraft test, the US advanced several marquee conventional military programmes in 2026 that could affect the military balance between…",
-   "link": "https://www.scmp.com/news/china/military/article/3379954/what-do-us-militarys-2026-advances-mean-its-arms-race-china",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T14:30:07Z"
-  },
-  {
    "title": "A tiny chip reveals a hidden weakness in a rare kidney cancer",
    "summary": "Tiny tumor-on-a-chip models have revealed that two genetically similar cancers use surprisingly different strategies to secure their blood supply. The discovery exposes a hidden dependency in a rare kidney cancer that…",
    "link": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm",
@@ -474,16 +666,6 @@
     "biotech"
    ],
    "date": "2026-12-31T14:14:30Z"
-  },
-  {
-   "title": "In New Year’s speech, Xi focuses China on key Communist Party congress",
-   "summary": "President Xi Jinping applauded China for its economic resilience, pointed ahead to the Communist Party’s national congress and called for all-out efforts to build a “world-class military” in his annual televised New…",
-   "link": "https://www.scmp.com/news/china/politics/article/3379986/new-years-speech-xi-focuses-china-key-communist-party-congress",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T14:12:02Z"
   },
   {
    "title": "China nears new law tapping state firms for tech self-reliance push amid US rivalry",
@@ -496,46 +678,6 @@
    "date": "2026-12-31T14:00:11Z"
   },
   {
-   "title": "北京海淀与海南儋州签署合作备忘录 推进价格认定跨区域业务合作",
-   "summary": "中新网北京12月31日电 (记者 陈杭)北京市海淀区价格认证中心与海南省儋州市价格认证中心30日在北京签署《合作备忘录》，建立海淀—儋州价格认定跨区域业务合作机制。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10758241.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T13:56:57Z"
-  },
-  {
-   "title": "从秀场到工厂 山东机器人加速“打卡上班”",
-   "summary": "中新网济南12月31日电 (记者 孙婷婷)在泰山不规则石阶上，足式机器人挑战陡峭台阶，模拟泰山挑山工负重转运物资，在真实山地环境中检验运动控制、环境感知和负载能力；在钢厂高炉、港口码头、高铁工地、电力巡检现场，一批机器人正承担真实岗位上的重复性、危险性、高强度作业……2026年，山东机器人产业的关键词，从“炫技”转向“干活”，从“能演示”转向“能作业”。",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10758228.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T13:56:01Z"
-  },
-  {
-   "title": "铂智家族·2026年度用车报告",
-   "summary": "路上的每一公里、每一次开口唤醒、每一次放心托付， 都被认真记录",
-   "link": "https://www.chinanews.com.cn/cj/2026/12-31/10758134.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2026-12-31T13:52:15Z"
-  },
-  {
-   "title": "PLA activity around Taiwan dropped in 2026. Will the trend continue in the new year?",
-   "summary": "People’s Liberation Army activities around Taiwan dropped in 2026, reversing the steady escalation seen in recent years. From August 2022 to the end of 2025, fighter jets, warships and coastguard vessels approached the…",
-   "link": "https://www.scmp.com/news/china/military/article/3379965/pla-activity-around-taiwan-dropped-2026-will-trend-continue-new-year",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T12:08:23Z"
-  },
-  {
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
    "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
    "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
@@ -544,36 +686,6 @@
     "finance"
    ],
    "date": "2026-12-31T12:06:55Z"
-  },
-  {
-   "title": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
-   "summary": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said…",
-   "link": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T11:31:53Z"
-  },
-  {
-   "title": "2026 – China’s year of intensive, strategic major-power diplomacy",
-   "summary": "China spent 2026 on an intense schedule of high-level diplomacy to stabilise ties with major powers as changes in US foreign policy generated upheaval around the world. Despite a series of diplomatic advances, Beijing…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379966/2026-chinas-year-intensive-strategic-major-power-diplomacy",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T11:03:21Z"
-  },
-  {
-   "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-   "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
-   "link": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-31T10:50:55Z"
   },
   {
    "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
@@ -626,16 +738,6 @@
    "date": "2026-12-31T09:30:00Z"
   },
   {
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-31T09:21:59Z"
-  },
-  {
    "title": "China passes first overarching financial law to underpin powerhouse ambitions",
    "summary": "China has adopted its first overarching financial law, a milestone in Beijing’s efforts to strengthen the legal foundations for its ambition to become a global financial powerhouse. The law, along with a revised banking…",
    "link": "https://www.scmp.com/economy/policy/article/3379946/china-passes-first-overarching-financial-law-underpin-powerhouse-ambitions",
@@ -644,78 +746,6 @@
     "china"
    ],
    "date": "2026-12-31T09:01:49Z"
-  },
-  {
-   "title": "China’s economic and trade policies make it hard to ignore in 2027",
-   "summary": "Every month, Bank of America publishes the results of its global fund manager survey. Around 400 institutional, mutual and hedge fund managers around the world take part, making it a widely watched measure of investor…",
-   "link": "https://www.scmp.com/opinion/china-opinion/article/3379895/chinas-economic-and-trade-policies-make-it-hard-ignore-2027",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T08:30:09Z"
-  },
-  {
-   "title": "Bet365 boss gets £276m payout but profits fall",
-   "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-   "link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-31T08:11:04Z"
-  },
-  {
-   "title": "SCMP Plus previews what’s ahead in 2027",
-   "summary": "Subscribers: The Daily Pulse will not be published on Friday, January 1, New Year’s Day. We resume publication on Monday, January 4. Happy New Year! The biggest event on China’s calendar next year is the national…",
-   "link": "https://www.scmp.com/plus/news/china/politics/article/3376731/scmp-plus-previews-whats-ahead-2027",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T08:00:09Z"
-  },
-  {
-   "title": "Trump signs legislation to ban Chinese cars from US market",
-   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-   "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "china",
-    "finance",
-    "us"
-   ],
-   "date": "2026-12-31T07:20:23Z"
-  },
-  {
-   "title": "MBE for campaigner who got menopause on curriculum",
-   "summary": "Diane Danzebrink pushes for change since experiencing the \"woeful\" lack of information on menopause.",
-   "link": "https://www.bbc.co.uk/news/articles/cr899y9vvx8zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-31T06:31:45Z"
-  },
-  {
-   "title": "'Dehumanising' - Blood cancer patients isolate for weeks with just a commode",
-   "summary": "The hospital risks losing accreditation for specialist blood cancer treatment if improvements are not made.",
-   "link": "https://www.bbc.co.uk/news/articles/c9rkggg13vp7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-31T06:08:22Z"
-  },
-  {
-   "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
-   "summary": "After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptions to digital…",
-   "link": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T05:00:23Z"
   },
   {
    "title": "A grad student’s “crazy” idea led to a major breakthrough in aging research",
@@ -737,26 +767,6 @@
     "finance"
    ],
    "date": "2026-12-31T02:42:53Z"
-  },
-  {
-   "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-   "summary": "Dr Andrew Scholey, a member of the Alcohol Hangover Research Group, gives his advice on what to eat before a heavy night.",
-   "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-31T02:10:25Z"
-  },
-  {
-   "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-31T01:52:39Z"
   },
   {
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -789,16 +799,6 @@
     "us"
    ],
    "date": "2026-12-30T19:43:41Z"
-  },
-  {
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "source": "CNBC",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-30T16:39:00Z"
   },
   {
    "title": "The secret to exercise’s brain-protecting power may be hiding in your blood",
@@ -852,26 +852,6 @@
     "us"
    ],
    "date": "2026-12-28T14:33:25Z"
-  },
-  {
-   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "source": "CNBC",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-28T03:51:54Z"
-  },
-  {
-   "title": "Japan’s megabanks are betting billions on India’s credit boom",
-   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-   "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-   "source": "CNBC",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-28T02:01:54Z"
   },
   {
    "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",

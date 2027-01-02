@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:59:31Z",
+ "updated": "2027-01-02T15:17:20Z",
  "sources": [
   "BBC News",
   "BioPharma Dive",
@@ -24,354 +24,534 @@
  ],
  "items": [
   {
-   "title": "超10万条知识、近2万种文献免费查！中餐知识库上线试运行",
-   "summary": "不久前，“中餐——中国人关于食物烹饪及享用的知识和实践”被列入联合国教科文组织人类非物质文化遗产代表作名录。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIDRK2ATdg3sX2V6u3CSQC270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:55:39Z"
-  },
-  {
-   "title": "“中式美学”进入新年贺词，跨越山海走向世界",
-   "summary": "中新社北京1月2日电 (记者 高凯)“电影、电视、短剧里有人生百味，也有家国大义。越来越多的外国友人品中餐、穿汉服、赏京剧，喜欢上中式美学。中国气韵、现代气派、青春气质，让中华文化在守正创新中光彩熠熠。”中国国家主席习近平二〇二七年新年贺词中，一段关于精神生活的表述于寥寥数语中呈现出极具意涵的可感画面。",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758893.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:39:55Z"
-  },
-  {
-   "title": "郭弘扬：见证台湾青年在川创业之变",
-   "summary": "中新网成都1月2日电 题：郭弘扬：见证台湾青年在川创业之变",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758909.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:38:45Z"
-  },
-  {
-   "title": "多地优化公积金政策 一地装修最高可提25万元",
-   "summary": "近日，各地不断推出住房公积金惠民新政，住房公积金的使用范围越来越广，助力百姓住房消费支出从“购房”“租房”向“修房”“养房”拓展。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIXKPRIMU4wqzW2jWESuw5270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:36:21Z"
-  },
-  {
-   "title": "What we know so far about US and Israel’s fresh strikes on Iran",
-   "summary": "US President Donald Trump has opened 2027 with major strikes on Iran. As the world ushered in a new year, Trump sent shock waves around the globe by joining Israel in launching a fresh round of massive air strikes on…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3380110/what-we-know-so-far-about-us-and-israels-fresh-strikes-iran",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-02T05:36:03Z"
-  },
-  {
-   "title": "（经济观察）福建古雷加快建设世界一流石化基地",
-   "summary": "中新社福建漳州1月2日电 (记者 张金川)作为中国七大石化基地之一的福建漳州古雷开发区，正锚定建设世界一流高端智慧绿色石化基地的目标推进。古雷开发区相关负责人近日接受中新社记者采访时表示，当前，古雷围绕精细化工开展链式招商，不断延伸“油头化尾”链条，实现产业“聚变”。",
-   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:33:23Z"
-  },
-  {
-   "title": "“澳车北上”政策实施四年 | 想去就去！政策红利从“尝鲜体验”变“日常刚需”",
-   "summary": "元旦假期首日，截至18时，经港珠澳大桥珠海公路口岸出入境的客流车流分别为7.5万人次、1.3万辆次。",
-   "link": "https://news.cctv.com/2027/01/02/ARTI518sU8Eio3FMLqwpzFSC270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:24:59Z"
-  },
-  {
-   "title": "打造完整老龄友好生态 一条街串联老年公寓、父母食堂、卫生服务站",
-   "summary": "在新街口胡同里有一条更新改造的养老街区，510米小街，串起9家养老服务单位。这条街把老年公寓、父母食堂、卫生服务站连成一条完整的老龄友好生态。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIZJUwmr1d4eG1GZo2zn5q270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:24:31Z"
-  },
-  {
-   "title": "“筑巢兴业”年轻人回来了！文脉新韵 “老手艺+新设计”打开大市场",
-   "summary": "元旦假期，四个刚刚入选联合国旅游组织2026年“最佳旅游乡村”的村庄，以各自的方式迎接新年。径山古道上，跑山者踏风而行；芒景茶林间，冬樱与云海相映；博后椰风里，黎歌竹舞迎客来；西溪南夜色中，鱼灯流光映古村，山乡的新年图景徐徐铺展。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIIW1MIxbmFKG6WaptbJUi270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:24:20Z"
-  },
-  {
-   "title": "伊朗议长称将对敌人及其盟友实施“毁灭性打击”",
-   "summary": "伊朗伊斯兰议会议长卡利巴夫2日在社交媒体上发文称，伊朗将对“罪恶的敌人”及其在本地区和其他地区的盟友实施“不受限制且行之有效的毁灭性打击”，并“为牺牲的兄弟们报仇”。",
-   "link": "https://news.cctv.com/2027/01/02/ARTI2et9N4vTRbxvxMsF3qsq270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:18:54Z"
-  },
-  {
-   "title": "中国驻巴林大使馆提醒在巴林中国公民加强安全防范",
-   "summary": "当前，中东地区安全形势急剧变化，地区紧张局势进一步升级。巴林当地时间1月2日，美国和以色列对伊朗境内多个目标发动军事打击，巴林内政部已多次发布安全警报，地区局势面临进一步升级和外溢风险，安全形势复杂严峻。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIQPQ1vGRGqTlE4vcNiLb9270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T05:03:07Z"
-  },
-  {
-   "title": "战事还有可能进一步扩大 中国驻沙特大使馆发布安全提醒",
-   "summary": "2027年1月2日凌晨，美国和以色列再次对伊朗发动大规模军事行动，伊朗誓言报复。目前中东多国已受战事波及，一些国家关闭领空。沙特宣布拦截了数枚伊朗导弹，多地发布防空警报。美、英等国已对沙特、阿联酋等国发布最高级别旅行警示(请勿前往)，战事还有可能进一步扩大。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIKSXoM8nNWzFDjHr6v3DP270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:59:53Z"
-  },
-  {
-   "title": "中国驻伊拉克大使馆提醒在伊拉克中国公民加强安全防范",
-   "summary": "1月2日凌晨，首都巴格达等伊拉克多地遭袭击，伊全国领空暂时关闭。中国驻伊拉克大使馆提醒在伊中国公民密切关注当地安全形势及航班动态，切实提高安全防范意识，避免前往或靠近军事基地及其他敏感设施，确保人身和财产安全。如遇紧急情况，请第一时间报警并与中国使领馆联系。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIf5LlneLJ8jKqtX0ITu8n270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:55:59Z"
-  },
-  {
-   "title": "习言道｜从习近平新年贺词里，世界读懂汉字的“人”",
-   "summary": "中新网1月2日电 题：从习近平新年贺词里，世界读懂汉字的“人”",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758903.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:52:28Z"
-  },
-  {
-   "title": "12%、8%、6% 以旧换新新政拓宽补贴范围 降低新能源汽车消费门槛",
-   "summary": "2027年1月1日，2027年广东省汽车“以旧换新政策”正式启动。新政策将补贴方式分为报废更新、置换更新和新购新能源汽车三类。其中，报废旧车购买新能源汽车，按车价的12%给予补贴，最高2万元。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIPyXLWug0S58ElM7z7qH0270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:40:47Z"
-  },
-  {
-   "title": "企业两头采购实实在在享惠 跟着一滴香精、一卷材料看这笔账怎么算",
-   "summary": "经国务院同意，财政部、海关总署、税务总局联合印发的《关于平潭综合实验区货物进出口税收政策的通知》明确，从2027年1月1日起，福建平潭主岛实施货物“一线”放开、“二线”管住的税收政策。首票入区退税货物2027年1月1日顺利通关放行。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIGANN8uAyzgZ6I6K7Mo3o270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:40:34Z"
-  },
-  {
-   "title": "从高速公路到跨江跨海通道 大湾区“硬联通”“软联通”水平持续提升",
-   "summary": "2027年1月2日，粤港澳大湾区超级工程狮子洋通道迎来重要施工进展，狮子洋通道的关键控制性工程——狮子洋大桥开始主缆架设施工。",
-   "link": "https://news.cctv.com/2027/01/02/ARTIshzVHEcwBpqP3NER02K4270102.shtml",
-   "source": "央視網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:40:24Z"
-  },
-  {
-   "title": "中国共产党在奋斗中保持前行的活力（国际论坛）",
-   "summary": "过去一个多世纪，在中国共产党领导下，中国取得了举世瞩目的发展成就，为国际社会深入了解中国的发展历程及其政党制度和治理模式提供了契机。要理解中国共产党何以引领中国乘风破浪，走向现代化、国家富强和民族复兴，一个重要切入点是观察其如何加强自身建设。",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758891.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:36:11Z"
-  },
-  {
-   "title": "国际锐评丨勇毅前行的中国 为2027年的世界注入更多确定性",
-   "summary": "时序流转，岁华新至。世界各地的人们迎来2027年。",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758890.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:35:55Z"
-  },
-  {
-   "title": "一图知政｜新年贺词里提到哪些事",
-   "summary": "制作：陈泉伊 王宇峰 岳小乔 贾雪 余秋雨",
-   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10758885.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:35:25Z"
-  },
-  {
-   "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
-   "summary": "中新网1月2日电 据“市说新语”微信公众号消息，日前，市场监管总局、税务总局、国家网信办联合印发《网络交易小程序平台合规经营指引》(以下简称《指引》)，为小程序平台经营者的规范化发展提供了明确的制度框架和行为准则。",
-   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758877.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T04:09:30Z"
-  },
-  {
-   "title": "China’s Teachers Law overhaul vows to cut workloads, but will schools see real change?",
-   "summary": "Weighed down by non-teaching duties and the demands of parents, China’s overstretched teachers have been promised relief under a proposed overhaul of the country’s Teachers Law, but scepticism runs deep over whether…",
-   "link": "https://www.scmp.com/news/china/politics/article/3380033/chinas-teachers-law-overhaul-vows-cut-workloads-will-schools-see-real-change",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-02T04:00:19Z"
-  },
-  {
-   "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
-   "summary": "中新网巴黎1月2日电 法国北部瓦兹省在跨年夜举行的一场篝火活动发生爆炸，目前造成30余人受伤，其中6人伤势严重。",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T03:49:28Z"
-  },
-  {
-   "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
-   "summary": "中新网加德满都1月2日电 (记者 崔楠)尼泊尔《加德满都邮报》1月1日报道称，尼泊尔国有乳业发展公司前总经理桑吉夫·贾等50人近日被提起公诉。检方指控，涉案人员涉嫌通过虚报牛奶收购数量、篡改牛奶质量检测数据等手段，造成该公司约2.46亿尼泊尔卢比(约合165万美元)的经济损失。",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T03:48:52Z"
-  },
-  {
-   "title": "美以对伊朗发动新一轮军事打击",
-   "summary": "中新社华盛顿1月1日电 美东时间2027年1月1日晚，美国总统特朗普在社交媒体上发表声明称，美国对伊朗发动新一轮导弹和无人机打击。以色列军方亦证实，以国防军与美军针对伊朗境内目标发起联合军事打击。",
-   "link": "https://www.chinanews.com.cn/gj/2027/01-02/10758823.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T03:46:52Z"
-  },
-  {
-   "title": "Vance calls US troops best in the world in first comments since new strikes",
-   "summary": "Vice President JD Vance hailed U.S. troops as the “best in the world” in his first comments since the United States and Israel renewed the intensive war against Iran. President Donald Trump was the first to announce the…",
-   "link": "https://www.washingtonexaminer.com/news/white-house/4850005/vance-calls-us-troops-best-in-the-world-in-first-comments-since-new-strikes/",
-   "source": "Washington Examiner",
+   "title": "Trump says Iran war will continue until U.S. has ‘total victory’",
+   "summary": "\"We will keep going until all military objectives are completed,\" Trump said at a press conference at his Florida home Mar-a-Lago.",
+   "link": "https://www.cnbc.com/2027/01/02/trump-iran-war-strikes.html",
+   "source": "CNBC",
    "cats": [
     "us"
    ],
-   "date": "2027-01-02T03:45:52Z"
+   "date": "2027-01-02T15:16:09Z"
   },
   {
-   "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
-   "summary": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
-   "link": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+   "title": "美以再袭伊朗，开打容易收场难",
+   "summary": "元旦夜晚，伊朗再次被炮火照亮了黑夜。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759120.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T15:06:03Z"
+  },
+  {
+   "title": "特朗普称将继续对伊朗进行军事行动",
+   "summary": "当地时间1月2日，美国总统特朗普在新闻发布会上表示，尽管民主党人反对继续对伊朗采取军事行动，他仍将继续军事行动。",
+   "link": "https://news.cctv.com/2027/01/02/ARTIdushn3pSTod9kLSRqrzt270102.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T15:04:47Z"
+  },
+  {
+   "title": "国旗升起，2027向我们走来",
+   "summary": "新华鲜报｜国旗升起，2027向我们走来",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759121.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T15:04:11Z"
+  },
+  {
+   "title": "Trump defends Iran strikes, boasts about Greenland, Venezuela",
+   "summary": "US President Donald Trump began the new year by defending what he called an “easy” joint US-Israel attack on Iran, as the conflict in the Middle East entered a new phase of escalation marked by fresh Iranian blockades…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380134/trump-defends-iran-strikes-boasts-about-greenland-venezuela",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T14:51:11Z"
+  },
+  {
+   "title": "Surge in heating oil prices after strikes on Iran",
+   "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve.",
+   "link": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2027-01-02T14:39:18Z"
+  },
+  {
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-02T14:05:09Z"
+  },
+  {
+   "title": "READ IT: White House declassifies documents detailing Iran's alleged global terror plots",
+   "summary": "The White House released declassified documents claiming Iran's security services are the most capable of hatching terror attacks in the Middle East.",
+   "link": "https://www.foxnews.com/politics/white-house-declassifies-documents-detailing-irans-alleged-global-terror-plots",
    "source": "Fox News",
    "cats": [
     "us"
    ],
-   "date": "2027-01-02T03:29:27Z"
+   "date": "2027-01-02T14:02:25Z"
   },
   {
-   "title": "（经济观察）国际美妆品牌入华 海南试点辟新路",
-   "summary": "中新社海口1月2日电 (记者 王子谦)自2027年1月1日起，海南自贸港开展为期两年的优化离岛免税进口化妆品注册备案试点。业内人士认为，此举为国际美妆品牌进入中国市场开辟新路径，也释放出海南加速培育首发经济的强烈信号。",
-   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml",
-   "source": "中國新聞網",
-   "cats": [
-    "zhpress"
-   ],
-   "date": "2027-01-02T02:52:21Z"
-  },
-  {
-   "title": "Ro Khanna pledges to ‘introduce articles of impeachment’ against Trump over Iran and Cuba",
-   "summary": "Ro Khanna vows impeachment after Trump reignites strikes on Iran and Cuba, escalating a war-powers showdown. Track the fight now.",
-   "link": "https://www.washingtonexaminer.com/news/house/4849917/ro-khanna-articles-of-impeachment-trump-iran-cuba/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2027-01-02T02:39:14Z"
-  },
-  {
-   "title": "Iran hits Israel and the UAE in retaliatory strikes",
-   "summary": "Iran unleashes Fateh al-Mobin strikes on Israel and the UAE after U.S.-Israeli attacks; track the escalating regional fallout now.",
-   "link": "https://www.washingtonexaminer.com/news/world/4849922/iran-hits-israel-uae-retaliatory-strikes-air-defense-system-detected-threat/",
-   "source": "Washington Examiner",
-   "cats": [
-    "us"
-   ],
-   "date": "2027-01-02T02:32:09Z"
-  },
-  {
-   "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-   "summary": "Days after the missile strike on Cuba – and days before the Democratic-controlled Congress starts – the president renewed his war on Iran with an incoherent rant Middle East crisis – latest updates They used to call it…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+   "title": "The Inaugural Patriarchy awards: my roundup of the heroes, horrors (and a horse) to watch out for in 2027 | Arwa Mahdawi",
+   "summary": "Obviously I’ve got to give Trump an award here. It would be disrespectful not to As you will have heard, the extremely distinguished, not-at-all dodgy, Fifa peace prize seems to have come to an untimely end . There is a…",
+   "link": "https://www.theguardian.com/commentisfree/2027/jan/02/patriarchy-awards-2027-trump-fifa-democrats-republicans",
    "source": "The Guardian",
    "cats": [
     "us"
    ],
-   "date": "2027-01-02T02:24:40Z"
+   "date": "2027-01-02T14:00:50Z"
   },
   {
-   "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-   "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The US and Israel launched a new campaign of airstrikes on Iran early on Saturday…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+   "title": "What Democrats can do to fix US education under Trump in 2027",
+   "summary": "Democrats promise to rebuild the education department. But with Trump still in the White House, how much power will they really have? When Democrats take control of Congress on 3 January, they will inherit an education…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/democrats-congress-department-of-education-trump",
    "source": "The Guardian",
    "cats": [
     "us"
    ],
-   "date": "2027-01-02T02:14:50Z"
+   "date": "2027-01-02T14:00:49Z"
   },
   {
-   "title": "Beijing’s South China Sea outpost reports rising number of pupils in only school",
-   "summary": "A Chinese outpost in the disputed South China Sea has shown signs of a growing population, with the number of pupils in its only school rising as the local authorities highlight their efforts to improve the supply of…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3380073/beijings-south-china-sea-outpost-reports-rising-number-pupils-only-school",
+   "title": "Beyond US’ Golden Dome: what China’s reported orbital test means for the space arms race",
+   "summary": "China’s reported test of a space-based missile defence system highlights an intensifying strategic competition between major powers that could reshape deterrence calculations and escalate the arms race in space…",
+   "link": "https://www.scmp.com/news/china/military/article/3380082/beyond-us-golden-dome-what-chinas-reported-orbital-test-means-space-arms-race",
    "source": "SCMP",
    "cats": [
     "china"
    ],
-   "date": "2027-01-02T02:00:11Z"
+   "date": "2027-01-02T14:00:34Z"
   },
   {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "title": "Crypto panic, uncrewed stealth fighter, G20’s hot dresses: 7 global relations reads",
+   "summary": "We have selected seven of the most interesting and important news stories covering global relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. A misread…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380002/crypto-panic-uncrewed-stealth-fighter-g20s-hot-dresses-7-global-relations-reads",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T14:00:21Z"
+  },
+  {
+   "title": "Fury over Cuba attack, G20 rejection, China currency swap: 7 Latin America relations reads",
+   "summary": "We have selected seven of the most interesting and important news stories covering Latin American relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379997/fury-over-cuba-attack-g20-rejection-china-currency-swap-7-latin-america-relations-reads",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T14:00:12Z"
+  },
+  {
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "source": "CNBC",
    "cats": [
     "us"
    ],
-   "date": "2027-01-02T01:47:44Z"
+   "date": "2027-01-02T13:49:10Z"
   },
   {
-   "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
-   "summary": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
-   "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
-   "source": "Fox News",
+   "title": "伊朗革命卫队总司令回应最高领袖遇害说法",
+   "summary": "就伊朗最高领袖穆杰塔巴·哈梅内伊与伊朗伊斯兰革命卫队总司令瓦希迪在美以袭击中死亡的说法，瓦希迪2日经由伊朗官方媒体回应说，敌人的这一做法是为了给那些企图制造混乱、破坏伊朗国内局势的人带来希望。",
+   "link": "https://news.cctv.com/2027/01/02/ARTI7TV3sg0sV5baXbfTr6LG270102.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:39:38Z"
+  },
+  {
+   "title": "连续多月保持两位数增长 我国区域外贸成绩亮眼",
+   "summary": "海关最新统计显示，2026年前11个月，黄河流域九省区进出口总值6.99万亿元，已超2025年全年黄河流域外贸规模，同比增长19.3%，占全国外贸进出口总值达14%，连续7个月保持两位数增长。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759107.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:27:15Z"
+  },
+  {
+   "title": "让我们带着热爱和期许，一起奔赴2027（望海楼·共读新年贺词 汲取奋进力量）",
+   "summary": "“幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。”二〇二七年新年贺词中，习近平主席殷殷寄语。温暖的话语，如春风雨露，滋润着无数奋斗者的心田。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759092.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:22:10Z"
+  },
+  {
+   "title": "“新新三样”擦亮中国名片",
+   "summary": "习近平主席在二〇二七年新年贺词中指出，“‘新新三样’擦亮中国名片”。这句话非常提气。过去一年，以人工智能、机器人、创新药为代表的新技术新产品迅猛发展，成为“中国智造、中国创造”走向全球市场、增进全人类福祉的新名片。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759089.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:21:36Z"
+  },
+  {
+   "title": "新华鲜报｜国旗升起，2027向我们走来",
+   "summary": "北京，天安门广场，迎来2027年的第一缕阳光。这一年，注定将被历史标记：党的二十一大将在北京召开；中国人民解放军建军100周年；香港回归祖国30周年；全民族抗战爆发90周年。",
+   "link": "https://news.cctv.com/2027/01/02/ARTIgtPqHCKub2RKPBeCUulf270102.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:20:49Z"
+  },
+  {
+   "title": "【讲习所·2026和合共生】从习主席复信中感悟“以心相交者，成其久远”",
+   "summary": "2026年，中国国家主席习近平先后多次复信外国友人。其中，既有相隔万里的“老朋友”，也有热爱中国文化的“年轻一代”，还有“读懂中国之友”的国际前政要和专家学者……一封封书信跨越山海，为国与国交往夯实民意根基，传递出中国愿与世界双向奔赴、相知相亲、共建美好世界的期许。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759082.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:20:46Z"
+  },
+  {
+   "title": "此行间·展望2027，新年贺词提到了这两件大事",
+   "summary": "“2027年将召开党的二十一大”“人民军队还将迎来百年华诞”，聆听习近平主席新年贺词，展望2027，这两件大事引人瞩目。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759063.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:19:52Z"
+  },
+  {
+   "title": "拾光纪·时隔11年，习主席再提“人”字之喻",
+   "summary": "当今世界变乱交织，各国如何穿越惊涛骇浪、驶向光明未来？2015年在美国西雅图，习近平主席曾以“人”字为喻作答。二〇二七年新年贺词中，习主席再提“人”字是一个相互支撑的形状，表示中国愿同各国一起，立己达人、美美与共、同行大道，推动构建人类命运共同体。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759062.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:19:34Z"
+  },
+  {
+   "title": "近镜头｜深情的牵挂",
+   "summary": "“就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。”新年前夕，习近平总书记发表二〇二七年新年贺词。一句句惦念牵挂，映照着总书记一次次的考察足迹，也落在我们每个“小家”的“热乎日子”里。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759061.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:19:08Z"
+  },
+  {
+   "title": "从尝鲜体验变日常刚需 “澳车北上”车辆较首年增30%",
+   "summary": "元旦假期首日截至18时，经港珠澳大桥珠海公路口岸出入境的客流车流分别为7.5万人次、1.3万辆次。2023年1月1日落地的“澳车北上”政策，让澳门单牌车便捷驶入内地成为现实。目前，这项政策实施满四年，已经变成澳门居民日常通勤、休闲出行的生活刚需。",
+   "link": "https://www.chinanews.com.cn/dwq/2027/01-02/10759101.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:17:10Z"
+  },
+  {
+   "title": "焦点访谈｜从人员流动到产业协同 轨道交通为京津冀发展增添新动能",
+   "summary": "这条长线开通之后，实际效果怎么样？",
+   "link": "https://news.cctv.com/2027/01/02/ARTIu7i9nKktpghvRXTJtetk270102.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:15:33Z"
+  },
+  {
+   "title": "White House intelligence release offers little to back Trump justification for Iran attack",
+   "summary": "Declassified documents fail to provide substantial evidence to support claims US president had ‘an absolute duty to act’ US and Israel attack Iran – latest updates A batch of declassified intelligence documents…",
+   "link": "https://www.theguardian.com/us-news/2027/jan/02/white-house-intelligence-release-trump-attack-iran",
+   "source": "The Guardian",
    "cats": [
     "us"
    ],
-   "date": "2027-01-02T01:26:32Z"
+   "date": "2027-01-02T13:15:23Z"
+  },
+  {
+   "title": "Trump holds news conference on renewed attacks on Iran",
+   "summary": "President Trump says he had a \"duty to act\" after the U.S. and Israel launched a wave of strikes that put the region on high alert and drew criticism from incoming Democratic leadership in Congress.",
+   "link": "https://www.npr.org/2027/01/02/nx-s1-6099132/trump-iran-attacks-news-conference",
+   "source": "NPR",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-02T13:06:16Z"
+  },
+  {
+   "title": "意大利厂长扎根中国 牵起产业合作新纽带",
+   "summary": "中新网嘉兴1月2日电(奚金燕 蓝伊旎)2027年新年伊始，意大利北部山区又添了新雪，而远在中国浙江嘉兴，仍是一派温润景致。从阿尔卑斯山麓到嘉兴南湖之畔，意大利厂长安天奇(Andrea Savio)正开启新的事业与生活。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759094.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:00:11Z"
+  },
+  {
+   "title": "元旦凌晨四点的杭州，他们为城市守护者送早餐",
+   "summary": "中新网杭州1月2日电(张煜欢 褚晨希)2027年1月1日凌晨四点，上千名农工党党员和亲子志愿者在夜色中集结，其组成的十支志愿者小队从杭州萧山、上城、滨江、钱塘等多个城区点位同时出发，把装有帽子、手套、围巾、护手霜和一份热早餐的“旦愿暖心包”，递到环卫工人、外卖骑手、公交司机、急诊医护人员、交警和加油站工作人员手里，送上新年的第一声问候。",
+   "link": "https://www.chinanews.com.cn/sh/2027/01-02/10759095.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T13:00:07Z"
+  },
+  {
+   "title": "Three fights Jeffries will have to tackle once he becomes speaker: Medicare for All, Israel, and NDAA",
+   "summary": "Minority Leader Hakeem Jeffries (D-NY) will face several legislative battles when he formally takes the speaker’s gavel in January, many of which have long challenged the Democratic Party. Those battles will carry…",
+   "link": "https://www.washingtonexaminer.com/news/house/4842872/three-fights-jeffries-will-have-to-tackle-once-he-becomes-speaker-medicare-for-all-israel-and-ndaa/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-02T13:00:00Z"
+  },
+  {
+   "title": "拉萨新年服饰秀激活文旅产业活力",
+   "summary": "中新社拉萨1月2日电 (李林)“衣启新元·裳耀拉萨”——2027拉萨新年服饰秀2027年1月1日至2日分别在西藏博物馆、宗角禄康公园举办。连续三年举办的服饰秀，让更多人了解“穿在身上的服饰文化”，以文化传承激活文旅产业活力。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759093.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:58:47Z"
+  },
+  {
+   "title": "中国新修订商标法施行首日 新增动态标志商标收到注册申请35件",
+   "summary": "中新网北京1月2日电 (记者 孙自法)据国家知识产权局1月2日消息，新修订的《中华人民共和国商标法》2027年1月1日正式施行，当日，新升级的商标网上申请系统共收到商标注册申请2066件，其中包含新增的动态标志商标申请35件。",
+   "link": "https://www.chinanews.com.cn/cj/2027/01-02/10759088.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:57:35Z"
+  },
+  {
+   "title": "中国外交部提醒中国公民暂勿前往伊朗",
+   "summary": "中新社北京1月2日电 中国外交部领事司1月2日通过官方社交平台账号发文，提醒中国公民暂勿前往伊朗。",
+   "link": "https://www.chinanews.com.cn/gn/2027/01-02/10759083.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:51:12Z"
+  },
+  {
+   "title": "不造角儿，只播种：唐山“00后”青年带孩子感受戏曲之美",
+   "summary": "2002年出生的纪浩然是河北唐山人。2019年，一次偶然的机会，他与戏曲结下不解之缘。大学期间，他加入了学校的京剧工作室，并获得第17届“和平杯”双十佳票友称号。毕业后，他在家乡唐山创办评艺戏曲工作室，积极参与戏曲进行校园，带领孩子们感受戏曲之美。",
+   "link": "http://www.chinanews.com.cn/cul/shipin/cns/2027/01-02/news1079739.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:48:56Z"
+  },
+  {
+   "title": "我在青海湖畔当志愿者：十五载步履坚守守护高原“蓝宝石”",
+   "summary": "新年首日，3000余名环保志愿者、徒步爱好者齐聚青海湖畔，共同参加第十六届青海湖迎新年徒步环保活动。大雪纷飞，依旧挡不住众人热情，大家以爱为名、共启新程，用一场徒步开启新年的生态守护，在行走中守护青海湖，也在亲近自然中读懂青海湖。",
+   "link": "http://www.chinanews.com.cn/sh/shipin/cns/2027/01-02/news1079738.shtml",
+   "source": "中國新聞網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:45:08Z"
+  },
+  {
+   "title": "【美丽中国行】为海南长臂猿搭建雨林“鹊桥”",
+   "summary": "海南热带雨林国家公园设立五年来，眼下，旗舰物种海南长臂猿原始栖息地住满了，开始往外走。",
+   "link": "https://news.cctv.com/2027/01/02/ARTIPKZtnszDbFP2eRtE1TLi270102.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:26:51Z"
+  },
+  {
+   "title": "多领域新法新规1月1日起实施",
+   "summary": "从1月1日开始，一批法律法规和强制性国家标准正式实施。",
+   "link": "https://news.cctv.com/2027/01/02/ARTIyTPopH2JxaQudfEISKhL270102.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:26:36Z"
+  },
+  {
+   "title": "藏北高原的冬日暖意",
+   "summary": "如今，桑培罗布家的炉子拆了，烟囱也堵上了。“不烧炉子家里干净多了，也有更多的空间来摆放家具。”桑培罗布笑着说。",
+   "link": "https://news.cctv.com/2027/01/02/ARTIVfBWiGUEmOuFjzhjLMwm270102.shtml",
+   "source": "央視網",
+   "cats": [
+    "zhpress"
+   ],
+   "date": "2027-01-02T12:26:21Z"
+  },
+  {
+   "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
+   "summary": "The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of strikes against Iran on Friday. A mushroom…",
+   "link": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T12:08:19Z"
+  },
+  {
+   "title": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says",
+   "summary": "Beijing is likely to face continued US pressure in the South China Sea even in the wake of the American attack on Cuba, according to a prominent Chinese maritime scholar. Wu Shicun, chairman of the Huayang Centre for…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380119/us-pressure-south-china-sea-will-not-ease-despite-cuba-strikes-leading-scholar-says",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T12:00:10Z"
+  },
+  {
+   "title": "Republicans divided over which Democrat they want to face in 2028",
+   "summary": "Republican strategists have not yet coalesced around a Democratic presidential nominee whom they would prefer their party to face in 2028. Some Republicans contend their party would benefit from Democrats anointing…",
+   "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841515/republicans-divided-over-which-democrat-they-want-to-face-in-2028/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-02T12:00:00Z"
+  },
+  {
+   "title": "Millennials on the rise in Senate after midterm blue wave",
+   "summary": "The Senate is about to get noticeably younger after the midterm elections ushered in the largest freshman class in decades. About 1 in 5 senators will be new in January, an unusual degree of turnover that is doubling…",
+   "link": "https://www.washingtonexaminer.com/news/senate/4841045/senate-millennial-ranks-grow-midterm-blue-wave/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-02T12:00:00Z"
+  },
+  {
+   "title": "Democrats’ clean energy agenda need not crowd out oil and gas production",
+   "summary": "Democrats’ new House and Senate majorities are spurring expectations among the party faithful that lawmakers will unleash a wave of renewable energy projects. Yet political and economic realities may complicate such an…",
+   "link": "https://www.washingtonexaminer.com/premium/4845112/democrats-clean-energy-agenda-oil-gas-production/",
+   "source": "Washington Examiner",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-02T11:35:00Z"
+  },
+  {
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2027-01-02T10:51:56Z"
+  },
+  {
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+   "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "source": "CNBC",
+   "cats": [
+    "us"
+   ],
+   "date": "2027-01-02T10:42:00Z"
+  },
+  {
+   "title": "Eyeing China, US turns to Asian allies to plug weapons production gaps",
+   "summary": "The US is increasingly turning to Asia-Pacific allies and partners to plug gaps in its weapons and munitions production and build a regional industrial network that could help it better sustain military operations near…",
+   "link": "https://www.scmp.com/news/china/military/article/3380052/eyeing-china-us-turns-asian-allies-plug-weapons-production-gaps",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T10:05:05Z"
+  },
+  {
+   "title": "‘Hard as an iron plate’: Chinese travellers bemoan airlines’ thin seats, cost-cutting",
+   "summary": "Air travellers worldwide have become accustomed to a steady decline in comfort levels on board commercial jets, but some passengers on Chinese airlines have taken their grievances online, arguing cost-cutting measures…",
+   "link": "https://www.scmp.com/economy/china-economy/article/3380061/hard-iron-plate-chinese-travellers-bemoan-airlines-thin-seats-cost-cutting",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T09:00:09Z"
+  },
+  {
+   "title": "China’s car industry braces for perilous 2027 with no demand spark in sight",
+   "summary": "China’s car market, battered by narrowing government support and weak consumer interest, will remain stuck in a vicious cycle this year as price competition appears inevitable, according to industry officials and…",
+   "link": "https://www.scmp.com/business/china-evs/article/3380064/chinas-car-industry-braces-perilous-2027-no-demand-spark-sight",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T08:00:11Z"
+  },
+  {
+   "title": "China slams fresh strikes on Iran as analysts warn of forever war under ‘reckless’ Trump",
+   "summary": "China has condemned the renewed US-Israel war against Iran, calling for dialogue and restraint as analysts warn of an open-ended conflict in the already war-torn Middle East and a widening geopolitical confrontation…",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380117/why-fresh-us-israel-strikes-iran-risk-forever-war-under-unreined-trump",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T07:52:26Z"
+  },
+  {
+   "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+   "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2027-01-02T07:42:58Z"
+  },
+  {
+   "title": "Charity gives advice on loneliness over new year",
+   "summary": "Islanders are urged to look out for lonely people and respect their boundaries.",
+   "link": "https://www.bbc.co.uk/news/articles/cxp88v2vv229o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "biotech"
+   ],
+   "date": "2027-01-02T07:27:09Z"
+  },
+  {
+   "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+   "summary": "Global oil prices jumped and bitcoin tumbled after fresh US and Israeli strikes on Iran at the start of 2027, jolting energy and risk assets even as observers said the broader impact on China’s economy would likely…",
+   "link": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran",
+   "source": "SCMP",
+   "cats": [
+    "china"
+   ],
+   "date": "2027-01-02T06:17:02Z"
+  },
+  {
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+   "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "cats": [
+    "finance"
+   ],
+   "date": "2027-01-02T01:07:52Z"
   },
   {
    "title": "A natural molecule could help you lose weight without losing the joy of eating",
@@ -382,56 +562,6 @@
     "biotech"
    ],
    "date": "2027-01-02T01:02:57Z"
-  },
-  {
-   "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
-   "summary": "Former Trump ally Marjorie Taylor Greene joins criticism: ‘Americans voted to end war’ Middle East crisis – latest updates Reaction to a new round of US-Israel joint strikes on Iran poured in from US lawmakers on both…",
-   "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2027-01-02T00:30:16Z"
-  },
-  {
-   "title": "JetBlue plane slides partially off Florida runway after nose gear failure",
-   "summary": "Passengers used slides to get off plane at Fort Lauderdale-Hollywood international airport A JetBlue plane slid partially off a Florida airport runway on Friday after landing with a nose gear failure, authorities said…",
-   "link": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
-   "source": "The Guardian",
-   "cats": [
-    "us"
-   ],
-   "date": "2027-01-02T00:17:54Z"
-  },
-  {
-   "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
-   "summary": "NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years.",
-   "link": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
-   "source": "NPR",
-   "cats": [
-    "us"
-   ],
-   "date": "2027-01-01T22:42:56Z"
-  },
-  {
-   "title": "16.6 degrees Celsius on Antarctica: Ben Horton’s alarming return to the coldest continent",
-   "summary": "Climate scientist Benjamin Horton expected frostbite warnings when he stepped onto an Antarctic ice sheet, not temperatures of 16.6 degrees Celsius (61.89 Fahrenheit) that had him taking off his hat, gloves and jacket…",
-   "link": "https://www.scmp.com/news/china/science/article/3380038/166-degrees-celsius-antarctica-ben-hortons-alarming-return-coldest-continent",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-01T22:00:18Z"
-  },
-  {
-   "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
-   "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2027-01-01T21:49:30Z"
   },
   {
    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
@@ -464,26 +594,6 @@
    "date": "2027-01-01T14:34:43Z"
   },
   {
-   "title": "Why Donald Trump’s White House revolving door is expected to keep on spinning",
-   "summary": "In early December, as Donald Trump rolled out the red carpet for visiting world leaders and welcomed Xi Jinping to a private dinner at the Trump Doral club in Miami, changes were already rippling through his…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3380036/why-donald-trumps-white-house-revolving-door-expected-keep-spinning",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-01T14:00:26Z"
-  },
-  {
-   "title": "ICE detainee speaks, Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
-   "summary": "We have selected seven of the most interesting and important news stories covering US-China relations from the past few weeks. If you would like to see more of our reporting, please consider subscribing. 1. US, China…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379472/ice-detainee-speaks-jacky-liang-funeral-labubu-under-fire-7-us-china-relations-reads",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-01T14:00:17Z"
-  },
-  {
    "title": "From Anta to Bingxue: Chinese brands rapidly expand in US despite tensions",
    "summary": "Despite ongoing US-China trade tensions, research shows Chinese consumer brands are continuing to expand rapidly in the United States, with dozens of chains opening their first American outlets in the past two years…",
    "link": "https://www.scmp.com/economy/china-economy/article/3380058/anta-bingxue-chinese-brands-rapidly-expand-us-despite-tensions",
@@ -502,26 +612,6 @@
     "biotech"
    ],
    "date": "2027-01-01T12:53:41Z"
-  },
-  {
-   "title": "Corruption could ‘lead to the downfall of the party’, Chinese leader Xi Jinping warns",
-   "summary": "Chinese President Xi Jinping warned that failing to tackle corruption could derail the economy, trigger social chaos and even threaten the Communist Party’s rule, in a speech made public for the first time on New Year’s…",
-   "link": "https://www.scmp.com/news/china/politics/article/3380086/corruption-could-lead-downfall-party-chinese-leader-xi-jinping-warns",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-01T12:19:15Z"
-  },
-  {
-   "title": "China to keep up energy aid to Cuba in aftermath of US air strikes",
-   "summary": "China will continue to help Cuba tackle power shortages and offer other aid, Beijing’s top man in Havana said, following the surprise US strikes against the Caribbean nation. In an embassy statement on Friday, Hua Xin…",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-01T11:05:47Z"
   },
   {
    "title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -574,16 +664,6 @@
    "date": "2027-01-01T08:59:50Z"
   },
   {
-   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
-   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "source": "CNBC",
-   "cats": [
-    "us"
-   ],
-   "date": "2027-01-01T08:05:30Z"
-  },
-  {
    "title": "Competing in Miss Universe was 'life-changing'",
    "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
    "link": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo?at_medium=RSS&at_campaign=rss",
@@ -634,48 +714,6 @@
    "date": "2027-01-01T06:18:08Z"
   },
   {
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "china",
-    "finance",
-    "us"
-   ],
-   "date": "2027-01-01T04:10:27Z"
-  },
-  {
-   "title": "What will the US ban on Chinese cars mean for the auto industry’s future?",
-   "summary": "US President Donald Trump has signed legislation banning the sale of Chinese cars until at least 2042, writing into law a blockade that effectively shuts China’s carmakers out of the American market. The bill, backed by…",
-   "link": "https://www.scmp.com/economy/china-economy/article/3380010/what-will-us-ban-chinese-cars-mean-auto-industrys-future",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2027-01-01T03:00:12Z"
-  },
-  {
-   "title": "Why your hangover might feel especially bad - and food swaps to try today",
-   "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
-   "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2027-01-01T01:43:13Z"
-  },
-  {
-   "title": "Trump hikes Canada auto tariffs to 35%",
-   "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-   "source": "CNBC",
-   "cats": [
-    "us"
-   ],
-   "date": "2026-12-31T23:22:08Z"
-  },
-  {
    "title": "Scientists identify nearly 500 chemicals in pesticides that may increase breast cancer risk",
    "summary": "Scientists have identified nearly 500 chemicals used in pesticide products that may increase breast cancer risk, many of which receive limited safety scrutiny. The discovery raises troubling questions about everyday…",
    "link": "https://www.sciencedaily.com/releases/2026/12/261219011225.htm",
@@ -684,47 +722,6 @@
     "biotech"
    ],
    "date": "2026-12-31T17:11:49Z"
-  },
-  {
-   "title": "Why has the US banned Chinese cars?",
-   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "china",
-    "finance"
-   ],
-   "date": "2026-12-31T15:16:36Z"
-  },
-  {
-   "title": "Why the US’ new copper tariffs are causing an ‘immediate squeeze’ in China",
-   "summary": "As the United States’ new tariffs on refined copper push up global prices sharply, analysts said China – the world’s biggest user of the refined metal – could face greater market volatility and would seek to boost its…",
-   "link": "https://www.scmp.com/economy/china-economy/article/3379977/why-us-new-copper-tariffs-are-causing-immediate-squeeze-china",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T15:00:11Z"
-  },
-  {
-   "title": "China nears new law tapping state firms for tech self-reliance push amid US rivalry",
-   "summary": "China is moving closer to passing a law that would give state-owned firms a bigger role in Beijing’s tech self-reliance drive while tightening oversight of overseas state assets, as geopolitical tensions and rivalry…",
-   "link": "https://www.scmp.com/economy/policy/article/3379959/china-nears-new-law-tapping-state-firms-tech-self-reliance-push-amid-us-rivalry",
-   "source": "SCMP",
-   "cats": [
-    "china"
-   ],
-   "date": "2026-12-31T14:00:11Z"
-  },
-  {
-   "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-   "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "cats": [
-    "finance"
-   ],
-   "date": "2026-12-31T12:06:55Z"
   },
   {
    "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
@@ -820,17 +817,6 @@
    "date": "2026-12-30T09:30:00Z"
   },
   {
-   "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-   "summary": "Sports helped drive prediction market growth in 2026. Here’s what courts and Congress may do next.",
-   "link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-   "source": "CNBC",
-   "cats": [
-    "finance",
-    "us"
-   ],
-   "date": "2026-12-29T14:51:07Z"
-  },
-  {
    "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
    "summary": "A verdict for “COMP360,” a synthetic form of psilocybin tested against hard-to-treat depression, should arrive by July 4 at the latest.",
    "link": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
@@ -839,26 +825,6 @@
     "biotech"
    ],
    "date": "2026-12-23T16:01:00Z"
-  },
-  {
-   "title": "Where does Duchenne drug research go from here?",
-   "summary": "Despite another high-profile setback for Capricor’s cell therapy, there’s more innovation in the pipeline for the muscle-wasting disorder.",
-   "link": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
-   "source": "BioPharma Dive",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-23T15:01:00Z"
-  },
-  {
-   "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
-   "summary": "The appearance of a severe neurological side effect in an immune drug study spooked investors. Elsewhere, Regeneron showcased a Soliris competitor and Incyte reported mixed outcomes in two skin disease trials.",
-   "link": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
-   "source": "BioPharma Dive",
-   "cats": [
-    "biotech"
-   ],
-   "date": "2026-12-23T12:42:00Z"
   }
  ]
 }
